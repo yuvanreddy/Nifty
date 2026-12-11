@@ -1,0 +1,114 @@
+PRE-MARKET REPORT -- Wednesday 09 Dec 2026
+Generated 08:55  |  overnight window since Tue 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): UP, gap of roughly +34 to +268 pts  [GIFT direction right 13 of 18 days]
+- Day bias from the other cues: +0.5 (mixed; GIFT left out, rupee counts half)
+- Combined score +2 (8 sections, each -1 / 0 / +1)
+- Outlook: MILDLY POSITIVE -- cues lean up, but not all agree
+- Supporting: CRUDE OIL, RUPEE vs DOLLAR, GIFT NIFTY, INDIAN ADRs (US session)
+- Against: WAR UPDATES & NEWS, ECONOMIC DATA
+- Gap history: of 14 gap days, 5 reversed by the close -- gaps have mostly carried on.
+
+======================================================================
+
+1. US MARKETS  ->  NEUTRAL for India
+  Reason: US closed higher (avg +0.65%); futures are down -0.55% now
+  S&P 500                      7,257.08   +0.48%
+  Nasdaq                      24,026.11   +0.84%
+  Dow Jones                   50,738.80   +0.63%
+  S&P futures (now)            7,226.50   -0.48%
+  Nasdaq futures (now)        26,482.75   -0.86%
+  Dow futures (now)           50,621.00   -0.31%
+  Asia this morning:
+    Nikkei                    59,438.66   -0.96%
+    Kospi                      5,272.26   -1.05%
+    Hang Seng                 22,393.31   -0.71%
+  Headlines:
+    - Wall Street indexes advance as tech rebounds, investors await Fed decision  [Reuters +2 more, Wed 06:00]
+    - NASDAQ Index, SP500, Dow Jones Forecasts – NASDAQ Moves Higher As Fortinet Gains 9%  [FXEmpire +1 more, Wed 08:07]
+    - Amesite Inc. Received Nasdaq Deficiency Letter Regarding Stockholders' Equity Requirement  [Nasdaq +1 more, Wed 07:18]
+
+2. CRUDE OIL  ->  BULLISH for India
+  Reason: Brent -2.85% to $88 -- lower import bill; helps OMCs, paints, aviation, rupee
+  Brent                           88.16 $   -2.85%
+  WTI                             82.07 $   -0.27%
+  Headlines:
+    - Rupee closes at one-week high, aided by dollar inflows, lower oil prices  [Business Standard, Tue 18:32]
+    - Oil steadies amid attacks in Hormuz; Brent remains around $90 mark  [CNBC TV18 +1 more, Wed 06:57]
+    - Virginia Tech expected to fire Brent Pry — again  [Yahoo Sports +6 more, Wed 02:15]
+
+3. BOND YIELDS  ->  NEUTRAL for India
+  Reason: US 10y at 5.00% (+0 bp) -- change too small to matter
+  US 10y yield                    5.00%     +0 bp
+  US 30y yield                    5.37%     +0 bp
+  US 5y yield                     4.85%     +1 bp
+  Headlines:
+    - US Stock Market today: Tech stocks rebound, Treasury yields top 5%  [Beinsure +1 more, Wed 04:03]
+    - U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall  [WSJ +2 more, Wed 03:23]
+    - US Bond Yields Return Above 5%: Stocks, Bitcoin & Gold Await Fed Decision  [CryptoRank +1 more, Tue 23:06]
+
+4. RUPEE vs DOLLAR  ->  BULLISH for India
+  Reason: USD-INR 92.53 (-0.22%) -- rupee strengthening, supportive for FII flows; dollar index -0.03%
+  USD-INR                         92.53   -0.22%
+  Dollar index                   104.71   -0.03%
+  Headlines:
+    - Rupee gains 18 paise as oil prices and dollar index ease  [The Economic Times +2 more, Wed 06:51]
+    - Rupee appreciates by 19 paise against US dollar  [News On AIR +13 more, Tue 17:25]
+    - RBI Is Quietly Stepping Back From The Rupee Market After A 3% Rally: Report  [NDTV Profit, Tue 20:21]
+
+5. GIFT NIFTY  ->  BULLISH for India
+  Reason: GIFT Nifty +170 pts vs Nifty's close -> gap-up opening indicated
+  GIFT Nifty yesterday close      26,004.50
+  GIFT Nifty now                  26,105.00  +0.39%
+  Nifty 50 yesterday close        25,935.35
+  Points to Nifty close                +170  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - Gift Nifty points to a steady start for Indian stocks despite weak Asian markets  [BusinessLine +1 more, Wed 08:24]
+    - Trade Setup for Today: GIFT Nifty Signals Gap-Up Amid Wall Street Rally and DII Buying as of December 9, 2026  [scanx.trade +1 more, Wed 08:05]
+    - Stock Market LIVE: GIFT Nifty signals muted open; Asia markets decline ahead of US FOMC meet outcome  [Business Standard +1 more, Wed 07:56]
+
+6. INDIAN ADRs (US session)  ->  BULLISH for India
+  Reason: ADRs averaged +1.34% in the US session; best Infosys ADR +2.7%, worst MakeMyTrip +0.2% -- hints at how IT and private banks may open
+  Infosys ADR                     13.54 $   +2.73%
+  Wipro ADR                        2.28 $   +2.70%
+  HDFC Bank ADR                   28.60 $   +0.39%
+  ICICI Bank ADR                  37.89 $   +1.50%
+  Dr Reddy's ADR                  15.68 $   +0.51%
+  MakeMyTrip                      52.47 $   +0.23%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 10 Middle East / Hormuz escalation headlines (vs 5 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Projectile strikes iconic Kingdom Tower in Riyadh  [The Times of Israel +2 more, Wed 06:01]
+    - 'World does not need Iranian oil': US targets global tanker network in Iran crackdown  [The Times of India +1 more, Wed 07:51]
+    - Senate Democrats close to White House deal to halt Iran war funding as government shutdown looms: Report | Hindustan Times  [Hindustan Times +1 more, Wed 06:50]
+    - Tower damaged in Saudi capital amid Houthi missile attacks  [Anadolu Ajansı +1 more, Wed 06:19]
+    - Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party  [The New York Times +1 more, Wed 00:34]
+    - Qatar Blames Iran for LNG Tanker Attack as Gulf Shipping Risks Mount  [WSJ +1 more, Tue 19:35]
+    - Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down  [BBC +1 more, Tue 17:48]
+  India:
+    - Stock market outlook today, 9 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Wed 06:36]
+    - Sebi, Meta join hands to launch ‘scam alert’ on WhatsApp  [The Times of India +8 more, Wed 05:19]
+    - Sensex sheds 71 points on profit booking, caution ahead of US Fed decision; Nifty extends gains  [Telegraph India +1 more, Tue 17:51]
+    - RBI Proposes Harmonised Interest Rate Disclosure Framework for All Regulated Entities  [FF News +1 more, Wed 08:51]
+    - Sensex Today | Nifty 50 | Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade lower  [ET Markets, Wed 07:27]
+  Global:
+    - Wall Street Highlights: S&P 500, Nasdaq Gain As Investors Await Nvidia Filing, Fed Decision  [NDTV Profit +7 more, Wed 06:30]
+    - Global Stocks Fall Ahead of US Federal Reserve's Interest Rate Decision  [Deccan Chronicle +4 more, Wed 08:43]
+    - Trade Setup for Today: GIFT Nifty Signals Gap-Up Amid Wall Street Rally and DII Buying as of December 9, 2026  [scanx.trade, Wed 08:05]
+    - Trump’s AI task force to hold White House cybersecurity roundtable with Wall Street, tech CEOs  [CNBC TV18 +1 more, Wed 07:06]
+
+8. ECONOMIC DATA  ->  BEARISH for India
+  Reason: 5 headlines say data came in HOTTER than expected -- rate-hike fears, higher yields, foreign money cautious on India
+  Released since yesterday (biggest first):
+    - Iran’s Economic Collapse Accelerating as U.S. Chokes Off Oil Revenues – GDP Forecast to Plunge 25%  [EnergyNow +1 more, Wed 04:11]
+    - Inside the RBI’s Hawkish Pivot and India’s Growth-Inflation Dilemma  [Highland Post, Wed 08:01]
+    - Fed set for another 25-bps rate hike? Inflation worries, Trump pressure and what lies ahead  [ET Markets, Tue 16:11]
+    - Cboe Volatility Index (VIX) eases above 22 as Wall Street awaits December Fed rate decision  [Beinsure, Wed 03:28]
+  Due today / coming up:
+    - Asian Stocks Fall as Markets Await Fed Rate Decision  [WSJ +48 more, Wed 07:38]
+    - Wall Street Highlights: S&P 500, Nasdaq Gain As Investors Await Nvidia Filing, Fed Decision  [NDTV Profit +7 more, Wed 06:30]
+    - Global Stocks Fall Ahead of US Federal Reserve's Interest Rate Decision  [Deccan Chronicle +4 more, Wed 08:43]
+    - Watch Stocks Rebound Ahead of Fed Decision as AI Concerns Persist  [Bloomberg.com +2 more, Wed 05:14]

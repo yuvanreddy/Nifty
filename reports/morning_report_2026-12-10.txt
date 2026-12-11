@@ -1,0 +1,124 @@
+PRE-MARKET REPORT -- Thursday 10 Dec 2026
+Generated 08:55  |  overnight window since Wed 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): FLAT  [GIFT direction right 13 of 19 days]
+- Day bias from the other cues: -1.0 (mixed; GIFT left out, rupee counts half)
+- Combined score -1 (8 sections, each -1 / 0 / +1)
+- Outlook: MILDLY NEGATIVE -- cues lean down, but not all agree
+- Supporting: CRUDE OIL, BOND YIELDS
+- Against: US MARKETS, WAR UPDATES & NEWS, ECONOMIC DATA
+- Gap history: of 14 gap days, 5 reversed by the close -- gaps have mostly carried on.
+
+======================================================================
+
+1. US MARKETS  ->  BEARISH for India
+  Reason: US closed higher (avg +0.05%); futures are down -0.77% now
+  S&P 500                      7,258.07   +0.01%
+  Nasdaq                      24,063.38   +0.16%
+  Dow Jones                   50,735.17   -0.01%
+  S&P futures (now)            7,217.75   -0.64%
+  Nasdaq futures (now)        26,582.25   -1.12%
+  Dow futures (now)           50,509.00   -0.56%
+  Asia this morning:
+    Nikkei                    59,636.77   +0.47%
+    Kospi                      5,369.66   +2.07%
+    Hang Seng                 22,477.43   +0.15%
+  Headlines:
+    - S&P 500 finishes near flat after Fed raises rates, flags more hikes  [Reuters +1 more, Thu 06:46]
+    - US stocks end flat, yields fall after Fed hikes; Nvidia up after hours  [Reuters +1 more, Thu 04:13]
+    - Stocks Fall as Fed Hikes and Signals More to Come: Markets Wrap  [Bloomberg.com +1 more, Thu 04:03]
+
+2. CRUDE OIL  ->  BULLISH for India
+  Reason: Brent -2.43% to $88 -- lower import bill; helps OMCs, paints, aviation, rupee
+  Brent                           87.52 $   -2.43%
+  WTI                             81.74 $   -0.33%
+  Headlines:
+    - Live: Fed Hikes Rates by 25 bps | Brent falls below $90| Nifty to open lower | Opening Bell  [Moneycontrol.com, Thu 08:38]
+    - GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below...  [Moneycontrol.com, Thu 08:28]
+    - 𝐊𝐞𝐧𝐲𝐚’𝐬 𝐟𝐢𝐫𝐬𝐭 𝐛𝐚𝐭𝐜𝐡 𝐜𝐫𝐮𝐝𝐞 𝐨𝐢𝐥
+
+The Kenya Pipeline Company Plc (NSE: KPC) has completed the receipting process for the first batch of Kenya’s commercial first crude oil from the Gulf Energy E&P B.V. SEZ oil fields in Turkana County.
+
+The crude oil transported by road has been received at KPC’s wholly owned subsidiary, Kenya Petroleum Refineries Limited (KPRL), Changamwe Tank Farm, for storage, handling, and subsequent delivery for export through the Kipevu Oil Terminal II (KOT II) early next year.
+
+Speaking when he confirmed receipt of the first batch, KPC Plc Managing Director Pius Mwendwa said the firm had successfully confirmed its capability to handle the crude oil consignments ahead of the progressive delivery scale-up.
+
+As part of KPC’s strategic contribution to the national oil production agenda, the company, he said, can serve Gulf Energy’s needs as it continues to scale up production in Turkana as KPRL operates 24 hours a day.
+
+“We received the first consignment on 4th December  [Facebook, Thu 08:40]
+
+3. BOND YIELDS  ->  BULLISH for India
+  Reason: US 10y at 4.94% (-6 bp) -- falling yields support foreign inflows into India
+  US 10y yield                    4.94%     -6 bp
+  US 30y yield                    5.31%     -6 bp
+  US 5y yield                     4.78%     -7 bp
+  Headlines:
+    - Indian Shares Seen Tad Higher As US Bond Yields Retreat After Fed Decision  [Nasdaq +1 more, Thu 08:04]
+    - Stocks Recover as Chipmakers Rally and Bond Yields Fall  [Nasdaq +11 more, Thu 05:29]
+    - U.S. Treasury Yields Choppy After Fed Rate Hike  [WSJ +15 more, Thu 01:52]
+
+4. RUPEE vs DOLLAR  ->  NEUTRAL for India
+  Reason: USD-INR 92.43 (-0.12%) -- rupee stable; dollar index +0.02%
+  USD-INR                         92.43   -0.12%
+  Dollar index                   104.67   +0.02%
+  Headlines:
+    - Rupee rises 10 paise to close at 92.54 against U.S. dollar  [The Hindu +6 more, Wed 16:24]
+    - Rupee ends flat, forward premiums slip with focus turning to Fed decision  [Reuters +4 more, Wed 15:37]
+    - Rupee’s March Forecast Improves to 94 Per Dollar on Inflows, Cheaper Oil  [Bloomberg.com, Thu 08:03]
+
+5. GIFT NIFTY  ->  NEUTRAL for India
+  Reason: GIFT Nifty -19 pts vs Nifty's close -> roughly flat opening indicated
+  GIFT Nifty yesterday close      26,004.50
+  GIFT Nifty now                  25,944.50  -0.23%
+  Nifty 50 yesterday close        25,963.35
+  Points to Nifty close                 -19  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - Pre-Market 10 December 2026: GIFT Nifty Signals Negative Opening as Markets Assess Fed Rate Hike and 2027 Outlook  [Kotak Neo +2 more, Thu 08:35]
+    - Pre-Market Update: GIFT Nifty Signals Positive Start; Fed Rate Hike, U.S. Inflation Data in Focus  [Dalal Street Investment Journal +2 more, Thu 07:42]
+    - Stock Market Today: Gift Nifty, US Fed Rate Hike To Gold Rate; Five Key Factors That May Drive Sensex, Nifty 50 On December 10  [NDTV Profit, Thu 06:54]
+
+6. INDIAN ADRs (US session)  ->  NEUTRAL for India
+  Reason: ADRs averaged -0.59% in the US session; best MakeMyTrip +1.1%, worst ICICI Bank ADR -1.0% -- hints at how IT and private banks may open
+  Infosys ADR                     13.41 $   -0.96%
+  Wipro ADR                        2.26 $   -0.88%
+  HDFC Bank ADR                   28.37 $   -0.80%
+  ICICI Bank ADR                  37.51 $   -1.00%
+  Dr Reddy's ADR                  15.53 $   -0.96%
+  MakeMyTrip                      53.02 $   +1.05%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 5 Middle East / Hormuz escalation headlines (vs 3 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party  [BBC +5 more, Thu 03:11]
+    - Ukraine, US and Europe weigh peace talks with Russia  [Al Jazeera +1 more, Thu 07:36]
+    - ‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister  [The Guardian +1 more, Thu 04:36]
+    - Eight killed, 78 injured in missile and drone attack on Russia’s Taganrog  [سانا +1 more, Thu 01:14]
+    - Eisenkot coalition deal vows to thwart nuclear Iran, dismantle Hamas, strengthen international ties  [The Times of Israel +1 more, Wed 18:59]
+    - U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says  [CNBC, Thu 08:51]
+    - Any Iran nuclear agreement is just ‘piece of paper’ without IAEA checks, Grossi says  [The National, Thu 08:18]
+  India:
+    - Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels  [Livemint +1 more, Thu 08:27]
+    - US Fed meeting: What FOMC rate outcome means for Sensex, Nifty, gold, silver rates in India? Check targets, stop-loss  [Livemint +1 more, Thu 01:27]
+    - Nifty 50 fell 6% the last time US Fed hiked rates by 25 bps; will Dalal Street see a repeat in December?  [Livemint +1 more, Wed 23:21]
+    - India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say  [Reuters +7 more, Wed 19:13]
+    - Rupee ends flat, forward premiums slip with focus turning to Fed decision  [Reuters +1 more, Wed 15:37]
+  Global:
+    - US Federal Reserve raises interest rates in final meeting of the year  [Al Jazeera +6 more, Thu 06:23]
+    - Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump’s pressure  [AP News +23 more, Thu 04:22]
+    - Federal Reserve Stays the Course With Second Rate Hike  [KBRA +6 more, Thu 02:30]
+    - Watch US Federal Reserve Raises Benchmark Rate 25 Basis Points  [Bloomberg.com +1 more, Thu 01:45]
+
+8. ECONOMIC DATA  ->  BEARISH for India
+  Reason: 7 headlines say data came in HOTTER than expected -- rate-hike fears, higher yields, foreign money cautious on India
+  Released since yesterday (biggest first):
+    - India retail inflation crosses 6%: RBI's big rate hike explained | Business Matters  [The Hindu +1 more, Wed 21:49]
+    - New Zealand Dollar holds losses below 0.5450 as Fed delivers hawkish rate hike, US CPI data eyed  [FXStreet +1 more, Thu 07:00]
+    - CPI preview: Inflation may ease in November, but don't cheer yet  [Seeking Alpha +1 more, Wed 22:47]
+    - India retail inflation crosses 6%: RBI's big rate hike explained | Business Matters  [The Hindu, Wed 21:49]
+  Due today / coming up:
+    - Euro fails near 1.0900 as USD stalls post-FOMC slide ahead of US CPI report  [www.tmgm.com +4 more, Thu 07:16]
+    - Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision  [Bloomberg.com +2 more, Thu 03:00]
+    - Nasdaq Climbs on Chip Gains as S&P 500 Stalls Ahead of Fed Decision  [FXEmpire, Thu 05:13]
+    - U.S. CPI outlook points to November dip as Fed rate path stays in focus  [Traders Union, Thu 03:24]

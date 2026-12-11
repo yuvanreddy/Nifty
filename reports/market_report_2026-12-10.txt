@@ -1,0 +1,196 @@
+MARKET DAY REPORT -- Thursday 10 Dec 2026
+Generated 17:00
+======================================================================
+
+WHAT MOVED THE MARKET TODAY
+- Nifty fell 0.94% to 25,719.45.
+- News: 464 headlines, 77 positive / 101 negative (net -31). Tone leans negative.
+- Most-covered themes: Global markets / Fed (79), RBI / SEBI / policy (66), Market wrap (57).
+- Brent (BZ=F, Yahoo) 90.01 (+0.35%) -- move too small to read anything into.
+- (Keyword summary. Add ANTHROPIC_API_KEY to .env for a written explanation of why the market moved.)
+
+======================================================================
+
+1. MARKET CLOSE
+  NIFTY 50                        25,719.45   -0.94%
+  SENSEX                          83,968.29   -0.64%
+  BANK NIFTY                      63,869.55   -0.66%
+  INDIA VIX                           14.52   +0.48%
+  Sectors (best to worst):
+    Auto                          28,235.90   -0.08%
+    PSU Bank                       9,790.10   -0.09%
+    Pharma                        30,259.00   -0.44%
+    FMCG                          49,034.35   -0.46%
+    Energy                        36,734.00   -0.57%
+    Realty                           936.00   -0.64%
+    Fin Services                  28,524.75   -0.88%
+    Infra                          9,311.75   -1.33%
+    Metal                         11,744.85   -1.62%
+    IT                            34,495.10   -1.85%
+
+2. NIFTY 50 MOVERS
+  Breadth: 13 up / 37 down of 50
+  Top gainers:
+    BEL                              419.30   +1.85%
+    M&M                            3,406.00   +1.19%
+    MARUTI                        13,659.00   +1.18%
+    ETERNAL                          406.65   +1.07%
+    GRASIM                         3,171.10   +1.02%
+  Top losers:
+    RELIANCE                       1,278.80   -3.48%
+    JSWSTEEL                       1,315.00   -3.21%
+    HCLTECH                        1,556.50   -3.00%
+    INFY                           1,228.00   -1.98%
+    HINDALCO                         910.40   -1.92%
+
+  Nifty 50 stocks in the news (17 of 50):  tone = headline wording, move = what the stock actually did
+    RELIANCE      -3.48%  BEARISH  5 headline(s)
+        Reliance slips 3%, trades lower for third day; down 8% thus far in December
+    ETERNAL       +1.07%  BULLISH  4 headline(s)
+        HAL, Eternal, Coforge, Nykaa: 20 stocks in NIFTY 500 hit 52-week high on December 10
+    INFY          -1.98%  MIXED    4 headline(s)
+        Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower
+    MARUTI        +1.18%  BEARISH  3 headline(s)  <- moved against the news
+        Maruti Interior Products Adopts H1 FY27 Results; Sales Fall 26.3%
+    JSWSTEEL      -3.21%  NEUTRAL  3 headline(s)
+        Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top los
+    HCLTECH       -3.00%  BEARISH  2 headline(s)
+        Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower
+    TCS           -0.85%  BEARISH  2 headline(s)
+        Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower
+    COALINDIA     -0.85%  BULLISH  2 headline(s)  <- moved against the news
+        Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan
+    ICICIBANK     -0.32%  NEUTRAL  2 headline(s)
+        FD interest rates: ICICI Bank, Canara Bank, Punjab & Sind Bank raise rates after RBI's 50 bps...
+    TITAN         +1.01%  NEUTRAL  2 headline(s)
+        Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More
+    ADANIPORTS    -1.37%  NEUTRAL  1 headline(s)
+        Best Port Stocks in India 2027: Adani Ports, JSW Infra and Pipavav
+    GRASIM        +1.02%  NEUTRAL  1 headline(s)
+        Grasim Industries Share Price
+    NTPC          -1.34%  NEUTRAL  1 headline(s)
+        Best Hydro Power Stocks in India 2027: NHPC, SJVN, NTPC and More
+    POWERGRID     -1.90%  NEUTRAL  1 headline(s)
+        Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis
+    SBIN          -0.18%  NEUTRAL  1 headline(s)
+        Bank holiday today: Are SBI, HDFC closed in Gangtok on Thursday, 10 December for Losoong festival? Check RBI c
+    ... and 2 more (all in nifty50_daily_log.csv)
+
+3. GLOBAL & MACRO
+  S&P 500 (last US session)        7,258.07   +0.01%
+  Nasdaq                          24,063.38   +0.16%
+  Dow Jones                       50,735.17   -0.01%
+  Nikkei                          59,814.04   +0.77%
+  Hang Seng                       22,424.43   -0.08%
+  FTSE 100                        10,951.34   -0.24%
+  DAX                             25,850.01   -0.48%
+  Brent crude ($)                     90.01   +0.35%
+  Gold ($)                         3,807.20   +0.14%
+  USD-INR                             92.68   +0.15%
+  Dollar index                       104.78   +0.13%
+  US 10y yield                        4.94%     -6 bp
+
+4. FII / DII (cash market, provisional, Rs crore)
+  FII: net BUY 3,412 cr  (09-Dec-2026)
+  DII: net SELL 654 cr  (09-Dec-2026)
+  (these look like the previous session's figures -- today's usually come out in the evening)
+
+5. NEWS (464 stories from 12 feeds, since Wed 09 Dec 17:00)
+
+  IPOS / LISTINGS (12)
+        09:00  SEBI seeks clarification from KKR-backed Serentica over InvIT IPO  [Moneycontrol.com +1 more]
+        14:55  Elite entry! NSE enters  ₹6 lakh crore m-cap club; 9th most valuable company now - Top 10 list; up 38% from IPO price  [LiveMint Markets]
+  +     14:21  India IPO market set for third straight record year, bankers see stronger 2027  [LiveMint Markets]
+        12:35  Atomberg IPO: Can India's premium fan-maker justify its  ₹7,000-crore valuation?  [LiveMint Markets]
+        12:10  Table Space Gets SEBI Nod For ₹800 Cr+ IPO  [Inc42 +2 more]
+        12:10  Tata Sons IPO letter to RBI to mention legal battle with Tata Trusts as a hurdle  [Fortune India +1 more]
+  +     13:47  Glass Wall Systems share price jumps 17%; stock rallies 65% from IPO price — What’s driving the surge?  [LiveMint Markets +1 more]
+  +     12:55  FIBE IPO opens: Strong growth, scalable model underpin 'Subscribe' call  [Business Standard +1 more]
+           ... and 4 more
+
+  RBI / SEBI / POLICY (66)
+  -     08:28  GIFT Nifty signals weak start for Sensex, Nifty after US Fed rate hike; Asian markets rally, Brent below...  [Moneycontrol.com +2 more]
+        16:38  FD interest rates: ICICI Bank, Canara Bank, Punjab & Sind Bank raise rates after RBI's 50 bps...  [Moneycontrol.com]
+  +     15:53  State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation  [ET Markets +1 more]
+        13:06  India's Tata Sons to tell RBI it will list within six months of shareholder approval, sources say  [Reuters +5 more]
+  -     09:33  Indian Stock Market After US Fed Rate Hike: Nifty And Sensex Opened Flat To Lower; Sectors In Focus  [Outlook Money +3 more]
+  -     08:35  Pre-Market 10 December 2026: GIFT Nifty Signals Negative Opening as Markets Assess Fed Rate Hike and 2027 Outlook  [Kotak Neo +3 more]
+  -     08:27  Fed rate hike impact on Indian stock market: How will Nifty and Bank Nifty react? Check support, resistance levels  [LiveMint Markets +2 more]
+        07:01  RBI fixes premature redemption price of SGB 2019-20 Series VII at Rs 12,887 per unit  [News On AIR +1 more]
+           ... and 58 more
+
+  FII / DII FLOWS (8)
+  +     15:02  Sensex Gives Up 750 Pts From High, IT Sell-Off Weighs, MF Inflows Slow | Closing Bell  [Moneycontrol.com]
+        13:38  Earnings growth, FII flows can see Nifty 50 hit 29,000 in 2027: Macquarie  [Business Standard +3 more]
+  +     00:37  Trade Setup for Today: GIFT Nifty Signals Gap-Up Amid Wall Street Rally and DII Buying as of December 9, 2026  [scanx.trade +1 more]
+  + Wed 17:45  Nifty Consolidates Near 25,900: IT Rally, FII Buying, Swiggy Restructuring & UPL's Big Reset  [ET Now]
+  + Wed 21:00  FPI Inflows Hit Record High in November: Which Sectors Attracted the Most Foreign Money?  [Trade Brains]
+  - Wed 20:20  FII shares drops to 14-year low of 15.88%, domestic mutual funds reach all-time high of 11.58% in June 2026: PRIME Database  [ANI News]
+    Wed 19:49  FIIs net buy ₹3,412 cr, DIIs net sell ₹654 cr ahead of Fed’s rate decision  [The Financial Express]
+  +     12:06  Equity mutual fund inflows plunge 79% to ₹6,929 crore in November  [Business Standard Markets]
+
+  RESULTS / EARNINGS (32)
+        11:23  SpiceJet shares suspended on BSE:  ₹705 cr Q4 loss, auditor resignation and flight halt deepen crisis  [LiveMint Markets]
+        12:37  Sandhar Technologies NSE:SANDHAR Q2 FY27 Results Resubmission  [Kalkine India +4 more]
+  -     13:46  Coforge shares fall 3% amid Fed hike, Jefferies' concerns over AI revenue  [Business Standard +1 more]
+  -     12:29  Nifty Earnings Growth At 18%? Prashasta Seth Flags Crude, Inflation Risks | Profit Exclusive  [شبكة تواصل الإخبارية]
+        11:20  India Inc Profits Outrun GDP Growth, but Headwinds Are Building  [Univest +1 more]
+        07:47  India Inc.’s profit party faces GDP test  [Livemint]
+    Wed 21:42  AIRPRO TECHNOLOGY INDIA Q2 Results  [Livemint]
+        16:31  UPSC Editorial Analysis: Corporate Profits vs. Worker Wages in India  [INSIGHTS IAS]
+           ... and 24 more
+
+  GLOBAL MARKETS / FED (79)
+  -     16:33  Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top losers  [BusinessLine]
+        13:25  Stocks to buy: Kotak Neo picks JSW Steel, Indian Hotels and Maruti Suzuki as US Fed hikes rates; check target, stop loss  [LiveMint Markets]
+  -     16:14  Closing Bell: Sensex Falls Over 60 Points, Nifty 50 Snap 4-Day Streak as U.S. Fed Rate Outlook Hits Market Sentiment  [Dalal Street Investment Journal]
+        15:34  Stock Market LIVE Updates, Sensex Today: Sensex, Nifty Close In Red As US Fed Hikes Interest Rate  [NDTV +7 more]
+        10:12  Sensex slips nearly 300 points as Fed hike weighs on IT stocks  [The Week +3 more]
+  +     09:55  Sensex, Nifty see modest gains after US Fed move, IT stocks weigh on sentiment  [BusinessLine +1 more]
+  -     09:31  Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print  [LiveMint Markets +2 more]
+  -     07:58  Rupee buoyed by flows, retreat in US yields despite hawkish Fed  [ET Markets +1 more]
+           ... and 71 more
+
+  INDIA ECONOMY / GOVT (26)
+        11:34  India’s aviation growth faces headwinds despite 7% GDP expansion, says IATA  [BusinessLine +1 more]
+  -     02:59  CareEdge Raises India's FY27 GDP Growth Forecast To 7.4%, Flags Inflation Risks  [BW Businessworld +4 more]
+        15:42  ZF CV India receives ₹1.05 Cr GST demand and penalty for FY23  [scanx.trade +1 more]
+        10:08  Food inflation broadens as India’s home-cooked thali costs surge 11% in November: Crisil Intelligence  [AgroSpectrum India +1 more]
+        16:21  8th Pay Commission may add 0.4-0.6% of GDP to Centre’s fiscal burden in FY28: Icra  [Fortune India]
+  +     12:36  Manufacturing key to Viksit Bharat 2047, strong GDP growth reinforces India’s outlook: Experts  [SME Futures]
+  +     10:57  India’s retail inflation likely rises to 6.3% in November; sugar among food items facing price pressure  [ChiniMandi]
+        10:07  GST Refund Reforms: Input Services and Capital Goods ITC Refunds, Benefits and Limitations  [TaxGuru]
+           ... and 18 more
+
+  CRUDE / COMMODITIES / RUPEE (53)
+  +     09:54  Rupee rises 12 paise to 92.46 against US dollar in early trade  [ET Markets +2 more]
+        16:41  MCX Gold trades below ₹1.30 lakh per 10 gram, crude oil remains rangebound; check trade setup for Dec 10  [Upstox +2 more]
+        09:53  Crude oil price today: Brent futures edge up despite US inventory build-up  [BusinessLine +5 more]
+  - Wed 19:04  Diesel prices fall again as crude oil drops below $90 amid Iran war  [FleetOwner +1 more]
+        14:41  Brent Crude Trades Below $90 as Rising US Inventories Deepen Oversupply Concerns  [Investors King]
+  +     13:16  Gold Prices In India: Just 1% Higher Than A Year Ago, But 139% Above December 2022 Levels  [NDTV Profit]
+        10:45  WTI drifts lower below $81.50 as US crude stocks rise  [FXStreet]
+        09:49  Brent Crude Oil Faces Negative Pressure – Analysis –10-12-2026  [Economies.com +4 more]
+           ... and 45 more
+
+  MARKET WRAP (57)
+  -     16:26  Sensex Crashes 673 Points, Nifty Falls Below 25,800  [HDFC Sky +4 more]
+  -     07:08  Sensex Today | Nifty 50 | Stock Market Highlights: Sensex tumbles 694 pts, Nifty ends below 25,750; RIL, JSW Steel fall 4% each  [ET Markets +1 more]
+  -     12:59  Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower  [Kotak Neo]
+  +     11:56  Nifty IT Climbs 3% As Infosys, LTM Lead Sectoral Rally  [BW Businessworld]
+  -     11:12  Stock Markets Today: Sensex, Nifty turn negative on IT, metal sell-off  [Rediff.com +4 more]
+  -     16:14  Sensex Today Plunges 672 Points | Nifty Below 25,750 | 3 Reasons Why Indian Share Market Is Falling  [Equitymaster]
+        15:33  MMTC Shares Rise 3.66% Despite 600-Point Sensex Fall  [Equitypandit]
+        15:24  HAL, Eternal, Coforge, Nykaa: 20 stocks in NIFTY 500 hit 52-week high on December 10  [Upstox]
+           ... and 49 more
+
+  STOCKS / SECTORS / OTHER (131)
+        11:37  Explained: What will happen to SpiceJet shareholders' money after BSE trading suspension? 2 scenarios  [LiveMint Markets +1 more]
+        08:02  Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis  [Business Standard Markets +1 more]
+        14:23  Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan  [APAC Media +1 more]
+  +     11:52  NSE's market value crosses ₹6 trillion for first time on record rally  [Business Standard +1 more]
+        10:03  SpiceJet stock suspended from trading on BSE; co appeals order before SAT  [Business Standard Markets]
+    Wed 22:00  Canara Bank Share Price Today, Canara Bank Stock Price Live NSE/BSE Updates  [The Economic Times]
+    Wed 17:05  Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More  [Univest +1 more]
+  -     14:57  Reliance slips 3%, trades lower for third day; down 8% thus far in December  [Business Standard +1 more]
+           ... and 123 more

@@ -1,0 +1,112 @@
+PRE-MARKET REPORT -- Friday 11 Dec 2026
+Generated 08:55  |  overnight window since Thu 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): DOWN, gap of roughly -32 to -0 pts  [GIFT direction right 13 of 20 days]
+- Day bias from the other cues: -3.5 (leans DOWN; GIFT left out, rupee counts half)
+- Combined score -4 (8 sections, each -1 / 0 / +1)
+- Outlook: NEGATIVE -- most overnight cues point to a weak opening
+- Supporting: CRUDE OIL
+- Against: US MARKETS, RUPEE vs DOLLAR, INDIAN ADRs (US session), WAR UPDATES & NEWS, ECONOMIC DATA
+- Gap history: of 15 gap days, 5 reversed by the close -- gaps have mostly carried on.
+
+======================================================================
+
+1. US MARKETS  ->  BEARISH for India
+  Reason: US closed lower (avg -3.02%); futures are down -0.59% now
+  S&P 500                      7,046.57   -2.91%
+  Nasdaq                      23,334.34   -3.03%
+  Dow Jones                   49,148.59   -3.13%
+  S&P futures (now)            7,017.25   -0.51%
+  Nasdaq futures (now)        25,769.75   -0.94%
+  Dow futures (now)           49,030.00   -0.31%
+  Asia this morning:
+    Nikkei                    57,888.12   -3.22%
+    Kospi                      5,103.56   -4.63%
+    Hang Seng                 22,069.42   -1.58%
+  Headlines:
+    - Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Fri 06:39]
+    - US Stock Market Today: Dow Jones, S&P 500 and Nasdaq Crash as US Inflation and AI Concerns Trigger Sell-Off  [Kotak Neo +2 more, Fri 08:43]
+    - US stocks tumble, KOSPI sinks 4.9%: How Nvidia’s AI warning sparked a global selloff  [The Financial Express, Fri 08:29]
+
+2. CRUDE OIL  ->  BULLISH for India
+  Reason: Brent -1.98% to $88 -- lower import bill; helps OMCs, paints, aviation, rupee
+  Brent                           88.39 $   -1.98%
+  WTI                             80.11 $   -2.20%
+  Headlines:
+    - UWTU - REX 3x Long Crude Oil No K-1 ETNs Stock Price and Quote  [Finviz +7 more, Fri 07:40]
+    - Crude Oil Prices Expected to Ease in 2027  [WSJ +5 more, Fri 01:37]
+    - OPEC Fund approves record US$1.85 billion in fourth quarter financing  [Yahoo Finance +3 more, Thu 19:53]
+
+3. BOND YIELDS  ->  NEUTRAL for India
+  Reason: US 10y at 4.93% (-1 bp) -- change too small to matter
+  US 10y yield                    4.93%     -1 bp
+  US 30y yield                    5.30%     -1 bp
+  US 5y yield                     4.78%     +0 bp
+  Headlines:
+    - U.S. Treasury Yields Rise on Wall Street Optimism; Eurozone Yields Shake off Lower Inflation Data  [WSJ +4 more, Thu 22:14]
+    - US Treasury yields steady as traders expect 3.8% US inflation after Fed hike | Hindustan Times  [Hindustan Times +5 more, Thu 15:58]
+    - 10-year yield to 6%? Stubborn inflation keeps rate risk elevated  [CNBC +1 more, Thu 20:35]
+
+4. RUPEE vs DOLLAR  ->  BEARISH for India
+  Reason: USD-INR 92.66 (+0.17%) -- rupee weakening, a sign of outflows / dollar demand; dollar index -0.04%
+  USD-INR                         92.66   +0.17%
+  Dollar index                   105.63   -0.04%
+  Headlines:
+    - Rupee's anti-AI trade tailwind offers buffer against biggest dollar surge this year  [Reuters +4 more, Fri 08:35]
+    - Rupee appreciates by 19 paise against US dollar  [News On AIR +7 more, Thu 20:59]
+    - State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation  [Reuters +2 more, Thu 15:35]
+
+5. GIFT NIFTY  ->  NEUTRAL for India
+  Reason: GIFT Nifty -20 pts vs Nifty's close -> roughly flat opening indicated
+  GIFT Nifty yesterday close      25,678.50
+  GIFT Nifty now                  25,699.50  +0.08%
+  Nifty 50 yesterday close        25,719.45
+  Points to Nifty close                 -20  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - Pre-Market 11 December 2026: GIFT Nifty Signals Weak Opening as Fed’s Hawkish Outlook and US Sell-Off Weigh on Sentiment  [Kotak Neo +2 more, Fri 08:31]
+    - GIFT Nifty falls 200 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI rout deepens  [Moneycontrol.com, Fri 07:57]
+    - Pre-Market Update: GIFT Nifty Signals Gap-Down as U.S. Inflation Revives Fed Rate Concerns  [Dalal Street Investment Journal +1 more, Fri 07:47]
+
+6. INDIAN ADRs (US session)  ->  BEARISH for India
+  Reason: ADRs averaged -2.15% in the US session; best MakeMyTrip +0.3%, worst Wipro ADR -4.0% -- hints at how IT and private banks may open
+  Infosys ADR                     13.02 $   -2.91%
+  Wipro ADR                        2.17 $   -3.98%
+  HDFC Bank ADR                   27.74 $   -2.22%
+  ICICI Bank ADR                  37.03 $   -1.28%
+  Dr Reddy's ADR                  15.09 $   -2.83%
+  MakeMyTrip                      53.19 $   +0.32%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 4 Middle East / Hormuz escalation headlines (vs 0 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - BSF seizes 10 China-made drones being smuggled into India from Bangladesh; 3 held  [ThePrint +4 more, Thu 20:42]
+    - After Tibet, 4.3 magnitude earthquake struck China  [The Times of India +1 more, Fri 06:28]
+    - Ganga: India-Bangladesh water treaty set to expire with no deal in sight  [BBC, Fri 06:12]
+    - 'Modi Playing Carney Vs Trump': Abhijit Iyer-Mitra Decodes India’s Trade Deal Moves I Canada FTA  [The Times of India, Thu 23:31]
+    - Modi's Mineral Masterplan: Canada Trade Deal Hides India's Critical Mineral Prize With Eye On China  [The Times of India, Thu 21:53]
+    - Iran's Army spokesman says possibility of new US attack cannot be ruled out  [chinadailyhk, Fri 08:20]
+    - Modi’s ‘missile man’ to propel MEA  [The New Indian Express, Fri 07:19]
+  India:
+    - State-run lender's strong dollar bids drag rupee, fuel RBI intervention speculation  [Reuters +2 more, Thu 15:35]
+    - Stock market outlook today, 11 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Fri 06:39]
+    - Tata Sons to complete listing plans within 180 days of nod; Holdco submits IPO roadmap to RBI ahead of de  [The Times of India +5 more, Fri 06:34]
+    - India's Tata Sons formally tells central bank of plans to list, source says  [Reuters +1 more, Fri 05:12]
+    - Nifty IT Live | NSE Nifty IT Index Today - S&P CNX Nifty IT  [The Economic Times +1 more, Thu 23:11]
+  Global:
+    - Wall street tumbles 3% amid AI fears and interest hike; Trump blames Fed's 'insane' policy rates  [The Times of India +6 more, Fri 06:13]
+    - Wall Street WhatsApp Retention Rules to Get SEC Overhaul  [Bloomberg.com +1 more, Fri 00:27]
+    - Wall Street banks secure contentious capital win as Fed finalizes overhaul  [CNBC +2 more, Thu 23:37]
+    - The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high  [Scripps News +1 more, Fri 07:22]
+
+8. ECONOMIC DATA  ->  BEARISH for India
+  Reason: 10 headlines say data came in HOTTER than expected -- rate-hike fears, higher yields, foreign money cautious on India
+  Released since yesterday (biggest first):
+    - Gold remains under pressure as US CPI data backs Fed’s hawkish stance  [FXStreet +2 more, Thu 19:44]
+    - US consumer prices fall 0.1% on cheaper gas, core CPI eases  [The Business Times +2 more, Thu 20:16]
+    - Headline CPI eases slightly in November, as expected; inflation remains elevated  [Seeking Alpha +2 more, Thu 19:02]
+    - The CPI Was Negative In November Due To Energy, Many Items Hot - TalkMarkets  [Howl.Link +1 more, Fri 04:09]
+  Due today / coming up:
+    - Bitcoin Whales Make Major Accumulation Moves Ahead of US CPI Report  [Crypto Economy +1 more, Fri 06:35]
+    - Differences in INDIA bloc: Congress eyes RJD, NCP(SP) exit; CPI(M) pushes for unity | India News  [Hindustan Times, Fri 08:03]
