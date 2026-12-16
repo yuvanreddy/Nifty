@@ -5,6 +5,10 @@ auto_trader.py -- turns the December rules into orders, on Kite.
                                      # order it WOULD place; sends nothing to Kite
     python auto_trader.py --live     # LIVE mode: real orders -- only works when
                                      # volume_config.py also has AUTO_MODE = "LIVE"
+    python auto_trader.py --strategy ALL
+                                     # TEST strategy: paper-trades EVERY bot alert
+                                     # (all 3 slots, no trend filter) with the same
+                                     # exits; LOG mode only. Its files end in _all.
 
 Run it from cron at 09:58 on weekdays. It waits for today's 10:00 trend check
 (trend_log.csv), then follows the rules below, then exits by itself.
@@ -68,6 +72,7 @@ MIN_PREMIUM          = C("AUTO_MIN_PREMIUM", 80.0)
 ENTRY_FROM           = C("AUTO_ENTRY_FROM", "10:00")
 ENTRY_UNTIL          = C("AUTO_ENTRY_UNTIL", "10:45")
 MAX_CHASE_PCT        = C("AUTO_MAX_CHASE_PCT", 10.0)  # skip if already up this much
+MAX_ALERT_AGE_MIN    = C("AUTO_MAX_ALERT_AGE_MIN", 5)  # ignore alerts older than this (restarts)
 SL_PCT               = C("AUTO_SL_PCT", 20.0)
 T1_PCT               = C("AUTO_T1_PCT", 20.0)
 TRAIL_START_PCT      = C("AUTO_TRAIL_START_PCT", 50.0)
@@ -85,8 +90,13 @@ EXCHANGE             = C("EXCHANGE", "NFO")
 INDEX_NAME           = C("INDEX_NAME", "NIFTY")
 TRADE_LOG            = FOLDER / C("TRADE_LOG_FILE", f"{INDEX_NAME.lower()}_trade_log.csv")
 
+STRATEGY             = C("AUTO_STRATEGY", "TREND")   # "TREND" or "ALL" (test)
+ALL_MAX_TRADES       = C("AUTO_ALL_MAX_TRADES", 3)
+ALL_ENTRY_FROM       = C("AUTO_ALL_ENTRY_FROM", "09:15")
+ALL_ENTRY_UNTIL      = C("AUTO_ALL_ENTRY_UNTIL", "15:00")
+
 TREND_LOG = FOLDER / "trend_log.csv"
-EVENT_LOG = FOLDER / "auto_trades.csv"
+EVENT_LOG = FOLDER / "auto_trades.csv"       # renamed per strategy in main()
 STATE     = FOLDER / "auto_state.json"
 KILL_FILE = FOLDER / "STOP_TRADING"
 TICK = 0.05
@@ -111,13 +121,13 @@ def tick_up(x):
 # ---------------------------------------------------------------
 # Logging + email
 # ---------------------------------------------------------------
-EVENT_FIELDS = ["date", "time", "mode", "event", "symbol", "lot", "qty", "price", "pnl_rs", "detail"]
+EVENT_FIELDS = ["date", "time", "mode", "strategy", "event", "symbol", "lot", "qty", "price", "pnl_rs", "detail"]
 MODE_TXT = "LOG"
 
 
 def log(event, symbol="", lot="", qty="", price="", pnl="", detail=""):
     row = {"date": date.today().isoformat(), "time": now().strftime("%H:%M:%S"),
-           "mode": MODE_TXT, "event": event, "symbol": symbol, "lot": lot, "qty": qty,
+           "mode": MODE_TXT, "strategy": STRATEGY, "event": event, "symbol": symbol, "lot": lot, "qty": qty,
            "price": price if price == "" else round(float(price), 2),
            "pnl_rs": pnl if pnl == "" else round(float(pnl)), "detail": detail}
     new = not EVENT_LOG.exists()
@@ -133,7 +143,7 @@ def log(event, symbol="", lot="", qty="", price="", pnl="", detail=""):
 def mail(subject, body):
     try:
         if alerts and hasattr(alerts, "send_report"):
-            alerts.send_report(f"[AUTO {MODE_TXT}] {subject}", body)
+            alerts.send_report(f"[AUTO {MODE_TXT}{'' if STRATEGY == 'TREND' else ' ' + STRATEGY}] {subject}", body)
     except Exception as e:
         print(f"[warn] email failed: {e}")
 
@@ -149,8 +159,7 @@ def load_state():
     except Exception:
         pass
     return {"date": date.today().isoformat(), "phase": "START", "side": None,
-            "symbol": None, "entry": None, "lots": [], "checkpoint_done": False,
-            "realised": 0.0, "skipped": [], "or_checked": ""}
+            "positions": [], "realised": 0.0, "seen": [], "or_checked": ""}
 
 
 def save_state(s):
@@ -333,41 +342,51 @@ class Trader:
         # the index whose opening range trend_log.csv describes (Sensex folders:
         # set AUTO_INDEX_TOKEN = 265 in volume_config.py if trend_backtest is still Nifty's)
         self.index_token = C("AUTO_INDEX_TOKEN", getattr(tb, "NIFTY_TOKEN", None))
+        if STRATEGY == "ALL":
+            self.entry_from, self.entry_until, self.max_trades = ALL_ENTRY_FROM, ALL_ENTRY_UNTIL, ALL_MAX_TRADES
+        else:
+            self.entry_from, self.entry_until, self.max_trades = ENTRY_FROM, ENTRY_UNTIL, 1
 
     # ---- helpers ------------------------------------------------
-    def open_lots(self):
-        return [l for l in self.s["lots"] if l["status"] == "OPEN"]
-
     def save(self):
         save_state(self.s)
 
-    def unrealised(self, ltp):
-        return sum((ltp - self.s["entry"]) * l["qty"] for l in self.open_lots())
+    @staticmethod
+    def open_lots(pos):
+        return [l for l in pos["lots"] if l["status"] == "OPEN"]
 
-    def close_lot(self, lot, reason):
+    def open_positions(self):
+        return [p for p in self.s["positions"] if self.open_lots(p)]
+
+    def unrealised(self, prices):
+        return sum((prices[p["symbol"]] - p["entry"]) * l["qty"]
+                   for p in self.open_positions() for l in self.open_lots(p))
+
+    def close_lot(self, pos, lot, reason):
         """Cancel this lot's exchange stop, then sell -- never both."""
-        sym = self.s["symbol"]
+        sym = pos["symbol"]
         if self.b.cancel(lot["sl_id"]):
             px = self.b.sell(sym, lot["qty"])
             how = reason
         else:                                   # stop had already executed
             _, px = self.b.sl_status(lot["sl_id"])
             how = "stop-loss (filled at exchange)"
-        pnl = (px - self.s["entry"]) * lot["qty"]
-        lot.update(status="CLOSED", exit=px, reason=how)
+        pnl = (px - pos["entry"]) * lot["qty"]
+        lot.update(status="CLOSED", exit=px, reason=how, pnl=pnl)
         self.s["realised"] += pnl
         log("EXIT", sym, lot["n"], lot["qty"], px, pnl, how)
         self.save()
 
-    def close_all(self, reason):
-        for lot in self.open_lots():
-            try:
-                self.close_lot(lot, reason)
-            except Exception as e:
-                log("ERROR", self.s["symbol"], lot["n"], detail=f"exit failed: {e}")
-                mail("EXIT FAILED -- check Kite now", f"{self.s['symbol']} lot {lot['n']}: {e}")
+    def close_all(self, reason, positions=None):
+        for pos in positions or self.open_positions():
+            for lot in self.open_lots(pos):
+                try:
+                    self.close_lot(pos, lot, reason)
+                except Exception as e:
+                    log("ERROR", pos["symbol"], lot["n"], detail=f"exit failed: {e}")
+                    mail("EXIT FAILED -- check Kite now", f"{pos['symbol']} lot {lot['n']}: {e}")
 
-    # ---- step 1: wait for the 10:00 trend signal ------------------
+    # ---- the 10:00 trend signal (TREND strategy) -------------------
     def get_trend(self):
         while now().time() <= hm(TREND_WAIT_UNTIL):
             row = todays_trend()
@@ -376,20 +395,38 @@ class Trader:
             _time.sleep(15)
         return None
 
-    # ---- step 2: find an alert and buy ---------------------------
+    # ---- find alerts and buy ---------------------------------------
     def try_entry(self):
-        side = self.s["side"]
-        want = "CE" if side == "UP" else "PE"
+        want = None
+        if STRATEGY == "TREND":
+            want = "CE" if self.s["side"] == "UP" else "PE"
         for r in todays_alerts():
-            sym = r.get("tradingsymbol", "")
-            if sym in self.s["skipped"] or r.get("type") != want:
+            if len(self.s["positions"]) >= self.max_trades:
+                return
+            key = f"{r.get('time', '')}|{r.get('tradingsymbol', '')}"
+            if key in self.s["seen"]:
                 continue
+            sym = r.get("tradingsymbol", "")
             t = r.get("time", "")[:5]
-            if not (ENTRY_FROM <= t <= ENTRY_UNTIL):
+            if not (self.entry_from <= t <= self.entry_until):
+                continue
+            self.s["seen"].append(key)
+            self.save()
+            try:
+                at = datetime.combine(date.today(), datetime.strptime(r.get("time", "")[:8], "%H:%M:%S").time())
+                age = (now() - at).total_seconds() / 60
+            except ValueError:
+                age = 0
+            if age > MAX_ALERT_AGE_MIN:
+                log("SKIP", sym, detail=f"alert {t}: {age:.0f} min old (bot was not running?)")
                 continue
             entry_alert = float(r.get("entry") or 0)
             why = None
-            if entry_alert < MIN_PREMIUM:
+            if want and r.get("type") != want:
+                why = f"{r.get('type')} is against today's trend"
+            elif any(p["symbol"] == sym for p in self.open_positions()):
+                why = "already holding this contract"
+            elif entry_alert < MIN_PREMIUM:
                 why = f"premium {entry_alert} below {MIN_PREMIUM}"
             lots = LOTS
             if not why and r.get("expiry") == date.today().isoformat():
@@ -401,54 +438,47 @@ class Trader:
                 if ltp > entry_alert * (1 + MAX_CHASE_PCT / 100):
                     why = f"already {ltp / entry_alert * 100 - 100:.0f}% above the alert price"
             if why:
-                self.s["skipped"].append(sym)
-                log("SKIP", sym, detail=why)
-                self.save()
+                log("SKIP", sym, detail=f"alert {t}: {why}")
                 continue
-            return self.enter(sym, int(r.get("lot_size") or 0), lots, t)
-        return False
+            self.enter(sym, int(r.get("lot_size") or 0), lots, t)
 
     def enter(self, sym, lot_size, lots, alert_time):
         qty = lot_size * lots
         if qty <= 0:
             log("SKIP", sym, detail="lot size unknown")
-            self.s["skipped"].append(sym)
-            return False
+            return
         need = self.b.ltp(sym) * qty * 1.05
         if self.b.funds() < need:
             log("SKIP", sym, detail=f"not enough funds for Rs {need:,.0f}")
-            self.s["phase"] = "DONE"
-            self.save()
-            return False
+            return
         filled, avg = self.b.buy(sym, qty)
         if filled <= 0:
             log("SKIP", sym, detail="buy not filled")
-            self.s["skipped"].append(sym)
-            self.save()
-            return False
+            return
         lots = filled // lot_size
-        self.s.update(phase="OPEN", symbol=sym, entry=avg, lot_size=lot_size)
+        pos = {"symbol": sym, "entry": avg, "lot_size": lot_size, "alert": alert_time,
+               "checkpoint_done": False, "lots": []}
+        self.s["positions"].append(pos)
         log("ENTRY", sym, "", filled, avg, detail=f"alert {alert_time}, {lots} lot(s)")
         for n in range(1, lots + 1):
-            plan = "T1" if n == 1 and lots > 1 else ("TRAIL" if lots > 1 else "T1")
+            plan = "TRAIL" if (lots > 1 and n > 1) else "T1"
             trig = avg * (1 - SL_PCT / 100)
             sl_id = self.b.place_sl(sym, lot_size, trig)
-            self.s["lots"].append({"n": n, "qty": lot_size, "plan": plan, "sl_id": sl_id,
-                                   "trigger": tick_down(trig), "peak": avg, "status": "OPEN"})
+            pos["lots"].append({"n": n, "qty": lot_size, "plan": plan, "sl_id": sl_id,
+                                "trigger": tick_down(trig), "peak": avg, "status": "OPEN"})
             log("STOP", sym, n, lot_size, tick_down(trig),
                 detail=f"{'exchange stop placed' if MODE_TXT == 'LIVE' else 'stop (simulated)'} ({plan})")
         self.save()
         mail(f"ENTRY {sym} @ {avg:.2f}",
              f"Bought {filled} of {sym} at {avg:.2f} (alert {alert_time}).\n"
-             f"Stop {SL_PCT:.0f}% at {tick_down(avg * (1 - SL_PCT / 100))} on every lot (at the exchange).\n"
+             f"Stop -{SL_PCT:.0f}% at {tick_down(avg * (1 - SL_PCT / 100))} on every lot.\n"
              f"Lot 1 target +{T1_PCT:.0f}% = {tick_up(avg * (1 + T1_PCT / 100))}; "
              f"other lots trail after +{TRAIL_START_PCT:.0f}%.")
-        return True
 
-    # ---- step 3: manage the open position ------------------------
+    # ---- manage open positions -----------------------------------
     def index_back_inside(self, trend):
         """True if the last completed 5-min index candle closed back inside the opening range."""
-        if not (OR_EXIT and self.index_token and trend.get("or_low")):
+        if not (OR_EXIT and trend and self.index_token and trend.get("or_low")):
             return False
         t = now()
         bar_end = t.replace(second=0, microsecond=0, minute=t.minute - t.minute % 5)
@@ -474,22 +504,26 @@ class Trader:
         return close < float(trend["or_high"])
 
     def manage(self, trend):
-        sym, entry = self.s["symbol"], self.s["entry"]
-        ltp = self.b.ltp(sym)
+        positions = self.open_positions()
+        if not positions:
+            return
+        prices = {p["symbol"]: self.b.ltp(p["symbol"]) for p in positions}
 
         # stops that executed at the exchange
-        for lot in self.open_lots():
-            st, px = self.b.sl_status(lot["sl_id"], ltp)
-            if st == "FILLED":
-                pnl = (px - entry) * lot["qty"]
-                lot.update(status="CLOSED", exit=px, reason="stop-loss")
-                self.s["realised"] += pnl
-                log("EXIT", sym, lot["n"], lot["qty"], px, pnl, "stop-loss / trail stop (exchange)")
-            elif st == "CANCELLED":
-                log("ERROR", sym, lot["n"], detail="exchange stop was cancelled -- replacing it")
-                lot["sl_id"] = self.b.place_sl(sym, lot["qty"], lot["trigger"])
+        for pos in positions:
+            ltp = prices[pos["symbol"]]
+            for lot in self.open_lots(pos):
+                st, px = self.b.sl_status(lot["sl_id"], ltp)
+                if st == "FILLED":
+                    pnl = (px - pos["entry"]) * lot["qty"]
+                    lot.update(status="CLOSED", exit=px, reason="stop-loss", pnl=pnl)
+                    self.s["realised"] += pnl
+                    log("EXIT", pos["symbol"], lot["n"], lot["qty"], px, pnl, "stop-loss / trail stop")
+                elif st == "CANCELLED":
+                    log("ERROR", pos["symbol"], lot["n"], detail="exchange stop was cancelled -- replacing it")
+                    lot["sl_id"] = self.b.place_sl(pos["symbol"], lot["qty"], lot["trigger"])
         self.save()
-        if not self.open_lots():
+        if not self.open_positions():
             return
 
         t = now().time()
@@ -499,40 +533,43 @@ class Trader:
         if t >= hm(SQUARE_OFF):
             self.close_all(f"{SQUARE_OFF} square-off")
             return
-        if self.s["realised"] + self.unrealised(ltp) <= -DAILY_LOSS_LIMIT:
+        if self.s["realised"] + self.unrealised(prices) <= -DAILY_LOSS_LIMIT:
             self.close_all(f"daily loss limit Rs {DAILY_LOSS_LIMIT:,.0f}")
             return
-        try:
-            if self.index_back_inside(trend):
-                self.close_all("index closed back inside the opening range")
-                return
-        except Exception as e:
-            print(f"[warn] index check failed: {e}")
+        if STRATEGY == "TREND":
+            try:
+                if self.index_back_inside(trend):
+                    self.close_all("index closed back inside the opening range")
+                    return
+            except Exception as e:
+                print(f"[warn] index check failed: {e}")
 
-        for lot in self.open_lots():
-            lot["peak"] = max(lot["peak"], ltp)
-            if lot["plan"] == "T1" and ltp >= entry * (1 + T1_PCT / 100):
-                self.close_lot(lot, f"T1 +{T1_PCT:.0f}%")
-                continue
-            if lot["plan"] == "TRAIL" and lot["peak"] >= entry * (1 + TRAIL_START_PCT / 100):
-                new = tick_down(max(entry, lot["peak"] * (1 - TRAIL_PCT / 100)))
-                if new >= lot["trigger"] + entry * TRAIL_STEP_PCT / 100 and new < ltp:
-                    self.b.modify_sl(lot["sl_id"], new)
-                    log("TRAIL", sym, lot["n"], lot["qty"], new,
-                        detail=f"stop raised (best {lot['peak']:.2f})")
-                    lot["trigger"] = new
-
-        if not self.s["checkpoint_done"] and t >= hm(CHECKPOINT):
-            self.s["checkpoint_done"] = True
-            for lot in self.open_lots():
-                if ltp > entry:
-                    new = tick_down(entry)
-                    if new > lot["trigger"] and new < ltp:
+        for pos in self.open_positions():
+            sym, entry, ltp = pos["symbol"], pos["entry"], prices[pos["symbol"]]
+            for lot in self.open_lots(pos):
+                lot["peak"] = max(lot["peak"], ltp)
+                if lot["plan"] == "T1" and ltp >= entry * (1 + T1_PCT / 100):
+                    self.close_lot(pos, lot, f"T1 +{T1_PCT:.0f}%")
+                    continue
+                if lot["plan"] == "TRAIL" and lot["peak"] >= entry * (1 + TRAIL_START_PCT / 100):
+                    new = tick_down(max(entry, lot["peak"] * (1 - TRAIL_PCT / 100)))
+                    if new >= lot["trigger"] + entry * TRAIL_STEP_PCT / 100 and new < ltp:
                         self.b.modify_sl(lot["sl_id"], new)
+                        log("TRAIL", sym, lot["n"], lot["qty"], new,
+                            detail=f"stop raised (best {lot['peak']:.2f})")
                         lot["trigger"] = new
-                        log("CHECKPOINT", sym, lot["n"], lot["qty"], new, detail="in profit: stop moved to entry")
-                else:
-                    self.close_lot(lot, f"{CHECKPOINT} checkpoint: not in profit")
+            if not pos["checkpoint_done"] and t >= hm(CHECKPOINT):
+                pos["checkpoint_done"] = True
+                for lot in self.open_lots(pos):
+                    if ltp > entry:
+                        new = tick_down(entry)
+                        if new > lot["trigger"] and new < ltp:
+                            self.b.modify_sl(lot["sl_id"], new)
+                            lot["trigger"] = new
+                            log("CHECKPOINT", sym, lot["n"], lot["qty"], new,
+                                detail="in profit: stop moved to entry")
+                    else:
+                        self.close_lot(pos, lot, f"{CHECKPOINT} checkpoint: not in profit")
         self.save()
 
     # ---- the day --------------------------------------------------
@@ -543,73 +580,83 @@ class Trader:
         if self.s["phase"] == "DONE":
             print("Already done for today.")
             return
-        trend = self.get_trend()
-        if not trend:
-            log("SKIP", detail=f"no 10:00 trend check found by {TREND_WAIT_UNTIL}")
-            return
-        if trend["signal"] not in ("UP", "DOWN"):
-            log("NO TRADE", detail=f"10:00 check: {trend['signal']}")
-            self.s["phase"] = "DONE"
-            self.save()
-            return
-        if self.s["phase"] == "START":
-            self.s.update(phase="WAITING", side=trend["signal"])
-            log("TREND", detail=f"{trend['signal']} -- waiting for a "
-                                f"{'CE' if trend['signal'] == 'UP' else 'PE'} alert until {ENTRY_UNTIL}")
-            self.save()
+        trend = None
+        if STRATEGY == "TREND":
+            trend = self.get_trend()
+            if not trend:
+                log("SKIP", detail=f"no 10:00 trend check found by {TREND_WAIT_UNTIL}")
+                return
+            if trend["signal"] not in ("UP", "DOWN"):
+                log("NO TRADE", detail=f"10:00 check: {trend['signal']}")
+                self.s["phase"] = "DONE"
+                self.save()
+                return
+            if self.s["phase"] == "START":
+                self.s["side"] = trend["signal"]
+                log("TREND", detail=f"{trend['signal']} -- waiting for a "
+                                    f"{'CE' if trend['signal'] == 'UP' else 'PE'} alert until {ENTRY_UNTIL}")
+        elif self.s["phase"] == "START":
+            log("START", detail=f"test: every alert {ALL_ENTRY_FROM}-{ALL_ENTRY_UNTIL}, "
+                                f"up to {ALL_MAX_TRADES} trades")
+        self.s["phase"] = "RUNNING"
+        self.save()
 
         while True:
             t = now().time()
-            if self.s["phase"] == "WAITING":
-                if KILL_FILE.exists():
-                    log("STOP", detail="kill switch before entry")
-                    break
-                if t > hm(ENTRY_UNTIL):
-                    log("NO TRADE", detail=f"no qualifying alert by {ENTRY_UNTIL}")
-                    self.s["phase"] = "DONE"
-                    break
+            accepting = (t <= hm(self.entry_until) and t < hm(SQUARE_OFF)
+                         and len(self.s["positions"]) < self.max_trades and not KILL_FILE.exists())
+            if accepting:
                 try:
                     self.try_entry()
                 except Exception as e:
                     log("ERROR", detail=f"entry failed: {e}")
                     mail("ENTRY ERROR", str(e))
-                    self.s["phase"] = "DONE"
-                    break
-            elif self.s["phase"] == "OPEN":
-                try:
-                    self.manage(trend)
-                except Exception as e:
-                    print(f"[warn] manage: {e}", flush=True)
-                if not self.open_lots():
-                    self.s["phase"] = "DONE"
-                    break
-            else:
+            try:
+                self.manage(trend)
+            except Exception as e:
+                print(f"[warn] manage: {e}", flush=True)
+            if not accepting and not self.open_positions():
                 break
             self.save()
             _time.sleep(POLL_SECONDS)
+        self.s["phase"] = "DONE"
         self.save()
         self.summary()
 
     def summary(self):
-        if not self.s["lots"]:
+        if not self.s["positions"]:
+            log("NO TRADE", detail="no qualifying alert today")
             return
-        lines = [f"{self.s['symbol']}  entry {self.s['entry']:.2f}  ({MODE_TXT} mode)", ""]
-        for l in self.s["lots"]:
-            lines.append(f"Lot {l['n']} ({l['plan']}): exit {l.get('exit', 0):.2f} -- {l.get('reason', 'open')}")
+        lines = [f"{STRATEGY} strategy, {MODE_TXT} mode", ""]
+        for p in self.s["positions"]:
+            lines.append(f"{p['symbol']}  alert {p['alert']}  entry {p['entry']:.2f}")
+            for l in p["lots"]:
+                lines.append(f"   lot {l['n']} ({l['plan']}): exit {l.get('exit', 0):.2f}  "
+                             f"Rs {l.get('pnl', 0):,.0f}  -- {l.get('reason', 'open')}")
         lines += ["", f"Day P&L before charges: Rs {self.s['realised']:,.0f}"]
         mail(f"DAY DONE  Rs {self.s['realised']:,.0f}", "\n".join(lines))
         print("\n".join(lines))
 
 
 def main():
-    global MODE_TXT
+    global MODE_TXT, STRATEGY, EVENT_LOG, STATE
+    if "--strategy" in sys.argv:
+        i = sys.argv.index("--strategy")
+        STRATEGY = sys.argv[i + 1].upper() if i + 1 < len(sys.argv) else STRATEGY
+    if STRATEGY not in ("TREND", "ALL"):
+        print(f"Unknown strategy {STRATEGY} -- use TREND or ALL")
+        return 2
+    if STRATEGY == "ALL":
+        EVENT_LOG = FOLDER / "auto_trades_all.csv"
+        STATE = FOLDER / "auto_state_all.json"
     live = "--live" in sys.argv
     if live and AUTO_MODE != "LIVE":
         print('--live given, but volume_config.py does not say AUTO_MODE = "LIVE". Staying in LOG mode.')
         live = False
+    if live and STRATEGY == "ALL":
+        print("The ALL strategy is a test -- it only runs in LOG mode.")
+        live = False
     MODE_TXT = "LIVE" if live else "LOG"
-    if KILL_FILE.exists() and not live:
-        print("STOP_TRADING file present -- remove it to run.")
     kite = None
     for _ in range(20):                         # the 08:50 login may still be finishing
         kite = tb.kite_from_todays_token()
@@ -621,7 +668,8 @@ def main():
         mail("NOT RUNNING", "No Kite login for today -- auto_trader did not start.")
         return 1
     broker = KiteBroker(kite) if live else PaperBroker(kite)
-    print(f"auto_trader {MODE_TXT} mode, {INDEX_NAME} on {EXCHANGE}, {LOTS} lot(s).", flush=True)
+    print(f"auto_trader {STRATEGY} strategy, {MODE_TXT} mode, {INDEX_NAME} on {EXCHANGE}, "
+          f"{LOTS} lot(s).", flush=True)
     Trader(kite, broker, load_state()).run()
     return 0
 

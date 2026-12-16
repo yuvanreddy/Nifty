@@ -118,3 +118,40 @@ CRUDE_DOWN_PCT       = -1.5
 # ---------------------------------------------------------------
 STATUS_EMAILS     = True   # mail on bot start / stop / repeated errors / cap reached
 ERROR_ALERT_AFTER = 5      # mail after this many failed scans in a row
+
+# ---------------------------------------------------------------
+# AUTO TRADER (auto_trader.py)
+# ---------------------------------------------------------------
+# LOG = decide and record every order it WOULD place; nothing is sent to Kite.
+# LIVE = real orders. Needs BOTH AUTO_MODE = "LIVE" here AND --live in the cron
+# line, plus the server's static IP registered in the Kite developer console.
+AUTO_MODE               = "LOG"
+AUTO_STRATEGY           = "TREND"    # default when run without --strategy
+
+# Size and which alerts to take (TREND strategy)
+AUTO_LOTS               = 2          # lot 1 sells at T1, the others trail
+AUTO_LOTS_EXPIRY_DAY    = 0          # contract expiring today: 0 = skip
+AUTO_MIN_PREMIUM        = 80.0       # no cheap far-OTM options
+AUTO_ENTRY_FROM         = "10:00"    # after the 10:00 trend check
+AUTO_ENTRY_UNTIL        = "10:45"    # no chasing late alerts
+AUTO_MAX_CHASE_PCT      = 10.0       # skip if already up this % since the alert
+AUTO_MAX_ALERT_AGE_MIN  = 5          # ignore alerts older than this (after a restart)
+
+# Exits
+AUTO_SL_PCT             = 20.0       # stop-loss order at the exchange, every lot
+AUTO_T1_PCT             = 20.0       # lot 1 target
+AUTO_TRAIL_START_PCT    = 50.0       # trailing lots: start trailing at +50%...
+AUTO_TRAIL_PCT          = 40.0       # ...stop = max(entry, best price - 40%)
+AUTO_CHECKPOINT         = "11:00"    # in profit -> stop to entry; in loss -> exit
+AUTO_SQUARE_OFF         = "15:15"    # close anything still open
+AUTO_OR_EXIT            = True       # exit if Nifty closes a 5-min candle back in the 09:15-09:30 range
+
+# Safety
+AUTO_DAILY_LOSS_LIMIT   = 6000.0     # close everything at -Rs 6,000 for the day
+AUTO_SKIP_DATES         = []         # whole days off, e.g. ["2027-02-01"] (Budget), RBI days
+                                     # Kill switch any time:  touch ~/Nifty/STOP_TRADING
+
+# "ALL alerts" test strategy (python auto_trader.py --strategy ALL) -- LOG only
+AUTO_ALL_MAX_TRADES     = 3
+AUTO_ALL_ENTRY_FROM     = "09:15"
+AUTO_ALL_ENTRY_UNTIL    = "15:00"
