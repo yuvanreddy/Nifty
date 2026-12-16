@@ -1,0 +1,2 @@
+date,time,slot,action,tradingsymbol,expiry,spot,score,entry,stoploss,target,lot_size,lot_cost_rs,iv_pct,notes
+2026-12-11,11:30:26,11:30,BUY 25650CE,NIFTY26D1525650CE,2026-12-15,25665.55,+3,166.5,133.2,216.45,65,10822,13.6,234 pts of room to the 25900 call wall

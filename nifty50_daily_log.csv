@@ -1,0 +1,1433 @@
+﻿date,group,group_index_pct,row_type,symbol,name,industry,close,pct_change,vs_group_index,vs_nifty,news_count,news_tone,news_score,top_headline
+2026-11-06,NIFTY 50,2.01,INDEX,NIFTY 50,NIFTY 50,,25030.35,2.01,,,,,,
+2026-11-06,SENSEX,2.17,INDEX,SENSEX,SENSEX,,81028.02,2.17,,,,,,
+2026-11-06,BANK NIFTY,2.27,INDEX,BANK NIFTY,BANK NIFTY,,59086.0,2.27,,,,,,
+2026-11-06,INDIA VIX,12.1,INDEX,INDIA VIX,INDIA VIX,,17.47,12.1,,,,,,
+2026-11-06,Auto,0.76,INDEX,Auto,Nifty Auto index,,27811.8,0.76,,,,,,
+2026-11-06,Auto,0.76,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3287.2,5.11,4.35,3.1,4,BULLISH,2,"M&M in top gear even as margin compression, weak tractor sales woes linger"
+2026-11-06,Auto,0.76,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10900.0,1.32,0.56,-0.69,1,NEUTRAL,0,Bajaj Auto Share Price Live Updates: Bajaj Auto's Stock Update
+2026-11-06,Auto,0.76,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12750.0,0.77,0.01,-1.24,1,NEUTRAL,0,Maruti Suzuki Share Price Live Updates: Maruti Suzuki's Stock Performance Update
+2026-11-06,Auto,0.76,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7669.5,-0.56,-1.32,-2.57,0,,,
+2026-11-06,Auto,0.76,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,292.0,-0.58,-1.34,-2.59,1,NEUTRAL,0,Tata Motors PV Share Price Live Updates: Tata Motors PV's Price Movement Today
+2026-11-06,BANK NIFTY,2.27,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1571.2,4.75,2.48,2.74,3,BULLISH,2,"ICICI Bank extends rally, soars 10% in 4 days; market cap nears ₹11 trn"
+2026-11-06,BANK NIFTY,2.27,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,788.25,3.72,1.45,1.71,2,NEUTRAL,0,HDFC Bank and the Nifty are set to pull off a feat last seen five years ago; Details here
+2026-11-06,BANK NIFTY,2.27,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1322.9,3.35,1.08,1.34,0,,,
+2026-11-06,BANK NIFTY,2.27,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,480.0,2.78,0.51,0.77,1,NEUTRAL,0,Kotak Bank Share Price Live Updates: Kotak Bank's Performance Highlights
+2026-11-06,BANK NIFTY,2.27,STOCK,SBIN,State Bank of India,Financial Services,1018.5,1.2,-1.07,-0.81,2,NEUTRAL,0,Are banks open or closed on Dhanteras 2026? Check if SBI and HDFC Bank are operational on 6 November: RBI holiday list
+2026-11-06,Energy,-0.05,INDEX,Energy,Nifty Energy index,,36867.3,-0.05,,,,,,
+2026-11-06,Energy,-0.05,STOCK,NTPC,NTPC Ltd.,Power,323.45,2.13,2.18,0.12,0,,,
+2026-11-06,Energy,-0.05,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,400.0,1.45,1.5,-0.56,2,NEUTRAL,0,"Mahanadi Coalfields, a Coal India subsidiary, gets SEBI's go-ahead for IPO"
+2026-11-06,Energy,-0.05,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,231.76,0.77,0.82,-1.24,0,,,
+2026-11-06,Energy,-0.05,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1320.0,0.5,0.55,-1.51,0,,,
+2026-11-06,Energy,-0.05,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,259.9,-0.48,-0.43,-2.49,1,NEUTRAL,0,Power Grid Share Price Live Updates: Power Grid's Price Movement Today
+2026-11-06,FMCG,0.67,INDEX,FMCG,Nifty FMCG index,,46785.6,0.67,,,,,,
+2026-11-06,FMCG,0.67,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1282.1,1.89,1.22,-0.12,1,NEUTRAL,0,Nestle India Share Price Live Updates: Nestle India Stock Update
+2026-11-06,FMCG,0.67,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,283.15,1.54,0.87,-0.47,1,NEUTRAL,0,ITC Share Price Live Updates: ITC  Posts Minor Increase
+2026-11-06,FMCG,0.67,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,1998.4,0.83,0.16,-1.18,0,,,
+2026-11-06,FMCG,0.67,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1086.3,0.8,0.13,-1.21,1,NEUTRAL,0,Tata Consumer Share Price Live Updates: Tata Consumer's Daily Performance
+2026-11-06,Fin Services,2.57,INDEX,Fin Services,Nifty Fin Services index,,27283.95,2.57,,,,,,
+2026-11-06,Fin Services,2.57,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,565.3,3.95,1.38,1.94,0,,,
+2026-11-06,Fin Services,2.57,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1784.0,2.82,0.25,0.81,0,,,
+2026-11-06,Fin Services,2.57,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1087.75,1.66,-0.91,-0.35,1,NEUTRAL,0,Bajaj Finance Share Price Live Updates: Bajaj Finance Market Performance Snapshot
+2026-11-06,Fin Services,2.57,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1864.7,1.62,-0.95,-0.39,1,NEUTRAL,0,Bajaj Finserv Share Price Live Updates: Bajaj Finserv Current Price Update
+2026-11-06,Fin Services,2.57,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,231.2,0.69,-1.88,-1.32,0,,,
+2026-11-06,Fin Services,2.57,STOCK,BSE,BSE Ltd.,Financial Services,3800.0,0.26,-2.31,-1.75,0,,,
+2026-11-06,Fin Services,2.57,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,961.15,-0.3,-2.87,-2.31,0,,,
+2026-11-06,IT,0.43,INDEX,IT,Nifty IT index,,32977.9,0.43,,,,,,
+2026-11-06,IT,0.43,STOCK,INFY,Infosys Ltd.,Information Technology,1181.4,1.2,0.77,-0.81,3,BULLISH,4,"SENSEX gains 600 pts, NIFTY50 recovers to trade higher after muted open; TCS, Infosys, other IT stocks power gains"
+2026-11-06,IT,0.43,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1440.0,0.66,0.23,-1.35,2,BULLISH,1,"IT Stocks Rally! Nifty IT hits 9-month high; Why are Mphasis, HCLTech, TCS & others rising?"
+2026-11-06,IT,0.43,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1831.0,0.46,0.03,-1.55,1,NEUTRAL,0,Tech Mahindra Share Price Live Updates: Tech Mahindra finishes trading at Rs 1824.0
+2026-11-06,IT,0.43,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2498.5,0.11,-0.32,-1.9,4,BULLISH,5,"SENSEX gains 600 pts, NIFTY50 recovers to trade higher after muted open; TCS, Infosys, other IT stocks power gains"
+2026-11-06,Infra,0.77,INDEX,Infra,Nifty Infra index,,9446.8,0.77,,,,,,
+2026-11-06,Infra,0.77,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2107.2,2.45,1.68,0.44,5,BULLISH,6,"Airtel gains 3%, nears record high as ARPU growth drives Q2 revenue by 17%"
+2026-11-06,Infra,0.77,STOCK,LT,Larsen & Toubro Ltd.,Construction,4117.7,1.67,0.9,-0.34,1,NEUTRAL,0,L&T Share Price Live Updates: L&T's Current Market Position
+2026-11-06,Infra,0.77,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12450.0,1.63,0.86,-0.38,1,NEUTRAL,0,UltraTech Cem Share Price Live Updates: UltraTech Cement's Recent Price Action
+2026-11-06,Infra,0.77,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,396.0,0.23,-0.54,-1.78,0,,,
+2026-11-06,Infra,0.77,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3227.0,-0.02,-0.79,-2.03,1,NEUTRAL,0,Grasim Inds Share Price Live Updates: Grasim Industries Price Movement
+2026-11-06,Metal,0.66,INDEX,Metal,Nifty Metal index,,12678.15,0.66,,,,,,
+2026-11-06,Metal,0.66,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,186.3,2.36,1.7,0.35,0,,,
+2026-11-06,Metal,0.66,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,958.4,2.19,1.53,0.18,3,NEUTRAL,0,Hindalco Share Price Live Updates: Hindalco's Stock Breaks Through Resistance
+2026-11-06,Metal,0.66,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2745.8,0.46,-0.2,-1.55,0,,,
+2026-11-06,Metal,0.66,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1357.1,0.11,-0.55,-1.9,1,NEUTRAL,0,JSW Steel Share Price Live Updates: JSW Steel's Price and Volatility Overview
+2026-11-06,Pharma,1.21,INDEX,Pharma,Nifty Pharma index,,27940.4,1.21,,,,,,
+2026-11-06,Pharma,1.21,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1860.0,1.69,0.48,-0.32,0,,,
+2026-11-06,Pharma,1.21,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8446.0,0.9,-0.31,-1.11,1,NEUTRAL,0,"LIC, Apollo Hospitals Among 15 Stocks In HDFC Securities' Q2 Review, Upside Up To 73%; Check Target Prices"
+2026-11-06,Pharma,1.21,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1373.0,0.51,-0.7,-1.5,0,,,
+2026-11-06,Pharma,1.21,STOCK,CIPLA,Cipla Ltd.,Healthcare,1411.0,0.49,-0.72,-1.52,1,NEUTRAL,0,Cipla Share Price Live Updates: Cipla's Daily Change and Volatility
+2026-11-06,Pharma,1.21,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,934.0,0.21,-1.0,-1.8,0,,,
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,5000.0,3.42,1.41,1.41,9,BULLISH,9,Titan shares gain 2% after Q2 results; brokerages remain largely bullish
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1936.6,2.76,0.75,0.75,1,NEUTRAL,0,Adani Ports SEZ Share Price Live Updates: Adani Ports SEZ Market Performance
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,363.15,1.35,-0.66,-0.66,2,NEUTRAL,0,"Great Diwali stock hunt: HAL, Eternal, 5 other stocks with upside of up to 75%"
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5476.0,1.03,-0.98,-0.98,0,,,
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2546.0,0.88,-1.13,-1.13,0,,,
+2026-11-06,NIFTY 50 (no sector index),2.01,STOCK,TRENT,Trent Ltd.,Consumer Services,3079.0,0.79,-1.22,-1.22,0,,,
+2026-11-09,NIFTY 50,0.06,INDEX,NIFTY 50,NIFTY 50,,25044.65,0.06,,,,,,
+2026-11-09,SENSEX,0.1,INDEX,SENSEX,SENSEX,,81106.65,0.1,,,,,,
+2026-11-09,BANK NIFTY,1.11,INDEX,BANK NIFTY,BANK NIFTY,,59741.25,1.11,,,,,,
+2026-11-09,INDIA VIX,-0.29,INDEX,INDIA VIX,INDIA VIX,,17.42,-0.29,,,,,,
+2026-11-09,Auto,0.41,INDEX,Auto,Nifty Auto index,,27925.9,0.41,,,,,,
+2026-11-09,Auto,0.41,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12928.0,1.4,0.99,1.34,0,,,
+2026-11-09,Auto,0.41,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,295.0,1.03,0.62,0.97,0,,,
+2026-11-09,Auto,0.41,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10979.0,0.72,0.31,0.66,0,,,
+2026-11-09,Auto,0.41,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3290.6,0.1,-0.31,0.04,0,,,
+2026-11-09,Auto,0.41,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7629.0,-0.53,-0.94,-0.59,0,,,
+2026-11-09,BANK NIFTY,1.11,STOCK,SBIN,State Bank of India,Financial Services,1042.0,2.31,1.2,2.25,5,BULLISH,5,"Market wrap, Nov 9: SENSEX rises 107 pts, NIFTY50 ends at 25,044 as PSU Bank, pharma stocks rally; SBI leads gains"
+2026-11-09,BANK NIFTY,1.11,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,798.15,1.26,0.15,1.2,1,BEARISH,-1,"NIFTY, SENSEX continue to trade lower in noon deals; HDFC Bank, SBI, L&T, PVR Inox, Divi's Labs among top buzzing stocks"
+2026-11-09,BANK NIFTY,1.11,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1589.0,1.13,0.02,1.07,2,NEUTRAL,0,"ICICI Bank, Divi's among 14 NSE 500 stocks hit new highs in Muhurat session"
+2026-11-09,BANK NIFTY,1.11,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,479.5,-0.1,-1.21,-0.16,0,,,
+2026-11-09,BANK NIFTY,1.11,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1310.7,-0.92,-2.03,-0.98,0,,,
+2026-11-09,Energy,0.81,INDEX,Energy,Nifty Energy index,,37164.95,0.81,,,,,,
+2026-11-09,Energy,0.81,STOCK,NTPC,NTPC Ltd.,Power,328.75,1.64,0.83,1.58,0,,,
+2026-11-09,Energy,0.81,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,233.5,0.75,-0.06,0.69,0,,,
+2026-11-09,Energy,0.81,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,401.5,0.38,-0.43,0.32,1,NEUTRAL,0,"Coal India, IOCL, Vedanta to BPCL: What dividends mean for the Indian stock market amid bull trend buzz? Experts decode"
+2026-11-09,Energy,0.81,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1324.4,0.33,-0.48,0.27,0,,,
+2026-11-09,Energy,0.81,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,257.95,-0.75,-1.56,-0.81,0,,,
+2026-11-09,FMCG,-0.27,INDEX,FMCG,Nifty FMCG index,,46660.65,-0.27,,,,,,
+2026-11-09,FMCG,-0.27,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1297.8,1.22,1.49,1.16,0,,,
+2026-11-09,FMCG,-0.27,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1083.9,-0.22,0.05,-0.28,0,,,
+2026-11-09,FMCG,-0.27,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,1990.3,-0.41,-0.14,-0.47,0,,,
+2026-11-09,FMCG,-0.27,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,278.8,-1.54,-1.27,-1.6,1,BULLISH,1,"Angel One flags Nifty hurdle at 25,150; bullish on ITC, SBI, Force Motors"
+2026-11-09,Fin Services,0.37,INDEX,Fin Services,Nifty Fin Services index,,27384.9,0.37,,,,,,
+2026-11-09,Fin Services,0.37,STOCK,BSE,BSE Ltd.,Financial Services,3816.6,0.44,0.07,0.38,0,,,
+2026-11-09,Fin Services,0.37,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,965.0,0.4,0.03,0.34,0,,,
+2026-11-09,Fin Services,0.37,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,565.4,0.02,-0.35,-0.04,0,,,
+2026-11-09,Fin Services,0.37,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,230.0,-0.52,-0.89,-0.58,0,,,
+2026-11-09,Fin Services,0.37,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1836.9,-1.49,-1.86,-1.55,0,,,
+2026-11-09,Fin Services,0.37,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1748.0,-2.02,-2.39,-2.08,0,,,
+2026-11-09,Fin Services,0.37,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1064.85,-2.11,-2.48,-2.17,1,NEUTRAL,0,"Citi Raises Nifty 50 Target To 28,000; Adds Bajaj Finance To Its Top Picks"
+2026-11-09,IT,-1.54,INDEX,IT,Nifty IT index,,32468.9,-1.54,,,,,,
+2026-11-09,IT,-1.54,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2475.4,-0.92,0.62,-0.98,1,BEARISH,-4,"IT Stocks Crash! TCS, Infosys, HCL Tech lead Rs 50,000 crore mcap erosion as Nifty IT falls 2% – Here's what triggered selloff"
+2026-11-09,IT,-1.54,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1805.0,-1.42,0.12,-1.48,0,,,
+2026-11-09,IT,-1.54,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1407.0,-2.29,-0.75,-2.35,2,BEARISH,-5,"IT Stocks Crash! TCS, Infosys, HCL Tech lead Rs 50,000 crore mcap erosion as Nifty IT falls 2% – Here's what triggered selloff"
+2026-11-09,IT,-1.54,STOCK,INFY,Infosys Ltd.,Information Technology,1154.1,-2.31,-0.77,-2.37,1,BEARISH,-4,"IT Stocks Crash! TCS, Infosys, HCL Tech lead Rs 50,000 crore mcap erosion as Nifty IT falls 2% – Here's what triggered selloff"
+2026-11-09,Infra,0.17,INDEX,Infra,Nifty Infra index,,9462.9,0.17,,,,,,
+2026-11-09,Infra,0.17,STOCK,LT,Larsen & Toubro Ltd.,Construction,4185.0,1.63,1.46,1.57,2,BEARISH,-2,"NIFTY, SENSEX continue to trade lower in noon deals; HDFC Bank, SBI, L&T, PVR Inox, Divi's Labs among top buzzing stocks"
+2026-11-09,Infra,0.17,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,394.55,-0.37,-0.54,-0.43,0,,,
+2026-11-09,Infra,0.17,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12275.0,-1.41,-1.58,-1.47,0,,,
+2026-11-09,Infra,0.17,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2072.1,-1.67,-1.84,-1.73,3,BULLISH,3,"Bharti Airtel Q2 FY27 Results: Profit Rises 31%, ARPU Hits ₹271"
+2026-11-09,Infra,0.17,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3169.7,-1.78,-1.95,-1.84,0,,,
+2026-11-09,Metal,-0.11,INDEX,Metal,Nifty Metal index,,12664.65,-0.11,,,,,,
+2026-11-09,Metal,-0.11,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,960.0,0.17,0.28,0.11,0,,,
+2026-11-09,Metal,-0.11,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1347.0,-0.74,-0.63,-0.8,1,NEUTRAL,0,"Welspun Corp, JSW Steel, SAIL, NMDC to Tata Steel: Which metal stock to buy in Samvat 2083? Experts' views, targets, SL"
+2026-11-09,Metal,-0.11,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,184.85,-0.78,-0.67,-0.84,9,BULLISH,8,"Tata Steel Q2 FY27 Net Profit Rises 16%; Revenue Crosses ₹65,436 Crore as India Operations Drive Growth"
+2026-11-09,Metal,-0.11,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2706.3,-1.44,-1.33,-1.5,2,BULLISH,4,"GIFT Nifty up 66 points; Adani Enterprises, BHEL, Alkem Labs, Dabur among top stocks in focus"
+2026-11-09,Pharma,3.42,INDEX,Pharma,Nifty Pharma index,,28896.1,3.42,,,,,,
+2026-11-09,Pharma,3.42,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1904.5,2.39,-1.03,2.33,1,BULLISH,1,"Muhurat Trading Close: Sensex dips 29 pts, Nifty ends at 24,986; Sun Pharma, Tata Steel shine"
+2026-11-09,Pharma,3.42,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8549.5,1.23,-2.19,1.17,0,,,
+2026-11-09,Pharma,3.42,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1385.0,0.87,-2.55,0.81,0,,,
+2026-11-09,Pharma,3.42,STOCK,CIPLA,Cipla Ltd.,Healthcare,1403.8,-0.51,-3.93,-0.57,0,,,
+2026-11-09,Pharma,3.42,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,915.0,-2.03,-5.45,-2.09,0,,,
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,TRENT,Trent Ltd.,Consumer Services,3119.2,1.31,1.25,1.25,0,,,
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1942.7,0.31,0.25,0.25,0,,,
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,5005.0,0.1,0.04,0.04,0,,,
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,363.45,0.08,0.02,0.02,0,,,
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5430.0,-0.84,-0.9,-0.9,1,BEARISH,-1,Why Even Falling Crude Oil Prices May Not Save IndiGo's Profits?
+2026-11-09,NIFTY 50 (no sector index),0.06,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2509.3,-1.44,-1.5,-1.5,0,,,
+2026-11-11,NIFTY 50,0.84,INDEX,NIFTY 50,NIFTY 50,,25255.05,0.84,,,,,,
+2026-11-11,SENSEX,0.95,INDEX,SENSEX,SENSEX,,81879.4,0.95,,,,,,
+2026-11-11,BANK NIFTY,1.76,INDEX,BANK NIFTY,BANK NIFTY,,60792.4,1.76,,,,,,
+2026-11-11,INDIA VIX,0.77,INDEX,INDIA VIX,INDIA VIX,,17.56,0.77,,,,,,
+2026-11-11,Auto,2.14,INDEX,Auto,Nifty Auto index,,28523.3,2.14,,,,,,
+2026-11-11,Auto,2.14,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3465.0,5.3,3.16,4.46,4,BULLISH,4,"Market Wrap, Nov 11: SENSEX, NIFTY50 rise 1% as banking stocks rally; NIFTY Smallcap 100 outshines, M&M top gainers"
+2026-11-11,Auto,2.14,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13185.0,1.99,-0.15,1.15,0,,,
+2026-11-11,Auto,2.14,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,299.25,1.44,-0.7,0.6,0,,,
+2026-11-11,Auto,2.14,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,11040.0,0.56,-1.58,-0.28,0,,,
+2026-11-11,Auto,2.14,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7592.0,-0.48,-2.62,-1.32,0,,,
+2026-11-11,BANK NIFTY,1.76,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1336.4,1.96,0.2,1.12,2,BULLISH,3,"HDFC Bank, YES Bank, SBI, ICICI Bank, Axis Bank, BoB rally up 6%, Nifty Bank nears 52-week high"
+2026-11-11,BANK NIFTY,1.76,STOCK,SBIN,State Bank of India,Financial Services,1061.2,1.84,0.08,1.0,2,BULLISH,2,"HDFC Bank, YES Bank, SBI, ICICI Bank, Axis Bank, BoB rally up 6%, Nifty Bank nears 52-week high"
+2026-11-11,BANK NIFTY,1.76,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,487.7,1.71,-0.05,0.87,1,NEUTRAL,0,"RIL, HDFC Bank, Axis, Kotak Bank, VBL and Sona BLW shares among plays on FPI reversal -"
+2026-11-11,BANK NIFTY,1.76,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,806.6,1.06,-0.7,0.22,3,BULLISH,2,"HDFC Bank, YES Bank, SBI, ICICI Bank, Axis Bank, BoB rally up 6%, Nifty Bank nears 52-week high"
+2026-11-11,BANK NIFTY,1.76,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1571.6,-1.1,-2.86,-1.94,4,BULLISH,3,"HDFC Bank, YES Bank, SBI, ICICI Bank, Axis Bank, BoB rally up 6%, Nifty Bank nears 52-week high"
+2026-11-11,Energy,1.03,INDEX,Energy,Nifty Energy index,,37548.05,1.03,,,,,,
+2026-11-11,Energy,1.03,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,263.75,2.25,1.22,1.41,1,NEUTRAL,0,BHEL shares up 3.5% on Power Grid order for Gujarat synchronous condensers
+2026-11-11,Energy,1.03,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,406.3,1.2,0.17,0.36,2,NEUTRAL,0,"Stocks in news: Cochin Shipyard, Kalyan Jewellers, MRF, Coal India, BHEL and Bajaj Finance"
+2026-11-11,Energy,1.03,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1335.4,0.83,-0.2,-0.01,5,BULLISH,1,"RIL, HDFC, Axis Bank, IndiGo, more: List of 12 stocks from Jefferies; shares to gain as FPIs embrace Indian markets"
+2026-11-11,Energy,1.03,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,234.8,0.56,-0.47,-0.28,0,,,
+2026-11-11,Energy,1.03,STOCK,NTPC,NTPC Ltd.,Power,327.0,-0.53,-1.56,-1.37,0,,,
+2026-11-11,FMCG,1.13,INDEX,FMCG,Nifty FMCG index,,47188.55,1.13,,,,,,
+2026-11-11,FMCG,1.13,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,285.0,2.22,1.09,1.38,0,,,
+2026-11-11,FMCG,1.13,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2022.4,1.61,0.48,0.77,0,,,
+2026-11-11,FMCG,1.13,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1093.0,0.84,-0.29,0.0,0,,,
+2026-11-11,FMCG,1.13,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1288.0,-0.76,-1.89,-1.6,0,,,
+2026-11-11,Fin Services,1.02,INDEX,Fin Services,Nifty Fin Services index,,27663.4,1.02,,,,,,
+2026-11-11,Fin Services,1.02,STOCK,BSE,BSE Ltd.,Financial Services,3906.0,2.34,1.32,1.5,0,,,
+2026-11-11,Fin Services,1.02,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,573.55,1.44,0.42,0.6,0,,,
+2026-11-11,Fin Services,1.02,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1078.8,1.31,0.29,0.47,4,NEUTRAL,0,"Stocks in news: Cochin Shipyard, Kalyan Jewellers, MRF, Coal India, BHEL and Bajaj Finance"
+2026-11-11,Fin Services,1.02,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1767.0,1.09,0.07,0.25,0,,,
+2026-11-11,Fin Services,1.02,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1845.0,0.44,-0.58,-0.4,0,,,
+2026-11-11,Fin Services,1.02,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,969.15,0.43,-0.59,-0.41,0,,,
+2026-11-11,Fin Services,1.02,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,230.6,0.26,-0.76,-0.58,0,,,
+2026-11-11,IT,-0.53,INDEX,IT,Nifty IT index,,32295.6,-0.53,,,,,,
+2026-11-11,IT,-0.53,STOCK,INFY,Infosys Ltd.,Information Technology,1155.0,0.08,0.61,-0.76,0,,,
+2026-11-11,IT,-0.53,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2472.1,-0.13,0.4,-0.97,0,,,
+2026-11-11,IT,-0.53,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1395.0,-0.85,-0.32,-1.69,0,,,
+2026-11-11,IT,-0.53,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1788.5,-0.91,-0.38,-1.75,0,,,
+2026-11-11,Infra,0.93,INDEX,Infra,Nifty Infra index,,9550.5,0.93,,,,,,
+2026-11-11,Infra,0.93,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2109.0,1.78,0.85,0.94,1,NEUTRAL,0,"Hindalco, Airtel among 2 stock recommendations by Kotak's Shrikant Chouhan"
+2026-11-11,Infra,0.93,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,399.0,1.13,0.2,0.29,0,,,
+2026-11-11,Infra,0.93,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12362.0,0.71,-0.22,-0.13,0,,,
+2026-11-11,Infra,0.93,STOCK,LT,Larsen & Toubro Ltd.,Construction,4212.0,0.65,-0.28,-0.19,0,,,
+2026-11-11,Infra,0.93,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3156.7,-0.41,-1.34,-1.25,0,,,
+2026-11-11,Metal,0.96,INDEX,Metal,Nifty Metal index,,12786.15,0.96,,,,,,
+2026-11-11,Metal,0.96,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,189.28,2.4,1.44,1.56,1,BULLISH,2,"Tata Steel Share Price Rises 2.15%: India Operations, Q2 Results and Brokerage Outlook"
+2026-11-11,Metal,0.96,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1353.3,0.47,-0.49,-0.37,0,,,
+2026-11-11,Metal,0.96,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2714.5,0.3,-0.66,-0.54,0,,,
+2026-11-11,Metal,0.96,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,962.3,0.24,-0.72,-0.6,1,NEUTRAL,0,"Hindalco, Airtel among 2 stock recommendations by Kotak's Shrikant Chouhan"
+2026-11-11,Pharma,-0.41,INDEX,Pharma,Nifty Pharma index,,28776.45,-0.41,,,,,,
+2026-11-11,Pharma,-0.41,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,928.3,1.45,1.86,0.61,0,,,
+2026-11-11,Pharma,-0.41,STOCK,CIPLA,Cipla Ltd.,Healthcare,1419.9,1.15,1.56,0.31,0,,,
+2026-11-11,Pharma,-0.41,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8604.0,0.64,1.05,-0.2,0,,,
+2026-11-11,Pharma,-0.41,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1902.3,-0.12,0.29,-0.96,0,,,
+2026-11-11,Pharma,-0.41,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1377.0,-0.58,-0.17,-1.42,0,,,
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5665.0,4.33,3.49,3.49,6,BULLISH,2,"Top gainers and losers, Nov 11: M&M, IndiGo shares soar 4%, Trent rises 3%, Adani Port falls 2%; check list"
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,TRENT,Trent Ltd.,Consumer Services,3222.7,3.32,2.48,2.48,2,BULLISH,2,"Top gainers and losers, Nov 11: M&M, IndiGo shares soar 4%, Trent rises 3%, Adani Port falls 2%; check list"
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2550.3,1.63,0.79,0.79,0,,,
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,361.1,-0.65,-1.49,-1.49,2,BULLISH,4,"Eternal's IPO investors sitting on 375% gains as stock hits new record high; from  ₹76 price to  ₹361, what changed?"
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4970.0,-0.7,-1.54,-1.54,1,NEUTRAL,0,"Titan bets on studded jewellery, premium watches and eyewear to drive growth"
+2026-11-11,NIFTY 50 (no sector index),0.84,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1907.0,-1.84,-2.68,-2.68,1,NEUTRAL,0,"At new highs! Eternal, Groww, Adani Ports, Ather, 16 more NSE 500 stocks"
+2026-11-12,NIFTY 50,0.18,INDEX,NIFTY 50,NIFTY 50,,25299.35,0.18,,,,,,
+2026-11-12,SENSEX,0.04,INDEX,SENSEX,SENSEX,,81911.01,0.04,,,,,,
+2026-11-12,BANK NIFTY,1.19,INDEX,BANK NIFTY,BANK NIFTY,,61518.5,1.19,,,,,,
+2026-11-12,INDIA VIX,-5.37,INDEX,INDIA VIX,INDIA VIX,,16.62,-5.37,,,,,,
+2026-11-12,Auto,-1.02,INDEX,Auto,Nifty Auto index,,28231.0,-1.02,,,,,,
+2026-11-12,Auto,-1.02,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7549.0,-0.57,0.45,-0.75,0,,,
+2026-11-12,Auto,-1.02,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,297.25,-0.67,0.35,-0.85,2,BULLISH,2,"Tata Motors CV share price gains 4%, up for 4th straight day; here's why"
+2026-11-12,Auto,-1.02,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10945.0,-0.86,0.16,-1.04,0,,,
+2026-11-12,Auto,-1.02,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13024.0,-1.22,-0.2,-1.4,1,NEUTRAL,0,Maruti Suzuki Share Price Highlights: Maruti Suzuki Stock Price History
+2026-11-12,Auto,-1.02,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3399.0,-1.9,-0.88,-2.08,3,BEARISH,-1,"Indices hold gains at noon; M&M, IndiGo top Nifty charts as IT stocks drag"
+2026-11-12,BANK NIFTY,1.19,STOCK,SBIN,State Bank of India,Financial Services,1086.5,2.38,1.19,2.2,4,BULLISH,3,"SBI shares gain 1%, among top Nifty gainers, as brokerages bullish on loan growth, profitability outlook"
+2026-11-12,BANK NIFTY,1.19,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1590.0,1.17,-0.02,0.99,4,MIXED,1,"ICICI Life, HDFC Life rally up to 5%; what's driving insurance stocks?"
+2026-11-12,BANK NIFTY,1.19,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,812.3,0.71,-0.48,0.53,3,MIXED,0,"Up in 8 of last 10 sessions, HDFC Bank share price jumps 22% in this period - Why should you still buy the bank stock?"
+2026-11-12,BANK NIFTY,1.19,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,490.4,0.55,-0.64,0.37,0,,,
+2026-11-12,BANK NIFTY,1.19,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1342.9,0.49,-0.7,0.31,1,NEUTRAL,0,Axis Bank Share Price Highlights: Axis Bank Stock Price History
+2026-11-12,Energy,-0.42,INDEX,Energy,Nifty Energy index,,37389.1,-0.42,,,,,,
+2026-11-12,Energy,-0.42,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1339.7,0.32,0.74,0.14,0,,,
+2026-11-12,Energy,-0.42,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,404.3,-0.49,-0.07,-0.67,1,NEUTRAL,0,"India's Next Billion-Dollar IPO? Coal India subsidiary Mahanadi Coalfields in line after Jio, NSE - key things to know"
+2026-11-12,Energy,-0.42,STOCK,NTPC,NTPC Ltd.,Power,323.0,-1.22,-0.8,-1.4,0,,,
+2026-11-12,Energy,-0.42,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,259.45,-1.63,-1.21,-1.81,1,NEUTRAL,0,Power Grid Share Price Highlights: Power Grid Stock Price History
+2026-11-12,Energy,-0.42,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,224.5,-4.39,-3.97,-4.57,0,,,
+2026-11-12,FMCG,-0.74,INDEX,FMCG,Nifty FMCG index,,46838.5,-0.74,,,,,,
+2026-11-12,FMCG,-0.74,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,284.05,-0.33,0.41,-0.51,2,NEUTRAL,0,How are ITC shares performing after Gold Flake Regular price hike by  ₹10 per pack? Should you buy stock? Experts views
+2026-11-12,FMCG,-0.74,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1085.3,-0.7,0.04,-0.88,0,,,
+2026-11-12,FMCG,-0.74,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1260.9,-2.1,-1.36,-2.28,2,NEUTRAL,0,Nestle India Share Price Highlights: Nestle India Stock Price History
+2026-11-12,FMCG,-0.74,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,1974.0,-2.39,-1.65,-2.57,0,,,
+2026-11-12,Fin Services,1.42,INDEX,Fin Services,Nifty Fin Services index,,28057.15,1.42,,,,,,
+2026-11-12,Fin Services,1.42,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,597.8,4.23,2.81,4.05,1,BULLISH,1,"ICICI Life, HDFC Life rally up to 5%; what's driving insurance stocks?"
+2026-11-12,Fin Services,1.42,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,1003.8,3.58,2.16,3.4,1,NEUTRAL,0,"Top gainers and losers, Nov 12: HDFC LIC, Shriram Finance gain 4%, Bajaj Finance rises 3%, Nestle falls 2%; check list"
+2026-11-12,Fin Services,1.42,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1115.0,3.36,1.94,3.18,6,BULLISH,1,"Bajaj Finance share price rallies 3%, nears 52-week high on QIP launch"
+2026-11-12,Fin Services,1.42,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1819.5,2.97,1.55,2.79,1,NEUTRAL,0,SBI Life Share Price Highlights: SBI Life Stock Price History
+2026-11-12,Fin Services,1.42,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1887.1,2.28,0.86,2.1,0,,,
+2026-11-12,Fin Services,1.42,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,231.2,0.26,-1.16,0.08,1,NEUTRAL,0,Jio Financial Services Share Price Highlights: Jio Financial Services Stock Price History
+2026-11-12,Fin Services,1.42,STOCK,BSE,BSE Ltd.,Financial Services,3909.1,0.08,-1.34,-0.1,0,,,
+2026-11-12,IT,-0.41,INDEX,IT,Nifty IT index,,32163.55,-0.41,,,,,,
+2026-11-12,IT,-0.41,STOCK,INFY,Infosys Ltd.,Information Technology,1151.2,-0.33,0.08,-0.51,0,,,
+2026-11-12,IT,-0.41,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1774.0,-0.81,-0.4,-0.99,1,NEUTRAL,0,Tech Mahindra Share Price Highlights: Tech Mahindra Stock Price History
+2026-11-12,IT,-0.41,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1380.8,-1.02,-0.61,-1.2,0,,,
+2026-11-12,IT,-0.41,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2442.4,-1.2,-0.79,-1.38,0,,,
+2026-11-12,Infra,-0.39,INDEX,Infra,Nifty Infra index,,9513.15,-0.39,,,,,,
+2026-11-12,Infra,-0.39,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,404.8,1.45,1.84,1.27,0,,,
+2026-11-12,Infra,-0.39,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12337.0,-0.2,0.19,-0.38,1,NEUTRAL,0,UltraTech Cem Share Price Highlights: UltraTech Cem. Stock Price History
+2026-11-12,Infra,-0.39,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2096.0,-0.62,-0.23,-0.8,1,NEUTRAL,0,"NIFTY50, SENSEX trade higher after negative open on Nov 12; M&M, Bharti Airtel, IT stocks among top losers"
+2026-11-12,Infra,-0.39,STOCK,LT,Larsen & Toubro Ltd.,Construction,4159.2,-1.25,-0.86,-1.43,1,NEUTRAL,0,L&T Share Price Highlights: L&T Stock Price History
+2026-11-12,Infra,-0.39,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3114.9,-1.32,-0.93,-1.5,1,NEUTRAL,0,Grasim Inds Share Price Highlights: Grasim Inds. Stock Price History
+2026-11-12,Metal,-0.11,INDEX,Metal,Nifty Metal index,,12772.6,-0.11,,,,,,
+2026-11-12,Metal,-0.11,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2741.5,0.99,1.1,0.81,0,,,
+2026-11-12,Metal,-0.11,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,964.0,0.18,0.29,0.0,0,,,
+2026-11-12,Metal,-0.11,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1352.1,-0.09,0.02,-0.27,1,NEUTRAL,0,JSW Steel Share Price Highlights: JSW Steel Stock Price History
+2026-11-12,Metal,-0.11,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,188.0,-0.68,-0.57,-0.86,0,,,
+2026-11-12,Pharma,-0.35,INDEX,Pharma,Nifty Pharma index,,28675.75,-0.35,,,,,,
+2026-11-12,Pharma,-0.35,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,946.3,1.94,2.29,1.76,0,,,
+2026-11-12,Pharma,-0.35,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1386.6,0.7,1.05,0.52,0,,,
+2026-11-12,Pharma,-0.35,STOCK,CIPLA,Cipla Ltd.,Healthcare,1408.3,-0.82,-0.47,-1.0,0,,,
+2026-11-12,Pharma,-0.35,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1885.0,-0.91,-0.56,-1.09,1,NEUTRAL,0,Sun Pharma Share Price Highlights: Sun Pharma Stock Price History
+2026-11-12,Pharma,-0.35,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8515.0,-1.03,-0.68,-1.21,0,,,
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1930.0,1.21,1.03,1.03,1,NEUTRAL,0,Adani Ports SEZ Share Price Highlights: Adani Ports SEZ Stock Price History
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,364.35,0.9,0.72,0.72,0,,,
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5660.0,-0.09,-0.27,-0.27,1,BEARISH,-1,"Indices hold gains at noon; M&M, IndiGo top Nifty charts as IT stocks drag"
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2536.5,-0.54,-0.72,-0.72,0,,,
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4921.9,-0.97,-1.15,-1.15,1,NEUTRAL,0,Titan Company Share Price Highlights: Titan Company Stock Price History
+2026-11-12,NIFTY 50 (no sector index),0.18,STOCK,TRENT,Trent Ltd.,Consumer Services,3180.0,-1.32,-1.5,-1.5,0,,,
+2026-11-13,NIFTY 50,-0.61,INDEX,NIFTY 50,NIFTY 50,,25144.3,-0.61,,,,,,
+2026-11-13,SENSEX,-0.49,INDEX,SENSEX,SENSEX,,81509.38,-0.49,,,,,,
+2026-11-13,BANK NIFTY,-0.79,INDEX,BANK NIFTY,BANK NIFTY,,61034.1,-0.79,,,,,,
+2026-11-13,INDIA VIX,-6.32,INDEX,INDIA VIX,INDIA VIX,,15.57,-6.32,,,,,,
+2026-11-13,Auto,-1.07,INDEX,Auto,Nifty Auto index,,27929.85,-1.07,,,,,,
+2026-11-13,Auto,-1.07,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7650.0,1.34,2.41,1.95,1,NEUTRAL,0,"Q2 Results, Nov 13: Grasim, Eicher Motors, ABB India, Tata Motors PV, Manipal Health, Indo-MIM, RVNL, Godrej Industries, others to post earnings"
+2026-11-13,Auto,-1.07,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10850.0,-0.87,0.2,-0.26,0,,,
+2026-11-13,Auto,-1.07,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12854.0,-1.31,-0.24,-0.7,0,,,
+2026-11-13,Auto,-1.07,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3333.0,-1.94,-0.87,-1.33,1,NEUTRAL,0,"Sensex falls over 400 points, Nifty above 25,100; HDFC Bank, M&M among top losers"
+2026-11-13,Auto,-1.07,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,287.4,-3.31,-2.24,-2.7,2,NEUTRAL,0,"Q2 Results, Nov 13: Grasim, Eicher Motors, ABB India, Tata Motors PV, Manipal Health, Indo-MIM, RVNL, Godrej Industries, others to post earnings"
+2026-11-13,BANK NIFTY,-0.79,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,488.55,-0.38,0.41,0.23,0,,,
+2026-11-13,BANK NIFTY,-0.79,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1583.6,-0.4,0.39,0.21,4,MIXED,0,"Food inflation to remain high for next few months, RBI may raise 25 bps in Dec: ICICI Bank"
+2026-11-13,BANK NIFTY,-0.79,STOCK,SBIN,State Bank of India,Financial Services,1080.0,-0.6,0.19,0.01,3,NEUTRAL,0,"RBI likely to hike repo rate by 25 bps in December, says SBI Research"
+2026-11-13,BANK NIFTY,-0.79,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1331.0,-0.89,-0.1,-0.28,0,,,
+2026-11-13,BANK NIFTY,-0.79,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,804.0,-1.02,-0.23,-0.41,3,BULLISH,1,"Bank Nifty snaps 3-day rally, trades near 61,100; IndusInd, HDFC Bank lead losses: What lies ahead?"
+2026-11-13,Energy,0.03,INDEX,Energy,Nifty Energy index,,37399.05,0.03,,,,,,
+2026-11-13,Energy,0.03,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,225.0,0.22,0.19,0.83,0,,,
+2026-11-13,Energy,0.03,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1339.7,0.0,-0.03,0.61,0,,,
+2026-11-13,Energy,0.03,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,403.5,-0.2,-0.23,0.41,0,,,
+2026-11-13,Energy,0.03,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,257.45,-0.77,-0.8,-0.16,0,,,
+2026-11-13,Energy,0.03,STOCK,NTPC,NTPC Ltd.,Power,319.1,-1.21,-1.24,-0.6,0,,,
+2026-11-13,FMCG,-0.01,INDEX,FMCG,Nifty FMCG index,,46833.55,-0.01,,,,,,
+2026-11-13,FMCG,-0.01,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,1992.9,0.96,0.97,1.57,0,,,
+2026-11-13,FMCG,-0.01,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,285.0,0.33,0.34,0.94,0,,,
+2026-11-13,FMCG,-0.01,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1263.2,0.18,0.19,0.79,0,,,
+2026-11-13,FMCG,-0.01,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1079.0,-0.58,-0.57,0.03,0,,,
+2026-11-13,Fin Services,-0.72,INDEX,Fin Services,Nifty Fin Services index,,27855.5,-0.72,,,,,,
+2026-11-13,Fin Services,-0.72,STOCK,BSE,BSE Ltd.,Financial Services,3937.7,0.73,1.45,1.34,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1117.0,0.18,0.9,0.79,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,592.25,-0.93,-0.21,-0.32,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1865.0,-1.17,-0.45,-0.56,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,227.5,-1.6,-0.88,-0.99,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1789.9,-1.63,-0.91,-1.02,0,,,
+2026-11-13,Fin Services,-0.72,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,970.0,-3.37,-2.65,-2.76,0,,,
+2026-11-13,IT,-0.72,INDEX,IT,Nifty IT index,,31931.15,-0.72,,,,,,
+2026-11-13,IT,-0.72,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1378.0,-0.2,0.52,0.41,0,,,
+2026-11-13,IT,-0.72,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1764.0,-0.56,0.16,0.05,0,,,
+2026-11-13,IT,-0.72,STOCK,INFY,Infosys Ltd.,Information Technology,1141.5,-0.84,-0.12,-0.23,0,,,
+2026-11-13,IT,-0.72,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2407.5,-1.43,-0.71,-0.82,0,,,
+2026-11-13,Infra,-0.35,INDEX,Infra,Nifty Infra index,,9479.65,-0.35,,,,,,
+2026-11-13,Infra,-0.35,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2106.0,0.48,0.83,1.09,1,BULLISH,2,"🏦 Exclusive: Calling Airtel Payments Bank a ""sleeping giant"" nearing ₹4,000 cr in revenue, Sunil Bharti Mittal, Founder & Chairman of Bharti Enterprises, targets an IPO in 3–4 years (around 2030)! 📈 Before listing, he aims to scale the bank to ₹10,000 cr in de"
+2026-11-13,Infra,-0.35,STOCK,LT,Larsen & Toubro Ltd.,Construction,4143.8,-0.37,-0.02,0.24,0,,,
+2026-11-13,Infra,-0.35,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,400.85,-0.98,-0.63,-0.37,0,,,
+2026-11-13,Infra,-0.35,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12100.0,-1.92,-1.57,-1.31,0,,,
+2026-11-13,Infra,-0.35,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3034.0,-2.6,-2.25,-1.99,2,NEUTRAL,0,"Q2 Results, Nov 13: Grasim, Eicher Motors, ABB India, Tata Motors PV, Manipal Health, Indo-MIM, RVNL, Godrej Industries, others to post earnings"
+2026-11-13,Metal,-0.98,INDEX,Metal,Nifty Metal index,,12647.9,-0.98,,,,,,
+2026-11-13,Metal,-0.98,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1348.0,-0.3,0.68,0.31,0,,,
+2026-11-13,Metal,-0.98,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,186.68,-0.7,0.28,-0.09,0,,,
+2026-11-13,Metal,-0.98,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2688.0,-1.95,-0.97,-1.34,0,,,
+2026-11-13,Metal,-0.98,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,943.6,-2.12,-1.14,-1.51,0,,,
+2026-11-13,Pharma,-0.49,INDEX,Pharma,Nifty Pharma index,,28535.75,-0.49,,,,,,
+2026-11-13,Pharma,-0.49,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8526.0,0.13,0.62,0.74,0,,,
+2026-11-13,Pharma,-0.49,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,947.1,0.08,0.57,0.69,0,,,
+2026-11-13,Pharma,-0.49,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1880.0,-0.27,0.22,0.34,0,,,
+2026-11-13,Pharma,-0.49,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1380.0,-0.48,0.01,0.13,0,,,
+2026-11-13,Pharma,-0.49,STOCK,CIPLA,Cipla Ltd.,Healthcare,1391.8,-1.17,-0.68,-0.56,0,,,
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2550.0,0.53,1.14,1.14,0,,,
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,363.65,-0.19,0.42,0.42,0,,,
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,TRENT,Trent Ltd.,Consumer Services,3165.2,-0.47,0.14,0.14,0,,,
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5587.3,-1.28,-0.67,-0.67,1,BEARISH,-1,"Crude-sensitive stocks fall as oil trades at $95; BPCL, IndiGo down over 2%"
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1903.3,-1.38,-0.77,-0.77,0,,,
+2026-11-13,NIFTY 50 (no sector index),-0.61,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4844.9,-1.56,-0.95,-0.95,1,NEUTRAL,0,"Sensex Today Trades Lower | Nifty Below 25,250 | HDFC Bank & Titan Company Top Losers"
+2026-11-16,NIFTY 50,0.58,INDEX,NIFTY 50,NIFTY 50,,25291.1,0.58,,,,,,
+2026-11-16,SENSEX,0.63,INDEX,SENSEX,SENSEX,,82104.79,0.63,,,,,,
+2026-11-16,BANK NIFTY,0.89,INDEX,BANK NIFTY,BANK NIFTY,,61575.9,0.89,,,,,,
+2026-11-16,INDIA VIX,1.15,INDEX,INDIA VIX,INDIA VIX,,15.68,1.15,,,,,,
+2026-11-16,Auto,-1.29,INDEX,Auto,Nifty Auto index,,27570.25,-1.29,,,,,,
+2026-11-16,Auto,-1.29,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3339.0,0.18,1.47,-0.4,0,,,
+2026-11-16,Auto,-1.29,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7599.0,-0.67,0.62,-1.25,5,BULLISH,2,Eicher Motors shares gain 3.5% on record Q2 show; margin recovery key
+2026-11-16,Auto,-1.29,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10734.0,-1.07,0.22,-1.65,0,,,
+2026-11-16,Auto,-1.29,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12571.0,-2.2,-0.91,-2.78,0,,,
+2026-11-16,Auto,-1.29,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,262.4,-8.7,-7.41,-9.28,0,,,
+2026-11-16,BANK NIFTY,0.89,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,816.5,1.55,0.66,0.97,0,,,
+2026-11-16,BANK NIFTY,0.89,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,494.2,1.16,0.27,0.58,0,,,
+2026-11-16,BANK NIFTY,0.89,STOCK,SBIN,State Bank of India,Financial Services,1090.5,0.97,0.08,0.39,0,,,
+2026-11-16,BANK NIFTY,0.89,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1342.4,0.86,-0.03,0.28,0,,,
+2026-11-16,BANK NIFTY,0.89,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1585.0,0.09,-0.8,-0.49,1,BULLISH,1,"Nifty Gains Fade as Profit Booking Emerges at 25,500 Resistance - ICICI Direct"
+2026-11-16,Energy,-0.33,INDEX,Energy,Nifty Energy index,,37276.65,-0.33,,,,,,
+2026-11-16,Energy,-0.33,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,262.2,1.85,2.18,1.27,0,,,
+2026-11-16,Energy,-0.33,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,226.99,0.88,1.21,0.3,0,,,
+2026-11-16,Energy,-0.33,STOCK,NTPC,NTPC Ltd.,Power,321.25,0.67,1.0,0.09,0,,,
+2026-11-16,Energy,-0.33,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1344.8,0.38,0.71,-0.2,0,,,
+2026-11-16,Energy,-0.33,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,397.5,-1.49,-1.16,-2.07,4,BULLISH,1,"Coal India’s Mahanadi Coalfields IPO expected profit calculator on GMP: What retail, HNI investors can gain on listing?"
+2026-11-16,FMCG,1.87,INDEX,FMCG,Nifty FMCG index,,47708.1,1.87,,,,,,
+2026-11-16,FMCG,1.87,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1117.5,3.57,1.7,2.99,0,,,
+2026-11-16,FMCG,1.87,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,295.1,3.54,1.67,2.96,1,NEUTRAL,0,"Sensex jumps 719 points, Nifty climbs above 25,300 in early trade; ITC, Airtel, Asian Paints, Eternal, lead"
+2026-11-16,FMCG,1.87,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1297.0,2.68,0.81,2.1,0,,,
+2026-11-16,FMCG,1.87,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2000.3,0.37,-1.5,-0.21,0,,,
+2026-11-16,Fin Services,0.57,INDEX,Fin Services,Nifty Fin Services index,,28015.4,0.57,,,,,,
+2026-11-16,Fin Services,0.57,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1827.7,2.11,1.54,1.53,0,,,
+2026-11-16,Fin Services,0.57,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,604.5,2.07,1.5,1.49,0,,,
+2026-11-16,Fin Services,0.57,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,978.4,0.87,0.3,0.29,0,,,
+2026-11-16,Fin Services,0.57,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1110.0,-0.63,-1.2,-1.21,1,NEUTRAL,0,"Bajaj Finance, Radico, Clean Science top stock ideas by Choice Broking"
+2026-11-16,Fin Services,0.57,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,226.0,-0.66,-1.23,-1.24,0,,,
+2026-11-16,Fin Services,0.57,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1848.2,-0.9,-1.47,-1.48,0,,,
+2026-11-16,Fin Services,0.57,STOCK,BSE,BSE Ltd.,Financial Services,3887.4,-1.28,-1.85,-1.86,0,,,
+2026-11-16,IT,0.03,INDEX,IT,Nifty IT index,,31941.05,0.03,,,,,,
+2026-11-16,IT,0.03,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1776.4,0.7,0.67,0.12,0,,,
+2026-11-16,IT,0.03,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1384.6,0.48,0.45,-0.1,0,,,
+2026-11-16,IT,0.03,STOCK,INFY,Infosys Ltd.,Information Technology,1145.1,0.32,0.29,-0.26,0,,,
+2026-11-16,IT,0.03,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2405.0,-0.1,-0.13,-0.68,0,,,
+2026-11-16,Infra,0.64,INDEX,Infra,Nifty Infra index,,9540.2,0.64,,,,,,
+2026-11-16,Infra,0.64,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2153.5,2.26,1.62,1.68,4,BULLISH,1,"Airtel, Voda Idea rally up to 3%; here's why telecom stocks are in demand"
+2026-11-16,Infra,0.64,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3084.4,1.66,1.02,1.08,0,,,
+2026-11-16,Infra,0.64,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12270.0,1.4,0.76,0.82,0,,,
+2026-11-16,Infra,0.64,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,401.4,0.14,-0.5,-0.44,0,,,
+2026-11-16,Infra,0.64,STOCK,LT,Larsen & Toubro Ltd.,Construction,4140.0,-0.09,-0.73,-0.67,0,,,
+2026-11-16,Metal,-1.5,INDEX,Metal,Nifty Metal index,,12458.35,-1.5,,,,,,
+2026-11-16,Metal,-1.5,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1334.6,-0.99,0.51,-1.57,0,,,
+2026-11-16,Metal,-1.5,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2659.0,-1.08,0.42,-1.66,0,,,
+2026-11-16,Metal,-1.5,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,923.3,-2.15,-0.65,-2.73,1,BEARISH,-1,Hindalco shares fall 1% after Novelis announces $265-million sale of China units
+2026-11-16,Metal,-1.5,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,182.26,-2.37,-0.87,-2.95,0,,,
+2026-11-16,Pharma,-1.53,INDEX,Pharma,Nifty Pharma index,,28098.4,-1.53,,,,,,
+2026-11-16,Pharma,-1.53,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1009.9,6.63,8.16,6.05,2,BULLISH,4,"Market wrap, Nov 16: SENSEX rises 512 pts, NIFTY50 ends at 25,291 led by FMCG stocks; Max Healthcare top gainer"
+2026-11-16,Pharma,-1.53,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8771.0,2.87,4.4,2.29,0,,,
+2026-11-16,Pharma,-1.53,STOCK,CIPLA,Cipla Ltd.,Healthcare,1394.5,0.19,1.72,-0.39,0,,,
+2026-11-16,Pharma,-1.53,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1377.9,-0.15,1.38,-0.73,0,,,
+2026-11-16,Pharma,-1.53,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1867.5,-0.66,0.87,-1.24,0,,,
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,371.1,2.05,1.47,1.47,1,NEUTRAL,0,"Sensex jumps 719 points, Nifty climbs above 25,300 in early trade; ITC, Airtel, Asian Paints, Eternal, lead"
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4910.0,1.34,0.76,0.76,0,,,
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,TRENT,Trent Ltd.,Consumer Services,3203.7,1.22,0.64,0.64,0,,,
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2572.9,0.9,0.32,0.32,2,NEUTRAL,0,"Sensex jumps 719 points, Nifty climbs above 25,300 in early trade; ITC, Airtel, Asian Paints, Eternal, lead"
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1893.0,-0.54,-1.12,-1.12,0,,,
+2026-11-16,NIFTY 50 (no sector index),0.58,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5544.0,-0.77,-1.35,-1.35,0,,,
+2026-11-17,NIFTY 50,0.38,INDEX,NIFTY 50,NIFTY 50,,25387.4,0.38,,,,,,
+2026-11-17,SENSEX,0.52,INDEX,SENSEX,SENSEX,,82532.19,0.52,,,,,,
+2026-11-17,BANK NIFTY,1.13,INDEX,BANK NIFTY,BANK NIFTY,,62273.25,1.13,,,,,,
+2026-11-17,INDIA VIX,-1.02,INDEX,INDIA VIX,INDIA VIX,,15.52,-1.02,,,,,,
+2026-11-17,Auto,0.72,INDEX,Auto,Nifty Auto index,,27769.15,0.72,,,,,,
+2026-11-17,Auto,0.72,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7828.0,3.01,2.29,2.63,1,BULLISH,3,"Eicher Motors jumps 3%, stock top gainer in Nifty Auto; brokerages upbeat"
+2026-11-17,Auto,0.72,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3399.0,1.8,1.08,1.42,1,NEUTRAL,0,"M&M, Airtel, TechM, HDFC Bank lead Nifty's 3100 pts rally; more steam left?"
+2026-11-17,Auto,0.72,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12625.0,0.43,-0.29,0.05,0,,,
+2026-11-17,Auto,0.72,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10770.0,0.34,-0.38,-0.04,0,,,
+2026-11-17,Auto,0.72,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,259.2,-1.22,-1.94,-1.6,3,BULLISH,2,Sensex Advances 0.81% Led by Realty Sector; Tata Motors Tops Large Cap Gains
+2026-11-17,BANK NIFTY,1.13,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1369.0,1.98,0.85,1.6,2,NEUTRAL,0,HDFC Bank vs Axis Bank: Both shares recover after Q2 sell-off; which banking stock offers higher upside? Check targets
+2026-11-17,BANK NIFTY,1.13,STOCK,SBIN,State Bank of India,Financial Services,1108.6,1.66,0.53,1.28,2,BULLISH,4,"Bank Nifty surges to record high of 62,300 for first time ever; Canara Bank, PNB, SBI jump up to 5%"
+2026-11-17,BANK NIFTY,1.13,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1598.7,0.86,-0.27,0.48,2,NEUTRAL,0,"NIFTY Bank hits record high of 61,875.05; ICICI Bank, SBI, PNB top gainers"
+2026-11-17,BANK NIFTY,1.13,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,497.25,0.62,-0.51,0.24,0,,,
+2026-11-17,BANK NIFTY,1.13,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,814.95,-0.19,-1.32,-0.57,5,BULLISH,3,"Nifty Bank hits record high, tops 62,000; HDFC Bank jumps 20% from Oct low"
+2026-11-17,Energy,-0.27,INDEX,Energy,Nifty Energy index,,37176.7,-0.27,,,,,,
+2026-11-17,Energy,-0.27,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1367.0,1.65,1.92,1.27,0,,,
+2026-11-17,Energy,-0.27,STOCK,NTPC,NTPC Ltd.,Power,321.8,0.17,0.44,-0.21,0,,,
+2026-11-17,Energy,-0.27,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,391.55,-1.5,-1.23,-1.88,1,NEUTRAL,0,"Coal India begins IPO preparations for Northern, Central Coalfields"
+2026-11-17,Energy,-0.27,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,223.52,-1.53,-1.26,-1.91,0,,,
+2026-11-17,Energy,-0.27,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,258.0,-1.6,-1.33,-1.98,0,,,
+2026-11-17,FMCG,-0.2,INDEX,FMCG,Nifty FMCG index,,47611.6,-0.2,,,,,,
+2026-11-17,FMCG,-0.2,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2009.9,0.48,0.68,0.1,0,,,
+2026-11-17,FMCG,-0.2,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1294.3,-0.21,-0.01,-0.59,0,,,
+2026-11-17,FMCG,-0.2,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1112.4,-0.46,-0.26,-0.84,0,,,
+2026-11-17,FMCG,-0.2,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,293.3,-0.61,-0.41,-0.99,2,BULLISH,1,ITC stock reclaims 200-DMA after a year; is it a rebound or fresh uptrend?
+2026-11-17,Fin Services,0.64,INDEX,Fin Services,Nifty Fin Services index,,28195.0,0.64,,,,,,
+2026-11-17,Fin Services,0.64,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,228.96,1.31,0.67,0.93,0,,,
+2026-11-17,Fin Services,0.64,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1870.8,1.22,0.58,0.84,0,,,
+2026-11-17,Fin Services,0.64,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1121.1,1.0,0.36,0.62,0,,,
+2026-11-17,Fin Services,0.64,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,982.85,0.45,-0.19,0.07,0,,,
+2026-11-17,Fin Services,0.64,STOCK,BSE,BSE Ltd.,Financial Services,3864.9,-0.58,-1.22,-0.96,0,,,
+2026-11-17,Fin Services,0.64,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1815.0,-0.69,-1.33,-1.07,0,,,
+2026-11-17,Fin Services,0.64,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,595.05,-1.56,-2.2,-1.94,0,,,
+2026-11-17,IT,-0.9,INDEX,IT,Nifty IT index,,31654.1,-0.9,,,,,,
+2026-11-17,IT,-0.9,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2406.6,0.07,0.97,-0.31,1,NEUTRAL,0,"NIFTY briefly crosses 25,500, SENSEX gains over 400 pts; Senco Gold, InduInd, TCS among buzzing stocks"
+2026-11-17,IT,-0.9,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1762.0,-0.81,0.09,-1.19,0,,,
+2026-11-17,IT,-0.9,STOCK,INFY,Infosys Ltd.,Information Technology,1130.0,-1.32,-0.42,-1.7,0,,,
+2026-11-17,IT,-0.9,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1355.7,-2.09,-1.19,-2.47,0,,,
+2026-11-17,Infra,0.26,INDEX,Infra,Nifty Infra index,,9565.1,0.26,,,,,,
+2026-11-17,Infra,0.26,STOCK,LT,Larsen & Toubro Ltd.,Construction,4155.5,0.37,0.11,-0.01,0,,,
+2026-11-17,Infra,0.26,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12290.0,0.16,-0.1,-0.22,0,,,
+2026-11-17,Infra,0.26,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,399.55,-0.46,-0.72,-0.84,0,,,
+2026-11-17,Infra,0.26,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2138.3,-0.71,-0.97,-1.09,1,NEUTRAL,0,"M&M, Airtel, TechM, HDFC Bank lead Nifty's 3100 pts rally; more steam left?"
+2026-11-17,Infra,0.26,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3054.8,-0.96,-1.22,-1.34,0,,,
+2026-11-17,Metal,0.58,INDEX,Metal,Nifty Metal index,,12530.3,0.58,,,,,,
+2026-11-17,Metal,0.58,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2745.1,3.24,2.66,2.86,1,NEUTRAL,0,"Top stocks to watch today: Senco Gold, Adani Enterprises, BSE, Cipla shares in focus on Tuesday, 17 November | Full list"
+2026-11-17,Metal,0.58,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,927.75,0.48,-0.1,0.1,0,,,
+2026-11-17,Metal,0.58,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1332.0,-0.19,-0.77,-0.57,0,,,
+2026-11-17,Metal,0.58,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,181.5,-0.42,-1.0,-0.8,1,BULLISH,1,"Steel prices are rising again: Is it wise to buy metal stocks? Experts pick Tata Steel, JSW and 4 others | Targets, SL"
+2026-11-17,Pharma,0.21,INDEX,Pharma,Nifty Pharma index,,28157.1,0.21,,,,,,
+2026-11-17,Pharma,0.21,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1030.9,2.08,1.87,1.7,0,,,
+2026-11-17,Pharma,0.21,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1388.0,0.73,0.52,0.35,0,,,
+2026-11-17,Pharma,0.21,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1870.0,0.13,-0.08,-0.25,0,,,
+2026-11-17,Pharma,0.21,STOCK,CIPLA,Cipla Ltd.,Healthcare,1388.0,-0.47,-0.68,-0.85,1,NEUTRAL,0,"Top stocks to watch today: Senco Gold, Adani Enterprises, BSE, Cipla shares in focus on Tuesday, 17 November | Full list"
+2026-11-17,Pharma,0.21,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8712.5,-0.67,-0.88,-1.05,0,,,
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2625.0,2.02,1.64,1.64,3,NEUTRAL,0,"Crude oil prices drop 5.6%: IndiGo, HPCL, Indian Oil, Asian Paints, other oil-sensitive stocks rise; here's why"
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1917.0,1.27,0.89,0.89,2,NEUTRAL,0,"Sensex opens over 100 points higher, Nifty above 25,300; Adani Ports, Asian Paints among top gainers"
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5611.0,1.21,0.83,0.83,2,NEUTRAL,0,"Crude oil prices drop 5.6%: IndiGo, HPCL, Indian Oil, Asian Paints, other oil-sensitive stocks rise; here's why"
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,375.05,1.06,0.68,0.68,1,NEUTRAL,0,"Jefferies Prefers Large-Caps As FPIs Return To India; HDFC Bank, Adani Ports, Eternal Among Top Picks"
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4908.0,-0.04,-0.42,-0.42,0,,,
+2026-11-17,NIFTY 50 (no sector index),0.38,STOCK,TRENT,Trent Ltd.,Consumer Services,3176.3,-0.86,-1.24,-1.24,0,,,
+2026-11-18,NIFTY 50,-0.63,INDEX,NIFTY 50,NIFTY 50,,25227.95,-0.63,,,,,,
+2026-11-18,SENSEX,-0.62,INDEX,SENSEX,SENSEX,,82017.39,-0.62,,,,,,
+2026-11-18,BANK NIFTY,-0.38,INDEX,BANK NIFTY,BANK NIFTY,,62038.65,-0.38,,,,,,
+2026-11-18,INDIA VIX,0.0,INDEX,INDIA VIX,INDIA VIX,,15.52,0.0,,,,,,
+2026-11-18,Auto,-1.35,INDEX,Auto,Nifty Auto index,,27394.95,-1.35,,,,,,
+2026-11-18,Auto,-1.35,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,12632.0,0.06,1.41,0.69,0,,,
+2026-11-18,Auto,-1.35,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3359.1,-1.17,0.18,-0.54,0,,,
+2026-11-18,Auto,-1.35,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,7700.0,-1.64,-0.29,-1.01,1,NEUTRAL,0,"NEUTRAL | Autos | Eicher Motors - UltraTech, ABB India, Grasim, Amber, Eicher, OIL, Vi & Tata Motors PV: Which stocks to Buy, Hold or Sell After Q2 FY27 results"
+2026-11-18,Auto,-1.35,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10570.0,-1.86,-0.51,-1.23,0,,,
+2026-11-18,Auto,-1.35,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,252.55,-2.57,-1.22,-1.94,2,NEUTRAL,0,"NEUTRAL | Autos | Eicher Motors - UltraTech, ABB India, Grasim, Amber, Eicher, OIL, Vi & Tata Motors PV: Which stocks to Buy, Hold or Sell After Q2 FY27 results"
+2026-11-18,BANK NIFTY,-0.38,STOCK,SBIN,State Bank of India,Financial Services,1135.0,2.38,2.76,3.01,2,NEUTRAL,0,"Sensex, Nifty open flat after 2-day rally; SBI, ICICI Bank among top gainers"
+2026-11-18,BANK NIFTY,-0.38,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1601.3,0.16,0.54,0.79,3,BULLISH,2,"Nifty Stages Strong Recovery, Tests 25,501 - ICICI Direct"
+2026-11-18,BANK NIFTY,-0.38,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,494.85,-0.48,-0.1,0.15,0,,,
+2026-11-18,BANK NIFTY,-0.38,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1360.0,-0.66,-0.28,-0.03,1,NEUTRAL,0,"Stocks to watch: IIFL Finance, Grasim, Axis Bank, HCL Tech, RITES, Airtel"
+2026-11-18,BANK NIFTY,-0.38,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,808.15,-0.83,-0.45,-0.2,1,NEUTRAL,0,"Tech view on Axis, ICICI and HDFC Bank as Nifty Bank quotes near new high"
+2026-11-18,Energy,-0.53,INDEX,Energy,Nifty Energy index,,36979.55,-0.53,,,,,,
+2026-11-18,Energy,-0.53,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,225.0,0.66,1.19,1.29,0,,,
+2026-11-18,Energy,-0.53,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,259.1,0.43,0.96,1.06,1,NEUTRAL,0,PTV. . #PTVNewsTonight | PBBM and Indian Prime Minister Narendra Modi lead 23rd ASEAN-India Summit; expansion of renewable energy and development of ASEAN Power Grid among key priorities discussed
+2026-11-18,Energy,-0.53,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1363.0,-0.29,0.24,0.34,2,BULLISH,1,"Reliance, Hindustan Zinc and other metal stocks shine in Q2FY27 earnings; while auto sector faces pressure: Check key highlights"
+2026-11-18,Energy,-0.53,STOCK,NTPC,NTPC Ltd.,Power,320.4,-0.44,0.09,0.19,0,,,
+2026-11-18,Energy,-0.53,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,388.0,-0.91,-0.38,-0.28,0,,,
+2026-11-18,FMCG,-0.09,INDEX,FMCG,Nifty FMCG index,,47569.1,-0.09,,,,,,
+2026-11-18,FMCG,-0.09,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1130.9,1.66,1.75,2.29,0,,,
+2026-11-18,FMCG,-0.09,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,296.6,1.13,1.22,1.76,0,,,
+2026-11-18,FMCG,-0.09,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,1993.0,-0.84,-0.75,-0.21,0,,,
+2026-11-18,FMCG,-0.09,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1281.6,-0.98,-0.89,-0.35,0,,,
+2026-11-18,Fin Services,-0.72,INDEX,Fin Services,Nifty Fin Services index,,27992.25,-0.72,,,,,,
+2026-11-18,Fin Services,-0.72,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1856.2,-0.78,-0.06,-0.15,1,NEUTRAL,0,"NIFTY50, SENSEX trade lower after weak opening; Hindalco, Bajaj Finserv, among other top losers"
+2026-11-18,Fin Services,-0.72,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,970.0,-1.31,-0.59,-0.68,0,,,
+2026-11-18,Fin Services,-0.72,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1788.0,-1.49,-0.77,-0.86,0,,,
+2026-11-18,Fin Services,-0.72,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,224.5,-1.95,-1.23,-1.32,0,,,
+2026-11-18,Fin Services,-0.72,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1093.85,-2.43,-1.71,-1.8,2,BEARISH,-1,"Sensex Today | Stock Market Live: Sensex falls over 400 pts, Nifty near 25,250; consumer durables, metals plunge; Titan, Bajaj Finance drag"
+2026-11-18,Fin Services,-0.72,STOCK,BSE,BSE Ltd.,Financial Services,3755.7,-2.83,-2.11,-2.2,0,,,
+2026-11-18,Fin Services,-0.72,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,575.5,-3.29,-2.57,-2.66,0,,,
+2026-11-18,IT,-1.24,INDEX,IT,Nifty IT index,,31262.3,-1.24,,,,,,
+2026-11-18,IT,-1.24,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1750.0,-0.68,0.56,-0.05,0,,,
+2026-11-18,IT,-1.24,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1344.7,-0.81,0.43,-0.18,2,NEUTRAL,0,"Stocks to watch: IIFL Finance, Grasim, Axis Bank, HCL Tech, RITES, Airtel"
+2026-11-18,IT,-1.24,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2379.5,-1.13,0.11,-0.5,2,BULLISH,1,TCS share price down 26% in 2026: Is this a buying opportunity? What do technical charts suggest? Key levels to watch
+2026-11-18,IT,-1.24,STOCK,INFY,Infosys Ltd.,Information Technology,1108.8,-1.88,-0.64,-1.25,1,NEUTRAL,0,"Infosys share price: Lost 1/4th investor wealth in 1 year, should you still buy the IT major? Check target, stop loss"
+2026-11-18,Infra,-0.44,INDEX,Infra,Nifty Infra index,,9523.4,-0.44,,,,,,
+2026-11-18,Infra,-0.44,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12428.0,1.12,1.56,1.75,2,NEUTRAL,0,"NEUTRAL | Autos | Eicher Motors - UltraTech, ABB India, Grasim, Amber, Eicher, OIL, Vi & Tata Motors PV: Which stocks to Buy, Hold or Sell After Q2 FY27 results"
+2026-11-18,Infra,-0.44,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3062.0,0.24,0.68,0.87,2,NEUTRAL,0,"NEUTRAL | Autos | Eicher Motors - UltraTech, ABB India, Grasim, Amber, Eicher, OIL, Vi & Tata Motors PV: Which stocks to Buy, Hold or Sell After Q2 FY27 results"
+2026-11-18,Infra,-0.44,STOCK,LT,Larsen & Toubro Ltd.,Construction,4159.0,0.08,0.52,0.71,0,,,
+2026-11-18,Infra,-0.44,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2132.0,-0.29,0.15,0.34,2,BULLISH,4,Airtel Payments Bank Q2 Results: Profit jumps 139% to Rs 28 crore; revenue rises 9% to Rs 875 crore
+2026-11-18,Infra,-0.44,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,395.8,-0.94,-0.5,-0.31,0,,,
+2026-11-18,Metal,-2.46,INDEX,Metal,Nifty Metal index,,12222.3,-2.46,,,,,,
+2026-11-18,Metal,-2.46,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1315.9,-1.21,1.25,-0.58,0,,,
+2026-11-18,Metal,-2.46,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,179.0,-1.38,1.08,-0.75,0,,,
+2026-11-18,Metal,-2.46,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2684.2,-2.22,0.24,-1.59,0,,,
+2026-11-18,Metal,-2.46,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,900.0,-2.99,-0.53,-2.36,4,BEARISH,-2,"Metal meltdown: SAIL, NALCO, Hindalco drag Nifty Metal 2% lower; here's why"
+2026-11-18,Pharma,0.15,INDEX,Pharma,Nifty Pharma index,,28200.5,0.15,,,,,,
+2026-11-18,Pharma,0.15,STOCK,CIPLA,Cipla Ltd.,Healthcare,1417.0,2.09,1.94,2.72,1,NEUTRAL,0,Sensex Dips 0.61% Amid Broad Market Weakness; Cipla and Urban Company Shine
+2026-11-18,Pharma,0.15,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,8821.0,1.25,1.1,1.88,0,,,
+2026-11-18,Pharma,0.15,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1398.2,0.73,0.58,1.36,0,,,
+2026-11-18,Pharma,0.15,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1871.5,0.08,-0.07,0.71,0,,,
+2026-11-18,Pharma,0.15,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1022.85,-0.78,-0.93,-0.15,1,NEUTRAL,0,Max Healthcare among 10 Nifty stocks rallied up to 22% in 1 month. Did you miss the rally?
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,TRENT,Trent Ltd.,Consumer Services,3190.0,0.43,1.06,1.06,0,,,
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1902.6,-0.75,-0.12,-0.12,0,,,
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2580.3,-1.7,-1.07,-1.07,0,,,
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5499.3,-1.99,-1.36,-1.36,0,,,
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,366.0,-2.41,-1.78,-1.78,0,,,
+2026-11-18,NIFTY 50 (no sector index),-0.63,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4648.1,-5.3,-4.67,-4.67,5,BEARISH,-2,"Sensex Today | Stock Market Live: Sensex falls over 400 pts, Nifty near 25,250; consumer durables, metals plunge; Titan, Bajaj Finance drag"
+2026-11-20,NIFTY 50,1.12,INDEX,NIFTY 50,NIFTY 50,,25800.6,1.12,,,,,,
+2026-11-20,SENSEX,1.12,INDEX,SENSEX,SENSEX,,83954.25,1.12,,,,,,
+2026-11-20,BANK NIFTY,2.49,INDEX,BANK NIFTY,BANK NIFTY,,64636.25,2.49,,,,,,
+2026-11-20,INDIA VIX,7.28,INDEX,INDIA VIX,INDIA VIX,,17.28,7.28,,,,,,
+2026-11-20,Auto,0.52,INDEX,Auto,Nifty Auto index,,28749.45,0.52,,,,,,
+2026-11-20,Auto,0.52,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,14011.0,3.11,2.59,1.99,3,NEUTRAL,0,"Stock Market LIVE: Maruti Suzuki, HDFC Bank lead 800-pt gain in Sensex, Nifty tops 25,750"
+2026-11-20,Auto,0.52,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,266.35,1.08,0.56,-0.04,1,NEUTRAL,0,"IndiGo, Tata Motors PV among 10 Nifty stocks facing earnings downgrades"
+2026-11-20,Auto,0.52,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3545.0,1.03,0.51,-0.09,1,NEUTRAL,0,"M&M, Bank of Baroda shares: Top 2 stocks to buy; check expected returns, ratings, target price by Chandan Taparia"
+2026-11-20,Auto,0.52,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8113.0,0.68,0.16,-0.44,0,,,
+2026-11-20,Auto,0.52,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10765.0,-0.48,-1.0,-1.6,0,,,
+2026-11-20,BANK NIFTY,2.49,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1446.0,4.72,2.23,3.6,2,NEUTRAL,0,"Nifty hits 10-month high; Apollo Hospitals, Axis Bank lead midday rally"
+2026-11-20,BANK NIFTY,2.49,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,846.0,2.94,0.45,1.82,2,BULLISH,2,HDFC Bank regains ₹13 trillion market-cap; stock hits 8-month high
+2026-11-20,BANK NIFTY,2.49,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,515.8,2.54,0.05,1.42,0,,,
+2026-11-20,BANK NIFTY,2.49,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1640.0,1.93,-0.56,0.81,3,BULLISH,1,"Nifty Bank at new high, tops 64,000; HDFC, ICICI Bank soar up to 21% in Nov"
+2026-11-20,BANK NIFTY,2.49,STOCK,SBIN,State Bank of India,Financial Services,1165.1,0.79,-1.7,-0.33,3,NEUTRAL,0,Technical Analysis of SBI Nifty Midcap 150 ETF Exchange Traded Fund Units (BSE:SBIMID150)
+2026-11-20,Energy,-0.23,INDEX,Energy,Nifty Energy index,,37320.65,-0.23,,,,,,
+2026-11-20,Energy,-0.23,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,269.0,1.7,1.93,0.58,1,NEUTRAL,0,NTPC vs Power Grid 2027: Dividend Yield and Q2 Results
+2026-11-20,Energy,-0.23,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1377.5,0.14,0.37,-0.98,0,,,
+2026-11-20,Energy,-0.23,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,390.0,-0.38,-0.15,-1.5,1,NEUTRAL,0,"Top stocks to watch today: Coal India, Paytm, Ashoka Buildcon, Hexaware Tech, JK Cement, ACME Solar & 5 others in focus"
+2026-11-20,Energy,-0.23,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,223.46,-0.47,-0.24,-1.59,0,,,
+2026-11-20,Energy,-0.23,STOCK,NTPC,NTPC Ltd.,Power,321.5,-1.08,-0.85,-2.2,1,NEUTRAL,0,NTPC vs Power Grid 2027: Dividend Yield and Q2 Results
+2026-11-20,FMCG,-0.06,INDEX,FMCG,Nifty FMCG index,,48535.35,-0.06,,,,,,
+2026-11-20,FMCG,-0.06,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1325.0,1.66,1.72,0.54,0,,,
+2026-11-20,FMCG,-0.06,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1155.9,1.04,1.1,-0.08,0,,,
+2026-11-20,FMCG,-0.06,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,299.1,-0.63,-0.57,-1.75,1,BEARISH,-2,Sanofi India Gets Relief as GST Authority Drops Rs 23.73 Crore Excess ITC Notice
+2026-11-20,FMCG,-0.06,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2052.5,-1.05,-0.99,-2.17,1,NEUTRAL,0,"Axis Direct names 35 top stocks to buy; ICICI Bank, HUL and  Maruti Suzuki feature in list"
+2026-11-20,Fin Services,2.04,INDEX,Fin Services,Nifty Fin Services index,,28875.65,2.04,,,,,,
+2026-11-20,Fin Services,2.04,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1122.0,2.67,0.63,1.55,0,,,
+2026-11-20,Fin Services,2.04,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,588.65,2.01,-0.03,0.89,1,NEUTRAL,0,"HDFC Life Insurance, Tata Steel Long Products, Sai Silks Q2 Results Today — Earnings Estimates"
+2026-11-20,Fin Services,2.04,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1826.5,1.21,-0.83,0.09,0,,,
+2026-11-20,Fin Services,2.04,STOCK,BSE,BSE Ltd.,Financial Services,3781.0,0.42,-1.62,-0.7,0,,,
+2026-11-20,Fin Services,2.04,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1892.0,0.37,-1.67,-0.75,0,,,
+2026-11-20,Fin Services,2.04,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,972.0,-0.13,-2.17,-1.25,0,,,
+2026-11-20,Fin Services,2.04,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,224.97,-0.81,-2.85,-1.93,0,,,
+2026-11-20,IT,1.07,INDEX,IT,Nifty IT index,,31248.95,1.07,,,,,,
+2026-11-20,IT,1.07,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2376.2,1.43,0.36,0.31,1,BULLISH,1,"Nifty IT jumps over 1% as TCS, Tech Mahindra, HCL Tech gain; Indian IT stocks buck global AI selloff"
+2026-11-20,IT,1.07,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1746.2,1.35,0.28,0.23,1,BULLISH,1,"Nifty IT jumps over 1% as TCS, Tech Mahindra, HCL Tech gain; Indian IT stocks buck global AI selloff"
+2026-11-20,IT,1.07,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1344.4,0.86,-0.21,-0.26,1,BULLISH,1,"Nifty IT jumps over 1% as TCS, Tech Mahindra, HCL Tech gain; Indian IT stocks buck global AI selloff"
+2026-11-20,IT,1.07,STOCK,INFY,Infosys Ltd.,Information Technology,1098.0,0.56,-0.51,-0.56,0,,,
+2026-11-20,Infra,0.4,INDEX,Infra,Nifty Infra index,,9669.05,0.4,,,,,,
+2026-11-20,Infra,0.4,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12939.0,3.02,2.62,1.9,0,,,
+2026-11-20,Infra,0.4,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2161.7,0.83,0.43,-0.29,2,BULLISH,2,"India’s top 10 brands lose collective value as Airtel claims top spot, Meesho rises fastest"
+2026-11-20,Infra,0.4,STOCK,LT,Larsen & Toubro Ltd.,Construction,4209.1,-0.05,-0.45,-1.17,0,,,
+2026-11-20,Infra,0.4,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3103.7,-0.24,-0.64,-1.36,0,,,
+2026-11-20,Infra,0.4,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,402.0,-0.54,-0.94,-1.66,0,,,
+2026-11-20,Metal,-0.2,INDEX,Metal,Nifty Metal index,,12275.1,-0.2,,,,,,
+2026-11-20,Metal,-0.2,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,929.5,2.14,2.34,1.02,0,,,
+2026-11-20,Metal,-0.2,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2709.0,0.22,0.42,-0.9,0,,,
+2026-11-20,Metal,-0.2,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1337.0,0.01,0.21,-1.11,2,NEUTRAL,0,"SENSEX, NIFTY50 recover after weak open amid global selloff; JSW Steel, Tata Steel among top losers"
+2026-11-20,Metal,-0.2,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,178.0,-1.6,-1.4,-2.72,3,NEUTRAL,0,"SENSEX, NIFTY50 recover after weak open amid global selloff; JSW Steel, Tata Steel among top losers"
+2026-11-20,Pharma,0.05,INDEX,Pharma,Nifty Pharma index,,28385.85,0.05,,,,,,
+2026-11-20,Pharma,0.05,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9200.0,5.29,5.24,4.17,3,NEUTRAL,0,"Nifty hits 10-month high; Apollo Hospitals, Axis Bank lead midday rally"
+2026-11-20,Pharma,0.05,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1081.0,3.88,3.83,2.76,1,NEUTRAL,0,"Macquarie double upgrade: Max Healthcare, Apollo Hospitals shares rise up to 4.5%, become top Nifty..."
+2026-11-20,Pharma,0.05,STOCK,CIPLA,Cipla Ltd.,Healthcare,1415.0,-0.25,-0.3,-1.37,0,,,
+2026-11-20,Pharma,0.05,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1390.2,-0.76,-0.81,-1.88,1,NEUTRAL,0,Sun Pharma vs Dr Reddy's 2027: Q2 Results and Valuation
+2026-11-20,Pharma,0.05,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1884.9,-0.79,-0.84,-1.91,1,NEUTRAL,0,Sun Pharma vs Dr Reddy's 2027: Q2 Results and Valuation
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5587.6,2.06,0.94,0.94,1,NEUTRAL,0,"IndiGo, Tata Motors PV among 10 Nifty stocks facing earnings downgrades"
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,TRENT,Trent Ltd.,Consumer Services,3256.1,0.96,-0.16,-0.16,0,,,
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2608.3,0.51,-0.61,-0.61,0,,,
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1917.0,-0.01,-1.13,-1.13,0,,,
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,364.0,-0.78,-1.9,-1.9,0,,,
+2026-11-20,NIFTY 50 (no sector index),1.12,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4620.0,-1.7,-2.82,-2.82,1,BEARISH,-2,"Sensex, Nifty fall as Wall Street selloff rattles global markets; Titan, metals slide"
+2026-11-23,NIFTY 50,-1.75,INDEX,NIFTY 50,NIFTY 50,,25349.65,-1.75,,,,,,
+2026-11-23,SENSEX,-1.77,INDEX,SENSEX,SENSEX,,82435.99,-1.77,,,,,,
+2026-11-23,BANK NIFTY,-3.17,INDEX,BANK NIFTY,BANK NIFTY,,62585.35,-3.17,,,,,,
+2026-11-23,INDIA VIX,2.18,INDEX,INDIA VIX,INDIA VIX,,17.7,2.18,,,,,,
+2026-11-23,Auto,-1.03,INDEX,Auto,Nifty Auto index,,28490.7,-1.03,,,,,,
+2026-11-23,Auto,-1.03,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8172.5,0.73,1.76,2.48,1,NEUTRAL,0,Eicher Motors hits all-time high; here's why stock rallied 17% in one month
+2026-11-23,Auto,-1.03,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,14010.0,-0.01,1.02,1.74,7,BULLISH,2,Maruti Suzuki gains 2% on price hike; stock up 14% in one week
+2026-11-23,Auto,-1.03,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3487.4,-1.62,-0.59,0.13,0,,,
+2026-11-23,Auto,-1.03,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,259.0,-2.76,-1.73,-1.01,0,,,
+2026-11-23,Auto,-1.03,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,,,,,0,,,
+2026-11-23,BANK NIFTY,-3.17,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,502.85,-2.51,0.66,-0.76,0,,,
+2026-11-23,BANK NIFTY,-3.17,STOCK,SBIN,State Bank of India,Financial Services,1132.65,-2.79,0.38,-1.04,4,NEUTRAL,0,"Who is killing Nifty 50 rally? SBI, RIL, HDFC Bank, Axis Bank, Hindalco, JSW among stocks dragging index into red"
+2026-11-23,BANK NIFTY,-3.17,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1585.5,-3.32,-0.15,-1.57,1,NEUTRAL,0,"Bank Nifty plunges nearly 1,000 points; Axis Bank, ICICI Bank, SBI among top losers as banking stocks..."
+2026-11-23,BANK NIFTY,-3.17,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,817.8,-3.33,-0.16,-1.58,3,BULLISH,1,"HDFC Bank shares, Bank Nifty retreat sharply from record highs"
+2026-11-23,BANK NIFTY,-3.17,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1388.6,-3.97,-0.8,-2.22,3,NEUTRAL,0,"Stock Market Live Updates | Closing Bell: Sensex crashes 1,484 pts, Nifty ends below 25,350; Axis Bank slides 4%, Hindalco 3%"
+2026-11-23,Energy,-1.78,INDEX,Energy,Nifty Energy index,,36655.1,-1.78,,,,,,
+2026-11-23,Energy,-1.78,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,222.85,-0.27,1.51,1.48,0,,,
+2026-11-23,Energy,-1.78,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,264.85,-1.54,0.24,0.21,0,,,
+2026-11-23,Energy,-1.78,STOCK,NTPC,NTPC Ltd.,Power,315.45,-1.88,-0.1,-0.13,0,,,
+2026-11-23,Energy,-1.78,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1351.0,-1.92,-0.14,-0.17,3,NEUTRAL,0,"Who is killing Nifty 50 rally? SBI, RIL, HDFC Bank, Axis Bank, Hindalco, JSW among stocks dragging index into red"
+2026-11-23,Energy,-1.78,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,382.0,-2.05,-0.27,-0.3,0,,,
+2026-11-23,FMCG,-0.46,INDEX,FMCG,Nifty FMCG index,,48312.55,-0.46,,,,,,
+2026-11-23,FMCG,-0.46,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,301.0,0.64,1.1,2.39,1,NEUTRAL,0,"ITC, Marico, GCPL, Nestle India: Will FPIs raise stakes? What Jefferies says"
+2026-11-23,FMCG,-0.46,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1305.9,-1.44,-0.98,0.31,2,BULLISH,1,"Nestle, Lenskart to Eternal: 10 consumer stocks see FII buying after 15 months"
+2026-11-23,FMCG,-0.46,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2019.1,-1.63,-1.17,0.12,0,,,
+2026-11-23,FMCG,-0.46,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1133.0,-1.98,-1.52,-0.23,0,,,
+2026-11-23,Fin Services,-2.49,INDEX,Fin Services,Nifty Fin Services index,,28153.5,-2.49,,,,,,
+2026-11-23,Fin Services,-2.49,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,995.9,2.46,4.95,4.21,2,BULLISH,3,Shriram Finance shares rise on Sensex inclusion - Here are the potential inflows it could get
+2026-11-23,Fin Services,-2.49,STOCK,BSE,BSE Ltd.,Financial Services,3757.0,-0.63,1.86,1.12,0,,,
+2026-11-23,Fin Services,-2.49,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1880.1,-0.63,1.86,1.12,0,,,
+2026-11-23,Fin Services,-2.49,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1804.9,-1.18,1.31,0.57,0,,,
+2026-11-23,Fin Services,-2.49,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,574.95,-2.33,0.16,-0.58,0,,,
+2026-11-23,Fin Services,-2.49,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,219.7,-2.34,0.15,-0.59,0,,,
+2026-11-23,Fin Services,-2.49,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1095.5,-2.36,0.13,-0.61,0,,,
+2026-11-23,IT,1.69,INDEX,IT,Nifty IT index,,31850.8,1.69,,,,,,
+2026-11-23,IT,1.69,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2460.0,3.53,1.84,5.28,4,BULLISH,1,"Nifty IT index rallies nearly 3% amid global AI selloff; TCS, TechM lead gains – check reason behind..."
+2026-11-23,IT,1.69,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1777.5,1.79,0.1,3.54,1,NEUTRAL,0,"TCS, Infosys, Tech Mahindra And More: Why Nirmal Bang Remains Bearish On Large-Cap IT Stocks; Details Inside"
+2026-11-23,IT,1.69,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1364.3,1.48,-0.21,3.23,0,,,
+2026-11-23,IT,1.69,STOCK,INFY,Infosys Ltd.,Information Technology,1103.4,0.49,-1.2,2.24,2,NEUTRAL,0,"TCS vs Infosys vs Wipro shares: Despite global AI bloodbath, why are Indian IT stocks rising? Experts decode"
+2026-11-23,Infra,-1.64,INDEX,Infra,Nifty Infra index,,9530.35,-1.64,,,,,,
+2026-11-23,Infra,-1.64,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3075.2,-0.92,0.72,0.83,0,,,
+2026-11-23,Infra,-1.64,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,395.8,-1.54,0.1,0.21,0,,,
+2026-11-23,Infra,-1.64,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2128.5,-1.54,0.1,0.21,0,,,
+2026-11-23,Infra,-1.64,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12650.0,-2.23,-0.59,-0.48,0,,,
+2026-11-23,Infra,-1.64,STOCK,LT,Larsen & Toubro Ltd.,Construction,4099.9,-2.59,-0.95,-0.84,0,,,
+2026-11-23,Metal,-3.68,INDEX,Metal,Nifty Metal index,,11819.25,-3.68,,,,,,
+2026-11-23,Metal,-3.68,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2677.9,-1.15,2.53,0.6,0,,,
+2026-11-23,Metal,-3.68,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1311.9,-1.88,1.8,-0.13,1,BULLISH,1,Tata Steel vs JSW Steel vs Hind Zinc: Which stock looks stronger on charts?
+2026-11-23,Metal,-3.68,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,900.45,-3.13,0.55,-1.38,3,BEARISH,-1,"Live: Sensex, Nifty plunge into Red After Strong Start Amid Global AI Selloff; Tata Steel, Hindalco Drag"
+2026-11-23,Metal,-3.68,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,163.0,-8.43,-4.75,-6.68,8,MIXED,0,"Nifty 500 at open: Kalyan Jewellers rise on gold rebound; APL Apollo, Tata Steel fall on acquisition plan"
+2026-11-23,Pharma,-0.35,INDEX,Pharma,Nifty Pharma index,,28288.85,-0.35,,,,,,
+2026-11-23,Pharma,-0.35,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1089.55,0.79,1.14,2.54,1,BULLISH,1,"Market winners: Max Healthcare, Deepak Fertilisers among 10 stocks that surged up to 14% in last week"
+2026-11-23,Pharma,-0.35,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9257.0,0.62,0.97,2.37,0,,,
+2026-11-23,Pharma,-0.35,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1380.1,-0.73,-0.38,1.02,0,,,
+2026-11-23,Pharma,-0.35,STOCK,CIPLA,Cipla Ltd.,Healthcare,1399.9,-1.07,-0.72,0.68,0,,,
+2026-11-23,Pharma,-0.35,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1860.0,-1.32,-0.97,0.43,0,,,
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4680.0,1.3,3.05,3.05,2,NEUTRAL,0,"Amid gold price crash and rebound, how Titan, PC Jeweller, Kalyan Jewellers are faring? Jewellery stocks price movement"
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1919.0,0.1,1.85,1.85,0,,,
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,362.1,-0.52,1.23,1.23,1,BULLISH,1,"Nestle, Lenskart to Eternal: 10 consumer stocks see FII buying after 15 months"
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2580.4,-1.07,0.68,0.68,0,,,
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5523.0,-1.16,0.59,0.59,0,,,
+2026-11-23,NIFTY 50 (no sector index),-1.75,STOCK,TRENT,Trent Ltd.,Consumer Services,3208.0,-1.48,0.27,0.27,1,NEUTRAL,0,Shriram Finance set to join Sensex as Trent exits on December 21
+2026-11-25,NIFTY 50,1.85,INDEX,NIFTY 50,NIFTY 50,,25819.25,1.85,,,,,,
+2026-11-25,SENSEX,1.82,INDEX,SENSEX,SENSEX,,83938.28,1.82,,,,,,
+2026-11-25,BANK NIFTY,1.79,INDEX,BANK NIFTY,BANK NIFTY,,63703.25,1.79,,,,,,
+2026-11-25,INDIA VIX,-0.01,INDEX,INDIA VIX,INDIA VIX,,17.7,-0.01,,,,,,
+2026-11-25,Auto,1.16,INDEX,Auto,Nifty Auto index,,28821.5,1.16,,,,,,
+2026-11-25,Auto,1.16,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10868.0,2.11,0.95,0.26,0,,,
+2026-11-25,Auto,1.16,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8336.0,2.0,0.84,0.15,0,,,
+2026-11-25,Auto,1.16,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,14200.0,1.36,0.2,-0.49,1,NEUTRAL,0,"Hyundai 1 दिसंबर से चुनिंदा कारों के दाम 8,000 रुपये तक बढ़ाने जा रही है. वहीं Audi 1 जनवरी 2027 से अपनी कारें 2% तक महंगी करेगी. इससे पहले Maruti Suzuki भी कीमतों में औसतन 0.31% की बढ़ोतरी लागू कर चुक"
+2026-11-25,Auto,1.16,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,262.1,1.2,0.04,-0.65,1,NEUTRAL,0,"Stocks to watch: Tata Motors PV, Hyundai Motor, Lenskart, Gland Pharma"
+2026-11-25,Auto,1.16,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3509.5,0.63,-0.53,-1.22,0,,,
+2026-11-25,BANK NIFTY,1.79,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,846.2,3.47,1.68,1.62,6,BULLISH,4,Top Nifty Bank gainer today: HDFC Bank shares jump 4% as index soars 2%— Should you buy or book profit? Experts advice
+2026-11-25,BANK NIFTY,1.79,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1640.0,3.44,1.65,1.59,5,NEUTRAL,0,"Bank Nifty Jumps Over 1,100 Points Today as HDFC Bank and ICICI Bank Shares Rally Over 3%; Private Banks Lead Gains"
+2026-11-25,BANK NIFTY,1.79,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1418.1,2.12,0.33,0.27,1,NEUTRAL,0,HDFC Bank vs ICICI Bank vs Axis Bank shares: Best banking stock to buy amid Bank Nifty bull run? What market experts say
+2026-11-25,BANK NIFTY,1.79,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,509.0,1.22,-0.57,-0.63,0,,,
+2026-11-25,BANK NIFTY,1.79,STOCK,SBIN,State Bank of India,Financial Services,1138.15,0.49,-1.3,-1.36,1,NEUTRAL,0,"RBI retains SBI, HDFC Bank, ICICI Bank as Systemically Important Banks: What's definition, why it matters for your money"
+2026-11-25,Energy,0.04,INDEX,Energy,Nifty Energy index,,36669.2,0.04,,,,,,
+2026-11-25,Energy,0.04,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1373.9,1.7,1.66,-0.15,2,NEUTRAL,0,Jio Financial Services vs Reliance vs Jio Platforms shares: Which Mukesh Ambani's stock to buy amid Dalal Street rally?
+2026-11-25,Energy,0.04,STOCK,NTPC,NTPC Ltd.,Power,318.0,0.81,0.77,-1.04,0,,,
+2026-11-25,Energy,0.04,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,385.0,0.79,0.75,-1.06,1,NEUTRAL,0,"Mahanadi Coalfields IPO allotment to be out today; How to check status on KFin Tech, BSE, NSE | Step-by-step guide"
+2026-11-25,Energy,0.04,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,266.75,0.72,0.68,-1.13,0,,,
+2026-11-25,Energy,0.04,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,222.0,-0.38,-0.42,-2.23,0,,,
+2026-11-25,FMCG,3.79,INDEX,FMCG,Nifty FMCG index,,50143.5,3.79,,,,,,
+2026-11-25,FMCG,3.79,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2141.8,6.08,2.29,4.23,2,BULLISH,4,"Nifty FMCG hits over three-month high as HUL, Tata Consumer, ITC rally 2-4%; FII buying lifts market..."
+2026-11-25,FMCG,3.79,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1185.8,4.66,0.87,2.81,1,BULLISH,2,"Nifty FMCG hits over three-month high as HUL, Tata Consumer, ITC rally 2-4%; FII buying lifts market..."
+2026-11-25,FMCG,3.79,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1358.5,4.03,0.24,2.18,0,,,
+2026-11-25,FMCG,3.79,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,309.25,2.74,-1.05,0.89,1,BULLISH,2,"Nifty FMCG hits over three-month high as HUL, Tata Consumer, ITC rally 2-4%; FII buying lifts market..."
+2026-11-25,Fin Services,2.17,INDEX,Fin Services,Nifty Fin Services index,,28764.95,2.17,,,,,,
+2026-11-25,Fin Services,2.17,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,601.3,4.58,2.41,2.73,1,BULLISH,1,"Insurance stocks in demand: PB Fintech, Max Life, HDFC Life rally up to 8%"
+2026-11-25,Fin Services,2.17,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1131.35,3.27,1.1,1.42,0,,,
+2026-11-25,Fin Services,2.17,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1925.0,2.39,0.22,0.54,0,,,
+2026-11-25,Fin Services,2.17,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,222.85,1.43,-0.74,-0.42,1,NEUTRAL,0,Jio Financial Services vs Reliance vs Jio Platforms shares: Which Mukesh Ambani's stock to buy amid Dalal Street rally?
+2026-11-25,Fin Services,2.17,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1823.9,1.05,-1.12,-0.8,0,,,
+2026-11-25,Fin Services,2.17,STOCK,BSE,BSE Ltd.,Financial Services,3775.2,0.48,-1.69,-1.37,0,,,
+2026-11-25,Fin Services,2.17,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,989.95,-0.6,-2.77,-2.45,0,,,
+2026-11-25,IT,1.12,INDEX,IT,Nifty IT index,,32207.55,1.12,,,,,,
+2026-11-25,IT,1.12,STOCK,INFY,Infosys Ltd.,Information Technology,1130.0,2.41,1.29,0.56,3,BULLISH,3,"Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today?"
+2026-11-25,IT,1.12,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2517.3,2.33,1.21,0.48,2,BULLISH,3,"Infosys, Mphasis and TCS Shares Rally as Nifty IT Gains Over 2%; Why Are IT Stocks Rising Today?"
+2026-11-25,IT,1.12,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1801.2,1.33,0.21,-0.52,0,,,
+2026-11-25,IT,1.12,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1380.0,1.15,0.03,-0.7,0,,,
+2026-11-25,Infra,0.71,INDEX,Infra,Nifty Infra index,,9598.35,0.71,,,,,,
+2026-11-25,Infra,0.71,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3162.0,2.82,2.11,0.97,0,,,
+2026-11-25,Infra,0.71,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,404.3,2.15,1.44,0.3,1,NEUTRAL,0,BEL Share Price Target 2027: What Brokerages Say
+2026-11-25,Infra,0.71,STOCK,LT,Larsen & Toubro Ltd.,Construction,4156.0,1.37,0.66,-0.48,2,BULLISH,1,"L&T jumps over 2% on ₹2,500 crore battery storage project win in Gujarat"
+2026-11-25,Infra,0.71,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12800.0,1.19,0.48,-0.66,0,,,
+2026-11-25,Infra,0.71,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2117.5,-0.52,-1.23,-2.37,0,,,
+2026-11-25,Metal,-2.04,INDEX,Metal,Nifty Metal index,,11578.5,-2.04,,,,,,
+2026-11-25,Metal,-2.04,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2668.5,-0.35,1.69,-2.2,1,NEUTRAL,0,"Top stocks to watch today: Tata Steel, Lenskart, Adani Enterprises, PhysicsWallah, Hindalco, ABB, and 9 others in focus"
+2026-11-25,Metal,-2.04,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1302.5,-0.72,1.32,-2.57,0,,,
+2026-11-25,Metal,-2.04,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,889.9,-1.17,0.87,-3.02,1,NEUTRAL,0,"Top stocks to watch today: Tata Steel, Lenskart, Adani Enterprises, PhysicsWallah, Hindalco, ABB, and 9 others in focus"
+2026-11-25,Metal,-2.04,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,159.3,-2.27,-0.23,-4.12,5,BEARISH,-3,Why APL Apollo Tubes shares crashed 15% today to plunge at 52-week low; downgrade from brokerages after Tata Steel deal
+2026-11-25,Pharma,2.38,INDEX,Pharma,Nifty Pharma index,,28961.9,2.38,,,,,,
+2026-11-25,Pharma,2.38,STOCK,CIPLA,Cipla Ltd.,Healthcare,1433.2,2.38,0.0,0.53,0,,,
+2026-11-25,Pharma,2.38,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1901.0,2.2,-0.18,0.35,0,,,
+2026-11-25,Pharma,2.38,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1398.0,1.3,-1.08,-0.55,0,,,
+2026-11-25,Pharma,2.38,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9300.0,0.46,-1.92,-1.39,0,,,
+2026-11-25,Pharma,2.38,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1076.3,-1.22,-3.6,-3.07,0,,,
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5720.0,3.57,1.72,1.72,0,,,
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,TRENT,Trent Ltd.,Consumer Services,3319.6,3.48,1.63,1.63,0,,,
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,371.7,2.65,0.8,0.8,1,NEUTRAL,0,"ICICI Bank, Titan, Eternal: BofA Names 11 Stocks For India's Consumption Revival"
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2621.2,1.58,-0.27,-0.27,0,,,
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1926.3,0.38,-1.47,-1.47,0,,,
+2026-11-25,NIFTY 50 (no sector index),1.85,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4686.6,0.14,-1.71,-1.71,1,NEUTRAL,0,"ICICI Bank, Titan, Eternal: BofA Names 11 Stocks For India's Consumption Revival"
+2026-11-26,NIFTY 50,0.3,INDEX,NIFTY 50,NIFTY 50,,25897.4,0.3,,,,,,
+2026-11-26,SENSEX,0.37,INDEX,SENSEX,SENSEX,,84248.62,0.37,,,,,,
+2026-11-26,BANK NIFTY,-0.26,INDEX,BANK NIFTY,BANK NIFTY,,63535.3,-0.26,,,,,,
+2026-11-26,INDIA VIX,-4.57,INDEX,INDIA VIX,INDIA VIX,,16.86,-4.57,,,,,,
+2026-11-26,Auto,-0.69,INDEX,Auto,Nifty Auto index,,28623.45,-0.69,,,,,,
+2026-11-26,Auto,-0.69,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,262.0,-0.04,0.65,-0.34,1,NEUTRAL,0,Tata Motors CV Share Price Falls 2% Despite Sensex Gains; Why?
+2026-11-26,Auto,-0.69,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10850.0,-0.17,0.52,-0.47,0,,,
+2026-11-26,Auto,-0.69,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3487.5,-0.63,0.06,-0.93,0,,,
+2026-11-26,Auto,-0.69,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,14015.0,-1.3,-0.61,-1.6,0,,,
+2026-11-26,Auto,-0.69,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8180.0,-1.87,-1.18,-2.17,2,BULLISH,1,"Eicher, 2 other stocks flashing bullish signals on tech charts: Ajit Mishra"
+2026-11-26,BANK NIFTY,-0.26,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,862.0,1.87,2.13,1.57,3,NEUTRAL,0,"Nifty at 26-week high, Sensex up 0.47%; HDFC Bank, IT stocks lead; FMCG lags"
+2026-11-26,BANK NIFTY,-0.26,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,509.95,0.19,0.45,-0.11,0,,,
+2026-11-26,BANK NIFTY,-0.26,STOCK,SBIN,State Bank of India,Financial Services,1136.65,-0.13,0.13,-0.43,0,,,
+2026-11-26,BANK NIFTY,-0.26,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1408.0,-0.71,-0.45,-1.01,0,,,
+2026-11-26,BANK NIFTY,-0.26,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1611.0,-1.77,-1.51,-2.07,0,,,
+2026-11-26,Energy,0.57,INDEX,Energy,Nifty Energy index,,36876.65,0.57,,,,,,
+2026-11-26,Energy,0.57,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1396.2,1.62,1.05,1.32,3,NEUTRAL,0,RBI cautions on NBFCs' growing reliance on bank funding
+2026-11-26,Energy,0.57,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,388.9,1.01,0.44,0.71,1,BULLISH,1,KFin Technologies shares jump 7% as Mahanadi Coalfields IPO buzz lifts registrar;experts see further upside | Here's why
+2026-11-26,Energy,0.57,STOCK,NTPC,NTPC Ltd.,Power,320.25,0.71,0.14,0.41,0,,,
+2026-11-26,Energy,0.57,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,222.88,0.4,-0.17,0.1,0,,,
+2026-11-26,Energy,0.57,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,266.95,0.07,-0.5,-0.23,0,,,
+2026-11-26,FMCG,-0.94,INDEX,FMCG,Nifty FMCG index,,49673.6,-0.94,,,,,,
+2026-11-26,FMCG,-0.94,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2130.8,-0.51,0.43,-0.81,0,,,
+2026-11-26,FMCG,-0.94,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,307.0,-0.73,0.21,-1.03,0,,,
+2026-11-26,FMCG,-0.94,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1164.0,-1.84,-0.9,-2.14,0,,,
+2026-11-26,FMCG,-0.94,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1320.3,-2.81,-1.87,-3.11,0,,,
+2026-11-26,Fin Services,-0.16,INDEX,Fin Services,Nifty Fin Services index,,28718.9,-0.16,,,,,,
+2026-11-26,Fin Services,-0.16,STOCK,BSE,BSE Ltd.,Financial Services,3990.4,5.7,5.86,5.4,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,227.0,1.86,2.02,1.56,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1842.3,1.01,1.17,0.71,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,594.4,-1.15,-0.99,-1.45,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1885.9,-2.03,-1.87,-2.33,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,961.85,-2.84,-2.68,-3.14,0,,,
+2026-11-26,Fin Services,-0.16,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1097.85,-2.96,-2.8,-3.26,0,,,
+2026-11-26,IT,3.66,INDEX,IT,Nifty IT index,,33386.95,3.66,,,,,,
+2026-11-26,IT,3.66,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1468.6,6.42,2.76,6.12,2,MIXED,1,"Nifty IT jumps over 2% as HCLTech, Wipro, Infosys lead IT rally"
+2026-11-26,IT,3.66,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2640.3,4.89,1.23,4.59,3,BULLISH,2,"TCS, Infosys, Wipro: NIFTY IT gains 7% as IT stocks rally for fourth straight session; growth challenges ahead?"
+2026-11-26,IT,3.66,STOCK,INFY,Infosys Ltd.,Information Technology,1183.0,4.69,1.03,4.39,5,BULLISH,5,"TCS, Infosys, Wipro: NIFTY IT gains 7% as IT stocks rally for fourth straight session; growth challenges ahead?"
+2026-11-26,IT,3.66,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1854.7,2.97,-0.69,2.67,0,,,
+2026-11-26,Infra,0.06,INDEX,Infra,Nifty Infra index,,9603.95,0.06,,,,,,
+2026-11-26,Infra,0.06,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3179.0,0.54,0.48,0.24,0,,,
+2026-11-26,Infra,0.06,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,404.5,0.05,-0.01,-0.25,0,,,
+2026-11-26,Infra,0.06,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12737.0,-0.49,-0.55,-0.79,0,,,
+2026-11-26,Infra,0.06,STOCK,LT,Larsen & Toubro Ltd.,Construction,4132.1,-0.58,-0.64,-0.88,1,NEUTRAL,0,Pros and cons of investing in L&T
+2026-11-26,Infra,0.06,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2102.5,-0.71,-0.77,-1.01,2,NEUTRAL,0,HDFC Bank vaults 30% from Oct low; surpasses Airtel in market cap ranking
+2026-11-26,Metal,1.17,INDEX,Metal,Nifty Metal index,,11713.95,1.17,,,,,,
+2026-11-26,Metal,1.17,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,915.5,2.88,1.71,2.58,1,BULLISH,3,"Nifty Metal ends 3-day losing streak as metal prices rise; Hindalco, Nalco lead gains"
+2026-11-26,Metal,1.17,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,163.54,2.66,1.49,2.36,1,NEUTRAL,0,"​SEBI Scrutinizes Rs 28,000 Crore Tata Steel and APL Apollo Deal Structure"
+2026-11-26,Metal,1.17,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1303.0,0.04,-1.13,-0.26,0,,,
+2026-11-26,Metal,1.17,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2660.0,-0.32,-1.49,-0.62,1,BULLISH,3,"Eternal, Adani Enterprises among 10 stocks with highest FII buying in Q2. How many do you have?"
+2026-11-26,Pharma,0.44,INDEX,Pharma,Nifty Pharma index,,29089.0,0.44,,,,,,
+2026-11-26,Pharma,0.44,STOCK,CIPLA,Cipla Ltd.,Healthcare,1450.0,1.17,0.73,0.87,1,BEARISH,-1,"SRF, Cipla, Thermax: Who's impacted by US tariffs and who's not; Jefferies answers"
+2026-11-26,Pharma,0.44,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1915.7,0.77,0.33,0.47,0,,,
+2026-11-26,Pharma,0.44,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1081.25,0.46,0.02,0.16,0,,,
+2026-11-26,Pharma,0.44,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1392.0,-0.43,-0.87,-0.73,0,,,
+2026-11-26,Pharma,0.44,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9222.5,-0.83,-1.27,-1.13,0,,,
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1911.3,-0.78,-1.08,-1.08,0,,,
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,367.7,-1.08,-1.38,-1.38,1,BULLISH,3,"Eternal, Adani Enterprises among 10 stocks with highest FII buying in Q2. How many do you have?"
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4631.1,-1.18,-1.48,-1.48,1,NEUTRAL,0,"Titan Sharpens Premium Fragrance Play With SKINN, Fastrack; Bets On Smaller Cities For Growth"
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5625.0,-1.66,-1.96,-1.96,1,BULLISH,1,IndiGo up 22% in a month; Anand Rathi sees macro tailwinds aiding recovery
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,TRENT,Trent Ltd.,Consumer Services,3262.6,-1.72,-2.02,-2.02,0,,,
+2026-11-26,NIFTY 50 (no sector index),0.3,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2543.0,-2.98,-3.28,-3.28,0,,,
+2026-11-27,NIFTY 50,-1.07,INDEX,NIFTY 50,NIFTY 50,,25607.2,-1.07,,,,,,
+2026-11-27,SENSEX,-1.19,INDEX,SENSEX,SENSEX,,83325.16,-1.19,,,,,,
+2026-11-27,BANK NIFTY,-0.78,INDEX,BANK NIFTY,BANK NIFTY,,63040.9,-0.78,,,,,,
+2026-11-27,INDIA VIX,-0.91,INDEX,INDIA VIX,INDIA VIX,,16.69,-0.91,,,,,,
+2026-11-27,Auto,-1.48,INDEX,Auto,Nifty Auto index,,28199.9,-1.48,,,,,,
+2026-11-27,Auto,-1.48,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3450.0,-1.08,0.4,-0.01,0,,,
+2026-11-27,Auto,-1.48,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,258.0,-1.53,-0.05,-0.46,1,NEUTRAL,0,"Top stocks to watch today: NSE, Tata Group, Texmaco Rail, Tata Motors shares in focus on Friday, 27 November | Full list"
+2026-11-27,Auto,-1.48,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13765.0,-1.78,-0.3,-0.71,0,,,
+2026-11-27,Auto,-1.48,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8003.5,-2.16,-0.68,-1.09,0,,,
+2026-11-27,Auto,-1.48,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10485.0,-3.36,-1.88,-2.29,0,,,
+2026-11-27,BANK NIFTY,-0.78,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,857.25,-0.55,0.23,0.52,4,MIXED,-1,"Sensex, Nifty retreat after two-day rally as IT stocks, HDFC Bank weigh; rupee falls 24 paise"
+2026-11-27,BANK NIFTY,-0.78,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1593.4,-1.09,-0.31,-0.02,2,NEUTRAL,0,"Banking stocks hit the accelerator! Nifty Bank index up 18% in 1 month; HDFC Bank, SBI, ICICI Bank- 9 best stocks to buy"
+2026-11-27,BANK NIFTY,-0.78,STOCK,SBIN,State Bank of India,Financial Services,1123.9,-1.12,-0.34,-0.05,3,BULLISH,1,"HDFC Bank, SBI, 8 other stocks JPMorgan is bullish on as markets gear up to enter 2027. See full list"
+2026-11-27,BANK NIFTY,-0.78,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,500.0,-1.95,-1.17,-0.88,0,,,
+2026-11-27,BANK NIFTY,-0.78,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1380.1,-1.98,-1.2,-0.91,0,,,
+2026-11-27,Energy,0.15,INDEX,Energy,Nifty Energy index,,36935.0,0.15,,,,,,
+2026-11-27,Energy,0.15,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,224.31,0.64,0.49,1.71,0,,,
+2026-11-27,Energy,0.15,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,268.2,0.47,0.32,1.54,0,,,
+2026-11-27,Energy,0.15,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,388.85,-0.01,-0.16,1.06,3,NEUTRAL,0,Coal India unit Mahanadi Coalfields lists at 2% discount to IPO price
+2026-11-27,Energy,0.15,STOCK,NTPC,NTPC Ltd.,Power,319.75,-0.16,-0.31,0.91,0,,,
+2026-11-27,Energy,0.15,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1382.6,-0.97,-1.12,0.1,1,NEUTRAL,0,"ICICI Bank, RIL, SBI: Jefferies Names 10 Stocks To Buy As India Defies A 20-Year Earnings Trend"
+2026-11-27,FMCG,-0.93,INDEX,FMCG,Nifty FMCG index,,49212.45,-0.93,,,,,,
+2026-11-27,FMCG,-0.93,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1317.0,-0.25,0.68,0.82,0,,,
+2026-11-27,FMCG,-0.93,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2117.2,-0.64,0.29,0.43,0,,,
+2026-11-27,FMCG,-0.93,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,304.7,-0.75,0.18,0.32,0,,,
+2026-11-27,FMCG,-0.93,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1155.0,-0.77,0.16,0.3,0,,,
+2026-11-27,Fin Services,-1.33,INDEX,Fin Services,Nifty Fin Services index,,28337.15,-1.33,,,,,,
+2026-11-27,Fin Services,-1.33,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1856.0,0.74,2.07,1.81,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,588.45,-1.0,0.33,0.07,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,BSE,BSE Ltd.,Financial Services,3945.0,-1.14,0.19,-0.07,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1080.0,-1.63,-0.3,-0.56,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,222.6,-1.94,-0.61,-0.87,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1849.0,-1.96,-0.63,-0.89,0,,,
+2026-11-27,Fin Services,-1.33,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,923.5,-3.99,-2.66,-2.92,0,,,
+2026-11-27,IT,-1.88,INDEX,IT,Nifty IT index,,32758.1,-1.88,,,,,,
+2026-11-27,IT,-1.88,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,1813.9,-2.2,-0.32,-1.13,2,NEUTRAL,0,"Market Trading Guide: Tech Mahindra, Angel One among 5 stock recommendations for Friday"
+2026-11-27,IT,-1.88,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2572.5,-2.57,-0.69,-1.5,2,NEUTRAL,0,"Why IT stocks are down today? TCS, Infosys, Wipro lead losses as Sensex, Nifty fall | Time to buy for returns ahead?"
+2026-11-27,IT,-1.88,STOCK,INFY,Infosys Ltd.,Information Technology,1151.3,-2.68,-0.8,-1.61,2,NEUTRAL,0,"Why IT stocks are down today? TCS, Infosys, Wipro lead losses as Sensex, Nifty fall | Time to buy for returns ahead?"
+2026-11-27,IT,-1.88,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1424.1,-3.03,-1.15,-1.96,1,NEUTRAL,0,HCL Technologies among 7 stocks showing White Marubozu Pattern
+2026-11-27,Infra,-0.74,INDEX,Infra,Nifty Infra index,,9532.9,-0.74,,,,,,
+2026-11-27,Infra,-0.74,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,411.45,1.72,2.46,2.79,1,NEUTRAL,0,"BEML, BEL, HAL, Cochin Shipyard, Bharat Dynamics shares: Defence stocks rise up to 14%; here's why | Top 5 stocks to buy"
+2026-11-27,Infra,-0.74,STOCK,LT,Larsen & Toubro Ltd.,Construction,4108.5,-0.57,0.17,0.5,0,,,
+2026-11-27,Infra,-0.74,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12578.0,-1.25,-0.51,-0.18,0,,,
+2026-11-27,Infra,-0.74,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2067.9,-1.65,-0.91,-0.58,2,BEARISH,-1,Jefferies sees telecom tariff hike in April next year; Airtel top pick
+2026-11-27,Infra,-0.74,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3124.2,-1.72,-0.98,-0.65,0,,,
+2026-11-27,Metal,1.4,INDEX,Metal,Nifty Metal index,,11878.0,1.4,,,,,,
+2026-11-27,Metal,1.4,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1321.2,1.4,0.0,2.47,0,,,
+2026-11-27,Metal,1.4,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,923.0,0.82,-0.58,1.89,0,,,
+2026-11-27,Metal,1.4,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,163.94,0.24,-1.16,1.31,1,NEUTRAL,0,APL Apollo rebounds 4% after 30% crash as Sebi may review Tata Steel deal
+2026-11-27,Metal,1.4,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2640.4,-0.74,-2.14,0.33,0,,,
+2026-11-27,Pharma,-0.4,INDEX,Pharma,Nifty Pharma index,,28973.55,-0.4,,,,,,
+2026-11-27,Pharma,-0.4,STOCK,CIPLA,Cipla Ltd.,Healthcare,1439.9,-0.7,-0.3,0.37,0,,,
+2026-11-27,Pharma,-0.4,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1381.7,-0.74,-0.34,0.33,0,,,
+2026-11-27,Pharma,-0.4,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1899.9,-0.82,-0.42,0.25,1,NEUTRAL,0,Sun Pharma Q2 reported profit fell 36% as charges offset growth
+2026-11-27,Pharma,-0.4,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1071.3,-0.92,-0.52,0.15,0,,,
+2026-11-27,Pharma,-0.4,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9128.0,-1.02,-0.62,0.05,0,,,
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4675.3,0.95,2.02,2.02,3,MIXED,1,"Titan, TBZ: Jewellery, gold financiers' stocks rise as bullion rebounds 2%"
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5659.6,0.62,1.69,1.69,0,,,
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,TRENT,Trent Ltd.,Consumer Services,3273.0,0.32,1.39,1.39,0,,,
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2532.6,-0.41,0.66,0.66,0,,,
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,363.0,-1.28,-0.21,-0.21,0,,,
+2026-11-27,NIFTY 50 (no sector index),-1.07,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1880.0,-1.64,-0.57,-0.57,0,,,
+2026-11-30,NIFTY 50,2.12,INDEX,NIFTY 50,NIFTY 50,,26150.55,2.12,,,,,,
+2026-11-30,SENSEX,2.02,INDEX,SENSEX,SENSEX,,85021.02,2.02,,,,,,
+2026-11-30,BANK NIFTY,2.77,INDEX,BANK NIFTY,BANK NIFTY,,64787.15,2.77,,,,,,
+2026-11-30,INDIA VIX,-2.39,INDEX,INDIA VIX,INDIA VIX,,16.16,-2.39,,,,,,
+2026-11-30,Auto,1.92,INDEX,Auto,Nifty Auto index,,28741.0,1.92,,,,,,
+2026-11-30,Auto,1.92,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3500.0,1.45,-0.47,-0.67,0,,,
+2026-11-30,Auto,1.92,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,260.85,1.1,-0.82,-1.02,1,NEUTRAL,0,"TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details"
+2026-11-30,Auto,1.92,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13880.0,0.84,-1.08,-1.28,0,,,
+2026-11-30,Auto,1.92,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8070.0,0.83,-1.09,-1.29,0,,,
+2026-11-30,Auto,1.92,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10550.0,0.62,-1.3,-1.5,0,,,
+2026-11-30,BANK NIFTY,2.77,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1685.1,5.75,2.98,3.63,3,BULLISH,3,"Market wrap, Nov 30: NIFTY50 crosses 26,100, SENSEX jumps 1,681 pts; ICICI Bank top gainer"
+2026-11-30,BANK NIFTY,2.77,STOCK,SBIN,State Bank of India,Financial Services,1164.5,3.61,0.84,1.49,2,BULLISH,1,"SBI, Kotak Mahindra Bank: NIFTY Bank, PSU Bank jump 2% on PSB profit update; what investors should know"
+2026-11-30,BANK NIFTY,2.77,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,511.55,2.31,-0.46,0.19,1,BULLISH,1,"SBI, Kotak Mahindra Bank: NIFTY Bank, PSU Bank jump 2% on PSB profit update; what investors should know"
+2026-11-30,BANK NIFTY,2.77,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,874.3,1.99,-0.78,-0.13,2,BULLISH,2,HDFC Bank shares: Buy or sell? Up 26% in one month; Bank Nifty major jumps 1.5% ahead of RBI MPC meeting
+2026-11-30,BANK NIFTY,2.77,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1391.0,0.79,-1.98,-1.33,1,NEUTRAL,0,"ICICI Bank, Axis Bank lead Bank Nifty higher ahead of RBI, Fed Policy meetings"
+2026-11-30,Energy,1.57,INDEX,Energy,Nifty Energy index,,37515.05,1.57,,,,,,
+2026-11-30,Energy,1.57,STOCK,NTPC,NTPC Ltd.,Power,335.35,4.88,3.31,2.76,1,NEUTRAL,0,"Stocks to watch: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL"
+2026-11-30,Energy,1.57,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,279.75,4.31,2.74,2.19,0,,,
+2026-11-30,Energy,1.57,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,390.95,0.54,-1.03,-1.58,0,,,
+2026-11-30,Energy,1.57,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1383.4,0.06,-1.51,-2.06,0,,,
+2026-11-30,Energy,1.57,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,223.4,-0.41,-1.98,-2.53,0,,,
+2026-11-30,FMCG,0.85,INDEX,FMCG,Nifty FMCG index,,49632.1,0.85,,,,,,
+2026-11-30,FMCG,0.85,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,310.55,1.92,1.07,-0.2,2,BULLISH,1,"ITC Hotels shares jump 9% as shares change hands in ₹2,367-cr block deal"
+2026-11-30,FMCG,0.85,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2146.7,1.39,0.54,-0.73,0,,,
+2026-11-30,FMCG,0.85,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1323.8,0.52,-0.33,-1.6,0,,,
+2026-11-30,FMCG,0.85,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1112.2,-3.71,-4.56,-5.83,0,,,
+2026-11-30,Fin Services,2.49,INDEX,Fin Services,Nifty Fin Services index,,29041.55,2.49,,,,,,
+2026-11-30,Fin Services,2.49,STOCK,BSE,BSE Ltd.,Financial Services,4052.6,2.73,0.24,0.61,0,,,
+2026-11-30,Fin Services,2.49,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1884.1,1.9,-0.59,-0.22,0,,,
+2026-11-30,Fin Services,2.49,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,599.55,1.89,-0.6,-0.23,0,,,
+2026-11-30,Fin Services,2.49,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,939.4,1.72,-0.77,-0.4,1,BULLISH,3,Weekly Recap: Q2 profit rises 59% and Shriram Finance joins Sensex
+2026-11-30,Fin Services,2.49,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1887.0,1.67,-0.82,-0.45,0,,,
+2026-11-30,Fin Services,2.49,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1097.45,1.62,-0.87,-0.5,0,,,
+2026-11-30,Fin Services,2.49,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,224.55,0.88,-1.61,-1.24,0,,,
+2026-11-30,IT,2.09,INDEX,IT,Nifty IT index,,33443.7,2.09,,,,,,
+2026-11-30,IT,2.09,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,950.5,4.8,2.71,2.68,2,BEARISH,-2,"Did Tech Mahindra shares crash 50% today? Here's what's behind the fall | Buy, sell or hold? Experts' views"
+2026-11-30,IT,2.09,STOCK,INFY,Infosys Ltd.,Information Technology,1184.4,2.88,0.79,0.76,3,NEUTRAL,0,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains"
+2026-11-30,IT,2.09,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2600.2,1.08,-1.01,-1.04,1,NEUTRAL,0,"TCS, Tata Steel, Tata Motors shares in top focus on Mon, Nov 30 amid important Tata Sons board meeting - Agenda details"
+2026-11-30,IT,2.09,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1434.8,0.75,-1.34,-1.37,0,,,
+2026-11-30,Infra,1.57,INDEX,Infra,Nifty Infra index,,9683.0,1.57,,,,,,
+2026-11-30,Infra,1.57,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2146.3,3.79,2.22,1.67,0,,,
+2026-11-30,Infra,1.57,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3239.0,3.67,2.1,1.55,0,,,
+2026-11-30,Infra,1.57,STOCK,LT,Larsen & Toubro Ltd.,Construction,4200.0,2.23,0.66,0.11,0,,,
+2026-11-30,Infra,1.57,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12817.0,1.9,0.33,-0.22,0,,,
+2026-11-30,Infra,1.57,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,410.65,-0.19,-1.76,-2.31,1,NEUTRAL,0,India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus
+2026-11-30,Metal,0.95,INDEX,Metal,Nifty Metal index,,11990.35,0.95,,,,,,
+2026-11-30,Metal,0.95,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,165.75,1.1,0.15,-1.02,4,BULLISH,1,APL Apollo Tubes shares gain 5% as board to deliberate on Tata Steel deal
+2026-11-30,Metal,0.95,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1332.4,0.85,-0.1,-1.27,0,,,
+2026-11-30,Metal,0.95,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,927.3,0.47,-0.48,-1.65,0,,,
+2026-11-30,Metal,0.95,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2639.1,-0.05,-1.0,-2.17,2,NEUTRAL,0,"Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains"
+2026-11-30,Pharma,2.56,INDEX,Pharma,Nifty Pharma index,,29713.9,2.56,,,,,,
+2026-11-30,Pharma,2.56,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1970.0,3.69,1.13,1.57,0,,,
+2026-11-30,Pharma,2.56,STOCK,CIPLA,Cipla Ltd.,Healthcare,1455.3,1.07,-1.49,-1.05,0,,,
+2026-11-30,Pharma,2.56,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9094.0,-0.37,-2.93,-2.49,0,,,
+2026-11-30,Pharma,2.56,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1060.5,-1.01,-3.57,-3.13,0,,,
+2026-11-30,Pharma,2.56,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1366.9,-1.07,-3.63,-3.19,1,NEUTRAL,0,"Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin, Groww, and 14 others in focus"
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,381.8,5.18,3.06,3.06,0,,,
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,TRENT,Trent Ltd.,Consumer Services,3309.0,1.1,-1.02,-1.02,0,,,
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4715.0,0.85,-1.27,-1.27,0,,,
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2546.1,0.53,-1.59,-1.59,0,,,
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5644.1,-0.27,-2.39,-2.39,1,NEUTRAL,0,"NIFTY50 surges 200 pts, tops 25,800, SENSEX up 700 pts; banks, Infosys top gainers, IndiGo slips over 2%"
+2026-11-30,NIFTY 50 (no sector index),2.12,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1854.0,-1.38,-3.5,-3.5,1,BULLISH,3,"Sensex Jumps 1,285 Points, Nifty 50 Gains 347 Points; BSE and Adani Ports Lead Gainers"
+2026-12-03,NIFTY 50,-0.08,INDEX,NIFTY 50,NIFTY 50,,25648.5,-0.08,,,,,,
+2026-12-03,SENSEX,-0.48,INDEX,SENSEX,SENSEX,,83229.14,-0.48,,,,,,
+2026-12-03,BANK NIFTY,-0.8,INDEX,BANK NIFTY,BANK NIFTY,,63275.7,-0.8,,,,,,
+2026-12-03,INDIA VIX,-4.77,INDEX,INDIA VIX,INDIA VIX,,15.33,-4.77,,,,,,
+2026-12-03,Auto,-0.25,INDEX,Auto,Nifty Auto index,,28128.9,-0.25,,,,,,
+2026-12-03,Auto,-0.25,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8172.0,0.89,1.14,0.97,0,,,
+2026-12-03,Auto,-0.25,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13590.0,-0.37,-0.12,-0.29,0,,,
+2026-12-03,Auto,-0.25,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,260.1,-1.05,-0.8,-0.97,0,,,
+2026-12-03,Auto,-0.25,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3391.0,-1.09,-0.84,-1.01,0,,,
+2026-12-03,Auto,-0.25,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10170.0,-1.19,-0.94,-1.11,0,,,
+2026-12-03,BANK NIFTY,-0.8,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,862.0,0.45,1.25,0.53,1,BULLISH,1,HDFC Bank shares gain 0.22% as Bank Nifty struggles ahead of RBI policy
+2026-12-03,BANK NIFTY,-0.8,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1407.5,-0.09,0.71,-0.01,0,,,
+2026-12-03,BANK NIFTY,-0.8,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,517.35,-0.39,0.41,-0.31,0,,,
+2026-12-03,BANK NIFTY,-0.8,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1643.0,-0.42,0.38,-0.34,0,,,
+2026-12-03,BANK NIFTY,-0.8,STOCK,SBIN,State Bank of India,Financial Services,1116.0,-1.54,-0.74,-1.46,2,NEUTRAL,0,"PNB, SBI Share Prices Under Pressure as PSU Bank Stocks Extend Losses Ahead of RBI Monetary Policy Decision"
+2026-12-03,Energy,0.33,INDEX,Energy,Nifty Energy index,,37256.95,0.33,,,,,,
+2026-12-03,Energy,0.33,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,223.44,1.1,0.77,1.18,0,,,
+2026-12-03,Energy,0.33,STOCK,NTPC,NTPC Ltd.,Power,326.3,0.4,0.07,0.48,1,NEUTRAL,0,"Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December"
+2026-12-03,Energy,0.33,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,265.0,-0.38,-0.71,-0.3,1,NEUTRAL,0,"NIFTY50, SENSEX open in the green; BEL, Power Grid among top index gainers; Suraksha Diagnostic tumbles 11%"
+2026-12-03,Energy,0.33,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,390.5,-0.41,-0.74,-0.33,0,,,
+2026-12-03,Energy,0.33,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1335.7,-0.99,-1.32,-0.91,0,,,
+2026-12-03,FMCG,-0.22,INDEX,FMCG,Nifty FMCG index,,48801.15,-0.22,,,,,,
+2026-12-03,FMCG,-0.22,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1125.8,1.24,1.46,1.32,0,,,
+2026-12-03,FMCG,-0.22,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2167.4,0.8,1.02,0.88,0,,,
+2026-12-03,FMCG,-0.22,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1290.0,0.26,0.48,0.34,0,,,
+2026-12-03,FMCG,-0.22,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,299.0,-1.48,-1.26,-1.4,1,BULLISH,1,Happiest Minds share price jumps 7% on CCI nod for ITC Infotech deal; stock up 11% in a week. What lies ahead?
+2026-12-03,Fin Services,-0.08,INDEX,Fin Services,Nifty Fin Services index,,28613.0,-0.08,,,,,,
+2026-12-03,Fin Services,-0.08,STOCK,BSE,BSE Ltd.,Financial Services,4078.6,2.74,2.82,2.82,0,,,
+2026-12-03,Fin Services,-0.08,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1091.1,0.58,0.66,0.66,1,NEUTRAL,0,"Have FD with Bajaj Finance, Shriram Finance or other NBFCs? 3 RBI rule changes you should know"
+2026-12-03,Fin Services,-0.08,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1818.0,0.28,0.36,0.36,0,,,
+2026-12-03,Fin Services,-0.08,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1841.2,-0.07,0.01,0.01,0,,,
+2026-12-03,Fin Services,-0.08,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,916.35,-0.49,-0.41,-0.41,1,NEUTRAL,0,"Have FD with Bajaj Finance, Shriram Finance or other NBFCs? 3 RBI rule changes you should know"
+2026-12-03,Fin Services,-0.08,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,218.1,-0.55,-0.47,-0.47,0,,,
+2026-12-03,Fin Services,-0.08,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,574.4,-1.89,-1.81,-1.81,0,,,
+2026-12-03,IT,-0.77,INDEX,IT,Nifty IT index,,32296.95,-0.77,,,,,,
+2026-12-03,IT,-0.77,STOCK,INFY,Infosys Ltd.,Information Technology,1151.8,-0.36,0.41,-0.28,0,,,
+2026-12-03,IT,-0.77,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2500.0,-0.88,-0.11,-0.8,0,,,
+2026-12-03,IT,-0.77,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,896.0,-1.16,-0.39,-1.08,1,NEUTRAL,0,"Sensex Today Trades Flat | Nifty Below 25,650 | Trent & Tech Mahindra Top Losers"
+2026-12-03,IT,-0.77,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1378.5,-1.18,-0.41,-1.1,0,,,
+2026-12-03,Infra,0.18,INDEX,Infra,Nifty Infra index,,9465.95,0.18,,,,,,
+2026-12-03,Infra,0.18,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,424.2,1.6,1.42,1.68,1,NEUTRAL,0,"NIFTY50, SENSEX open in the green; BEL, Power Grid among top index gainers; Suraksha Diagnostic tumbles 11%"
+2026-12-03,Infra,0.18,STOCK,LT,Larsen & Toubro Ltd.,Construction,4130.0,0.49,0.31,0.57,0,,,
+2026-12-03,Infra,0.18,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2053.9,0.19,0.01,0.27,0,,,
+2026-12-03,Infra,0.18,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12223.0,-1.43,-1.61,-1.35,0,,,
+2026-12-03,Infra,0.18,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3037.8,-2.38,-2.56,-2.3,1,NEUTRAL,0,"Grasim Industries Q2FY27 Results: EBITDA up 35% YoY, down 48% QoQ"
+2026-12-03,Metal,-0.61,INDEX,Metal,Nifty Metal index,,11823.8,-0.61,,,,,,
+2026-12-03,Metal,-0.61,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,161.0,-0.25,0.36,-0.17,1,NEUTRAL,0,Tata Steel Says SEBI Has No Objections to Revised APL Apollo Deal After Reviewing Transaction
+2026-12-03,Metal,-0.61,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1318.3,-0.32,0.29,-0.24,0,,,
+2026-12-03,Metal,-0.61,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2601.0,-0.34,0.27,-0.26,1,BULLISH,2,"US-based FPI GQG Partners trims stake in Adani Enterprises to 3.35% by offloading 2,674,700 company shares. Details here"
+2026-12-03,Metal,-0.61,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,914.25,-0.78,-0.17,-0.7,0,,,
+2026-12-03,Pharma,0.94,INDEX,Pharma,Nifty Pharma index,,29890.8,0.94,,,,,,
+2026-12-03,Pharma,0.94,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1110.0,5.92,4.98,6.0,1,BULLISH,2,Sensex Dips 0.35% Amid Mixed Sector Performance; Max Healthcare and Kaynes Tech Lead Gains
+2026-12-03,Pharma,0.94,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9384.0,3.03,2.09,3.11,0,,,
+2026-12-03,Pharma,0.94,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1405.0,2.87,1.93,2.95,0,,,
+2026-12-03,Pharma,0.94,STOCK,CIPLA,Cipla Ltd.,Healthcare,1464.0,2.15,1.21,2.23,1,NEUTRAL,0,"Zydus at 26.3x earnings, Cipla at 37.4x. Can a Rs 2,090 cr Swiss deal narrow the gap?"
+2026-12-03,Pharma,0.94,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1900.5,0.26,-0.68,0.34,0,,,
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1921.9,0.94,1.02,1.02,1,NEUTRAL,0,"Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia"
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,375.95,0.63,0.71,0.71,1,BULLISH,2,Eternal shares close to record high after receipt of ‘buy’ rating from Jefferies India despite 51% returns in 6 months
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5499.0,0.53,0.61,0.61,0,,,
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2586.8,0.51,0.59,0.59,0,,,
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4612.4,0.25,0.33,0.33,0,,,
+2026-12-03,NIFTY 50 (no sector index),-0.08,STOCK,TRENT,Trent Ltd.,Consumer Services,3445.0,-0.14,-0.06,-0.06,2,NEUTRAL,0,"Sensex Today Trades Flat | Nifty Below 25,650 | Trent & Tech Mahindra Top Losers"
+2026-12-04,NIFTY 50,0.2,INDEX,NIFTY 50,NIFTY 50,,25698.9,0.2,,,,,,
+2026-12-04,SENSEX,0.52,INDEX,SENSEX,SENSEX,,83796.94,0.52,,,,,,
+2026-12-04,BANK NIFTY,1.33,INDEX,BANK NIFTY,BANK NIFTY,,64118.75,1.33,,,,,,
+2026-12-04,INDIA VIX,-1.63,INDEX,INDIA VIX,INDIA VIX,,15.06,-1.63,,,,,,
+2026-12-04,Auto,-0.62,INDEX,Auto,Nifty Auto index,,27954.1,-0.62,,,,,,
+2026-12-04,Auto,-0.62,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3385.0,-0.18,0.44,-0.38,0,,,
+2026-12-04,Auto,-0.62,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,259.0,-0.42,0.2,-0.62,0,,,
+2026-12-04,Auto,-0.62,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13521.0,-0.51,0.11,-0.71,0,,,
+2026-12-04,Auto,-0.62,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8100.0,-0.88,-0.26,-1.08,0,,,
+2026-12-04,Auto,-0.62,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10027.0,-1.41,-0.79,-1.61,0,,,
+2026-12-04,BANK NIFTY,1.33,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1443.0,2.52,1.19,2.32,1,NEUTRAL,0,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses"
+2026-12-04,BANK NIFTY,1.33,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,529.95,2.44,1.11,2.24,0,,,
+2026-12-04,BANK NIFTY,1.33,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1663.0,1.22,-0.11,1.02,0,,,
+2026-12-04,BANK NIFTY,1.33,STOCK,SBIN,State Bank of India,Financial Services,1126.9,0.98,-0.35,0.78,0,,,
+2026-12-04,BANK NIFTY,1.33,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,862.1,0.01,-1.32,-0.19,2,NEUTRAL,0,"Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2"
+2026-12-04,Energy,-0.61,INDEX,Energy,Nifty Energy index,,37027.95,-0.61,,,,,,
+2026-12-04,Energy,-0.61,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1341.6,0.44,1.05,0.24,1,NEUTRAL,0,"Retail favourites! Reliance Industries, HDFC Bank among top 10 stocks with highest retail holdings by value in Q2"
+2026-12-04,Energy,-0.61,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,222.13,-0.59,0.02,-0.79,0,,,
+2026-12-04,Energy,-0.61,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,387.5,-0.77,-0.16,-0.97,0,,,
+2026-12-04,Energy,-0.61,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,261.55,-1.3,-0.69,-1.5,0,,,
+2026-12-04,Energy,-0.61,STOCK,NTPC,NTPC Ltd.,Power,322.0,-1.32,-0.71,-1.52,0,,,
+2026-12-04,FMCG,0.84,INDEX,FMCG,Nifty FMCG index,,49210.1,0.84,,,,,,
+2026-12-04,FMCG,0.84,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2207.0,1.83,0.99,1.63,1,NEUTRAL,0,"Stock Market Live Updates | Closing Bell: Sensex snaps 3-day losing run, ends 430 pts higher, Nifty near 25,700; HCL Tech jumps 4%, HUL 2%"
+2026-12-04,FMCG,0.84,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,302.15,1.05,0.21,0.85,0,,,
+2026-12-04,FMCG,0.84,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1294.2,0.33,-0.51,0.13,0,,,
+2026-12-04,FMCG,0.84,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1117.8,-0.71,-1.55,-0.91,0,,,
+2026-12-04,Fin Services,0.42,INDEX,Fin Services,Nifty Fin Services index,,28733.4,0.42,,,,,,
+2026-12-04,Fin Services,0.42,STOCK,BSE,BSE Ltd.,Financial Services,4121.4,1.05,0.63,0.85,0,,,
+2026-12-04,Fin Services,0.42,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,575.9,0.26,-0.16,0.06,1,NEUTRAL,0,HDFC Life among 4 stocks closing below 200-DMA
+2026-12-04,Fin Services,0.42,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,216.5,-0.73,-1.15,-0.93,0,,,
+2026-12-04,Fin Services,0.42,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1825.3,-0.86,-1.28,-1.06,0,,,
+2026-12-04,Fin Services,0.42,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,903.95,-1.35,-1.77,-1.55,0,,,
+2026-12-04,Fin Services,0.42,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1776.6,-2.28,-2.7,-2.48,0,,,
+2026-12-04,Fin Services,0.42,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1060.5,-2.8,-3.22,-3.0,0,,,
+2026-12-04,IT,1.94,INDEX,IT,Nifty IT index,,32923.9,1.94,,,,,,
+2026-12-04,IT,1.94,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1438.8,4.37,2.43,4.17,6,BULLISH,6,"IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain"
+2026-12-04,IT,1.94,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,913.9,2.0,0.06,1.8,1,BULLISH,2,"HCL Tech, Tech Mahindra, TCS, Coforge shares gain up to 4% as IT stocks rebound; Nifty IT rallies over 2%"
+2026-12-04,IT,1.94,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2546.0,1.84,-0.1,1.64,4,BULLISH,5,"IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain"
+2026-12-04,IT,1.94,STOCK,INFY,Infosys Ltd.,Information Technology,1171.3,1.69,-0.25,1.49,1,BULLISH,3,"IT Sector Stock Rally: Nifty IT Rebounds After Three Sessions of Losses as HCL Tech, Infosys and TCS Gain"
+2026-12-04,Infra,-0.44,INDEX,Infra,Nifty Infra index,,9424.15,-0.44,,,,,,
+2026-12-04,Infra,-0.44,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2049.0,-0.24,0.2,-0.44,0,,,
+2026-12-04,Infra,-0.44,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3026.0,-0.39,0.05,-0.59,0,,,
+2026-12-04,Infra,-0.44,STOCK,LT,Larsen & Toubro Ltd.,Construction,4110.7,-0.47,-0.03,-0.67,0,,,
+2026-12-04,Infra,-0.44,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,420.55,-0.86,-0.42,-1.06,0,,,
+2026-12-04,Infra,-0.44,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,11869.0,-2.9,-2.46,-3.1,1,NEUTRAL,0,"NIFTY50, SENSEX decline after opening higher on Dec 4 ahead of RBI policy outcome; HDFC Bank, UltraTech among top losers"
+2026-12-04,Metal,-0.19,INDEX,Metal,Nifty Metal index,,11801.2,-0.19,,,,,,
+2026-12-04,Metal,-0.19,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,161.9,0.56,0.75,0.36,2,NEUTRAL,0,"Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December"
+2026-12-04,Metal,-0.19,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2612.9,0.46,0.65,0.26,0,,,
+2026-12-04,Metal,-0.19,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,907.5,-0.74,-0.55,-0.94,1,NEUTRAL,0,"Stocks to buy: Hindalco, Axis Bank, Nykaa - Kotak Neo suggests 3 shares for short term; check targets, stop losses"
+2026-12-04,Metal,-0.19,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1303.6,-1.12,-0.93,-1.32,0,,,
+2026-12-04,Pharma,-0.17,INDEX,Pharma,Nifty Pharma index,,29840.55,-0.17,,,,,,
+2026-12-04,Pharma,-0.17,STOCK,CIPLA,Cipla Ltd.,Healthcare,1470.0,0.41,0.58,0.21,0,,,
+2026-12-04,Pharma,-0.17,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9281.0,-1.1,-0.93,-1.3,0,,,
+2026-12-04,Pharma,-0.17,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1872.4,-1.48,-1.31,-1.68,0,,,
+2026-12-04,Pharma,-0.17,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1383.6,-1.52,-1.35,-1.72,1,NEUTRAL,0,"Top stocks to watch today: Tata Steel, Dr Reddy's, TVS Motor, Paras Defence, IEX and 10 others in focus on 4 December"
+2026-12-04,Pharma,-0.17,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1087.8,-2.0,-1.83,-2.2,1,NEUTRAL,0,Max Healthcare among 6 stocks showing White Marubozu Pattern
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5563.5,1.17,0.97,0.97,1,NEUTRAL,0,"IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8%"
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1917.0,-0.25,-0.45,-0.45,0,,,
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2576.3,-0.41,-0.61,-0.61,1,NEUTRAL,0,"IndiGo, HPCL and Asian Paints fall as crude oil jumps 7.8%"
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4575.0,-0.81,-1.01,-1.01,0,,,
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,371.45,-1.2,-1.4,-1.4,0,,,
+2026-12-04,NIFTY 50 (no sector index),0.2,STOCK,TRENT,Trent Ltd.,Consumer Services,3354.3,-2.63,-2.83,-2.83,0,,,
+2026-12-08,NIFTY 50,0.05,INDEX,NIFTY 50,NIFTY 50,,25935.35,0.05,,,,,,
+2026-12-08,SENSEX,0.07,INDEX,SENSEX,SENSEX,,84539.02,0.07,,,,,,
+2026-12-08,BANK NIFTY,-0.17,INDEX,BANK NIFTY,BANK NIFTY,,64155.65,-0.17,,,,,,
+2026-12-08,INDIA VIX,-3.53,INDEX,INDIA VIX,INDIA VIX,,14.43,-3.53,,,,,,
+2026-12-08,Auto,1.02,INDEX,Auto,Nifty Auto index,,28404.8,1.02,,,,,,
+2026-12-08,Auto,1.02,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8246.0,1.68,0.66,1.63,0,,,
+2026-12-08,Auto,1.02,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10250.0,0.99,-0.03,0.94,0,,,
+2026-12-08,Auto,1.02,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3403.2,0.99,-0.03,0.94,0,,,
+2026-12-08,Auto,1.02,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,262.15,0.58,-0.44,0.53,0,,,
+2026-12-08,Auto,1.02,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13625.0,0.25,-0.77,0.2,0,,,
+2026-12-08,BANK NIFTY,-0.17,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1666.5,0.87,1.04,0.82,2,MIXED,0,"RBI Rate Hike Impact: ICICI Bank, PNB, BoB Among 9 Banks To Raise Lending Rates"
+2026-12-08,BANK NIFTY,-0.17,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,870.9,0.22,0.39,0.17,0,,,
+2026-12-08,BANK NIFTY,-0.17,STOCK,SBIN,State Bank of India,Financial Services,1123.0,-0.6,-0.43,-0.65,0,,,
+2026-12-08,BANK NIFTY,-0.17,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,518.8,-0.69,-0.52,-0.74,0,,,
+2026-12-08,BANK NIFTY,-0.17,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1427.0,-1.86,-1.69,-1.91,0,,,
+2026-12-08,Energy,0.11,INDEX,Energy,Nifty Energy index,,37168.0,0.11,,,,,,
+2026-12-08,Energy,0.11,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,391.1,0.15,0.04,0.1,0,,,
+2026-12-08,Energy,0.11,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,225.0,-0.43,-0.54,-0.48,0,,,
+2026-12-08,Energy,0.11,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1327.1,-0.89,-1.0,-0.94,2,MIXED,0,Reliance Industries shares: Why Goldman Sachs sees 33% upside despite 15% YTD crash; Mukesh Ambani-led RIL stock target
+2026-12-08,Energy,0.11,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,262.6,-1.02,-1.13,-1.07,0,,,
+2026-12-08,Energy,0.11,STOCK,NTPC,NTPC Ltd.,Power,322.5,-1.9,-2.01,-1.95,0,,,
+2026-12-08,FMCG,0.11,INDEX,FMCG,Nifty FMCG index,,49675.6,0.11,,,,,,
+2026-12-08,FMCG,0.11,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1154.8,1.53,1.42,1.48,0,,,
+2026-12-08,FMCG,0.11,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2253.3,1.14,1.03,1.09,0,,,
+2026-12-08,FMCG,0.11,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1306.0,-0.31,-0.42,-0.36,0,,,
+2026-12-08,FMCG,0.11,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,301.8,-0.89,-1.0,-0.94,1,NEUTRAL,0,Here's why Keo Neo has 'Buy' call on ITC Hotels; 'Add' on Poonawala Fincorp
+2026-12-08,Fin Services,-0.1,INDEX,Fin Services,Nifty Fin Services index,,28775.4,-0.1,,,,,,
+2026-12-08,Fin Services,-0.1,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1834.3,1.95,2.05,1.9,0,,,
+2026-12-08,Fin Services,-0.1,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,913.85,1.54,1.64,1.49,1,NEUTRAL,0,"SENSEX, NIFTY50 trade flat in early deals; Shriram Finance, Grasim among top gainers, BEL slips 3.6%"
+2026-12-08,Fin Services,-0.1,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,582.7,-0.59,-0.49,-0.64,0,,,
+2026-12-08,Fin Services,-0.1,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1821.0,-0.6,-0.5,-0.65,0,,,
+2026-12-08,Fin Services,-0.1,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1080.5,-0.68,-0.58,-0.73,1,NEUTRAL,0,Bajaj Finance Share Price - Live NSE: BAJFINANCE Stock Price & Chart
+2026-12-08,Fin Services,-0.1,STOCK,BSE,BSE Ltd.,Financial Services,4048.0,-0.76,-0.66,-0.81,0,,,
+2026-12-08,Fin Services,-0.1,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,214.3,-1.43,-1.33,-1.48,0,,,
+2026-12-08,IT,0.62,INDEX,IT,Nifty IT index,,34655.9,0.62,,,,,,
+2026-12-08,IT,0.62,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1555.0,2.84,2.22,2.79,4,BULLISH,1,"Nifty IT hits nearly 10-month high; Coforge, HCL Tech rally up to 57% in six months"
+2026-12-08,IT,0.62,STOCK,INFY,Infosys Ltd.,Information Technology,1228.9,0.57,-0.05,0.52,0,,,
+2026-12-08,IT,0.62,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2667.1,0.09,-0.53,0.04,2,NEUTRAL,0,"Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list"
+2026-12-08,IT,0.62,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,958.45,-0.48,-1.1,-0.53,2,NEUTRAL,0,"Top IT stocks to buy: Nifty IT index up 24% since September 2026 end; Tech Mahindra, Coforge, TCS among 6 shares; list"
+2026-12-08,Infra,-0.2,INDEX,Infra,Nifty Infra index,,9457.3,-0.2,,,,,,
+2026-12-08,Infra,-0.2,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12307.0,1.96,2.16,1.91,0,,,
+2026-12-08,Infra,-0.2,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3119.1,1.43,1.63,1.38,1,NEUTRAL,0,"SENSEX, NIFTY50 trade flat in early deals; Shriram Finance, Grasim among top gainers, BEL slips 3.6%"
+2026-12-08,Infra,-0.2,STOCK,LT,Larsen & Toubro Ltd.,Construction,4160.0,0.24,0.44,0.19,1,NEUTRAL,0,"SENSEX climbs over 350 pts, NIFTY above 26,000; Data Patterns, Godrej Properties, L&T among buzzing stocks"
+2026-12-08,Infra,-0.2,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2033.8,-1.03,-0.83,-1.08,0,,,
+2026-12-08,Infra,-0.2,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,409.25,-2.77,-2.57,-2.82,3,NEUTRAL,0,"SENSEX, NIFTY50 trade flat in early deals; Shriram Finance, Grasim among top gainers, BEL slips 3.6%"
+2026-12-08,Metal,0.18,INDEX,Metal,Nifty Metal index,,11999.2,0.18,,,,,,
+2026-12-08,Metal,0.18,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,165.6,1.91,1.73,1.86,0,,,
+2026-12-08,Metal,0.18,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1353.3,0.48,0.3,0.43,0,,,
+2026-12-08,Metal,0.18,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,924.7,-0.13,-0.31,-0.18,0,,,
+2026-12-08,Metal,0.18,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2566.8,-1.8,-1.98,-1.85,1,BULLISH,2,"Adani Enterprises' Rs 1,000 crore NCD issue opens tomorrow, offers up to 9.25% yield"
+2026-12-08,Pharma,-0.11,INDEX,Pharma,Nifty Pharma index,,30304.95,-0.11,,,,,,
+2026-12-08,Pharma,-0.11,STOCK,CIPLA,Cipla Ltd.,Healthcare,1498.9,0.73,0.84,0.68,1,NEUTRAL,0,Cipla Share Price
+2026-12-08,Pharma,-0.11,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1446.8,0.68,0.79,0.63,1,NEUTRAL,0,Dr. Reddy's Laboratories Share Price - Live NSE: DRREDDY Stock Price & Chart
+2026-12-08,Pharma,-0.11,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1920.0,0.26,0.37,0.21,0,,,
+2026-12-08,Pharma,-0.11,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9350.0,0.02,0.13,-0.03,0,,,
+2026-12-08,Pharma,-0.11,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1072.2,-1.52,-1.41,-1.57,0,,,
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4828.7,3.43,3.38,3.38,4,BULLISH,3,"Titan gains 4%, Kalyan Jewellers nears 52-week high; here's why"
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2599.6,1.83,1.78,1.78,4,BEARISH,-1,"IndiGo, Asian Paints, HPCL gain as crude oil falls 4.6%"
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5675.0,1.7,1.65,1.65,2,BEARISH,-1,"IndiGo, Asian Paints, HPCL gain as crude oil falls 4.6%"
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,379.4,0.11,0.06,0.06,0,,,
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,TRENT,Trent Ltd.,Consumer Services,3302.0,-0.58,-0.63,-0.63,1,NEUTRAL,0,Trent Share Price
+2026-12-08,NIFTY 50 (no sector index),0.05,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1907.1,-0.8,-0.85,-0.85,2,BULLISH,2,Adani Ports shares: Jefferies sees 18% upside in this Adani Group stock despite 150% 5-year rally; raises target price
+2026-12-09,NIFTY 50,0.11,INDEX,NIFTY 50,NIFTY 50,,25963.35,0.11,,,,,,
+2026-12-09,SENSEX,0.1,INDEX,SENSEX,SENSEX,,84492.79,0.1,,,,,,
+2026-12-09,BANK NIFTY,0.22,INDEX,BANK NIFTY,BANK NIFTY,,64295.95,0.22,,,,,,
+2026-12-09,INDIA VIX,0.02,INDEX,INDIA VIX,INDIA VIX,,14.43,0.02,,,,,,
+2026-12-09,Auto,-0.51,INDEX,Auto,Nifty Auto index,,28259.0,-0.51,,,,,,
+2026-12-09,Auto,-0.51,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10304.0,0.53,1.04,0.42,1,BULLISH,1,"Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?"
+2026-12-09,Auto,-0.51,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8229.0,-0.21,0.3,-0.32,0,,,
+2026-12-09,Auto,-0.51,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,260.75,-0.53,-0.02,-0.64,0,,,
+2026-12-09,Auto,-0.51,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13500.0,-0.92,-0.41,-1.03,0,,,
+2026-12-09,Auto,-0.51,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3366.0,-1.09,-0.58,-1.2,0,,,
+2026-12-09,BANK NIFTY,0.22,STOCK,SBIN,State Bank of India,Financial Services,1132.5,0.85,0.63,0.74,1,BEARISH,-1,"Smart investing starts with planning, consistency and discipline!
+
+Discover how setting clear financial goals, building a diversified portfolio and staying consistent with your investments can help you work towards long-term wealth creation.
+
+Watch SBI Mutual Fund Presents Smart Nivesh only on Zee Business.
+
+SBI MUTUAL FUND
+
+Registered Name: SBI Mutual Fund, SEBI Registration Number: MF/009/93/3
+
+#SBIMutualFund #SmartNivesh #ZeeBusiness"
+2026-12-09,BANK NIFTY,0.22,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,518.7,-0.02,-0.24,-0.13,0,,,
+2026-12-09,BANK NIFTY,0.22,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1665.3,-0.07,-0.29,-0.18,1,BULLISH,1,"Nifty uptrend remains intact, says Vinay Rajani; bullish on Ramky, ICICI GI"
+2026-12-09,BANK NIFTY,0.22,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,866.5,-0.51,-0.73,-0.62,0,,,
+2026-12-09,BANK NIFTY,0.22,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1418.3,-0.61,-0.83,-0.72,0,,,
+2026-12-09,Energy,-0.6,INDEX,Energy,Nifty Energy index,,36945.0,-0.6,,,,,,
+2026-12-09,Energy,-0.6,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,269.0,2.44,3.04,2.33,0,,,
+2026-12-09,Energy,-0.6,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1324.9,-0.17,0.43,-0.28,1,BULLISH,1,"Reliance Industries shares: Why Morgan Stanley, Goldman Sachs, Jefferies are bullish on Mukesh Ambani-led RIL stock?"
+2026-12-09,Energy,-0.6,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,389.2,-0.49,0.11,-0.6,0,,,
+2026-12-09,Energy,-0.6,STOCK,NTPC,NTPC Ltd.,Power,317.8,-1.46,-0.86,-1.57,0,,,
+2026-12-09,Energy,-0.6,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,221.59,-1.52,-0.92,-1.63,0,,,
+2026-12-09,FMCG,-0.83,INDEX,FMCG,Nifty FMCG index,,49261.8,-0.83,,,,,,
+2026-12-09,FMCG,-0.83,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,300.5,-0.43,0.4,-0.54,1,BULLISH,1,"Eternal shares hit 52-week high, becomes 22nd largest firm by m-cap, surpassing ITC, Bajaj Auto | Buy, sell or hold?"
+2026-12-09,FMCG,-0.83,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1297.0,-0.69,0.14,-0.8,0,,,
+2026-12-09,FMCG,-0.83,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1145.5,-0.81,0.02,-0.92,1,NEUTRAL,0,"Top 4 stocks to buy; up to 21% upside: Jefferies picks Fortis, Tata Consumer, Star Health, UPL; check price targets"
+2026-12-09,FMCG,-0.83,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2233.6,-0.87,-0.04,-0.98,0,,,
+2026-12-09,Fin Services,0.01,INDEX,Fin Services,Nifty Fin Services index,,28776.95,0.01,,,,,,
+2026-12-09,Fin Services,0.01,STOCK,BSE,BSE Ltd.,Financial Services,4114.5,1.64,1.63,1.53,0,,,
+2026-12-09,Fin Services,0.01,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1090.9,0.96,0.95,0.85,2,NEUTRAL,0,"Nifty Above 25,950; Eternal & Bajaj Finance Top Gainers - TalkMarkets"
+2026-12-09,Fin Services,0.01,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,215.7,0.65,0.64,0.54,0,,,
+2026-12-09,Fin Services,0.01,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,914.5,0.07,0.06,-0.04,1,NEUTRAL,0,Shriram Finance Share Price - Live NSE: SHRIRAMFIN Stock Price & Chart
+2026-12-09,Fin Services,0.01,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1831.0,-0.18,-0.19,-0.29,0,,,
+2026-12-09,Fin Services,0.01,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1817.4,-0.2,-0.21,-0.31,2,NEUTRAL,0,SBI Life Insurance (NSE:SBILIFE): What Is the GST Demand Order Received in December 2026?
+2026-12-09,Fin Services,0.01,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,576.95,-0.99,-1.0,-1.1,1,NEUTRAL,0,"LIC, SBI Life, HDFC Life to Niva Bupa: Best insurance stock to buy after IRDAI's crackdown on mis-selling"
+2026-12-09,IT,1.41,INDEX,IT,Nifty IT index,,35143.75,1.41,,,,,,
+2026-12-09,IT,1.41,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1604.6,3.19,1.78,3.08,2,BULLISH,1,"Stock Market Highlights: Sensex rises 105 pts, Nifty ends above 25,950; HCLTech jumps 3%, Adani Ent drops 2%"
+2026-12-09,IT,1.41,STOCK,INFY,Infosys Ltd.,Information Technology,1252.8,1.94,0.53,1.83,2,NEUTRAL,0,Infosys Share Price - Live NSE: INFY Stock Price & Chart
+2026-12-09,IT,1.41,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2693.0,0.97,-0.44,0.86,2,BULLISH,1,"Sensex opens 300 points higher, Nifty nears 26,000; TCS up 1%"
+2026-12-09,IT,1.41,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,962.25,0.4,-1.01,0.29,1,NEUTRAL,0,"Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs"
+2026-12-09,Infra,-0.21,INDEX,Infra,Nifty Infra index,,9437.65,-0.21,,,,,,
+2026-12-09,Infra,-0.21,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3139.2,0.64,0.85,0.53,0,,,
+2026-12-09,Infra,-0.21,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,411.7,0.6,0.81,0.49,2,NEUTRAL,0,"Defence stocks to buy: Nomura picks HAL, BEL and GE Vernova T&D; sees up to 43% gains | Check targets, rationale"
+2026-12-09,Infra,-0.21,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2030.9,-0.14,0.07,-0.25,0,,,
+2026-12-09,Infra,-0.21,STOCK,LT,Larsen & Toubro Ltd.,Construction,4137.5,-0.54,-0.33,-0.65,0,,,
+2026-12-09,Infra,-0.21,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12235.0,-0.59,-0.38,-0.7,0,,,
+2026-12-09,Metal,-0.51,INDEX,Metal,Nifty Metal index,,11938.5,-0.51,,,,,,
+2026-12-09,Metal,-0.51,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1358.6,0.39,0.9,0.28,0,,,
+2026-12-09,Metal,-0.51,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,928.25,0.38,0.89,0.27,0,,,
+2026-12-09,Metal,-0.51,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,163.75,-1.12,-0.61,-1.23,0,,,
+2026-12-09,Metal,-0.51,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2514.0,-2.06,-1.55,-2.17,0,,,
+2026-12-09,Pharma,0.29,INDEX,Pharma,Nifty Pharma index,,30392.1,0.29,,,,,,
+2026-12-09,Pharma,0.29,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1937.1,0.89,0.6,0.78,0,,,
+2026-12-09,Pharma,0.29,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1079.5,0.68,0.39,0.57,0,,,
+2026-12-09,Pharma,0.29,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9360.0,0.11,-0.18,0.0,0,,,
+2026-12-09,Pharma,0.29,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1444.0,-0.19,-0.48,-0.3,1,NEUTRAL,0,"Dr Reddy's, Infosys, UNO Minda shares: Top 3 stocks to buy; check ratings, target price, stop loss by Jay Thakkar"
+2026-12-09,Pharma,0.29,STOCK,CIPLA,Cipla Ltd.,Healthcare,1487.0,-0.79,-1.08,-0.9,0,,,
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,402.35,6.05,5.94,5.94,6,BULLISH,5,"Eternal jumps 6.7% as Sensex, Nifty hold small gains before Fed decision"
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1909.0,0.1,-0.01,-0.01,1,BULLISH,1,Bernstein raises Adani Ports share price target with ‘Outperform’ rating. Here’s why
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,TRENT,Trent Ltd.,Consumer Services,3295.0,-0.21,-0.32,-0.32,0,,,
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5655.0,-0.35,-0.46,-0.46,0,,,
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2575.8,-0.92,-1.03,-1.03,0,,,
+2026-12-09,NIFTY 50 (no sector index),0.11,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4765.8,-1.3,-1.41,-1.41,0,,,
+2026-12-10,NIFTY 50,-0.94,INDEX,NIFTY 50,NIFTY 50,,25719.45,-0.94,,,,,,
+2026-12-10,SENSEX,-0.64,INDEX,SENSEX,SENSEX,,83968.29,-0.64,,,,,,
+2026-12-10,BANK NIFTY,-0.66,INDEX,BANK NIFTY,BANK NIFTY,,63869.55,-0.66,,,,,,
+2026-12-10,INDIA VIX,0.48,INDEX,INDIA VIX,INDIA VIX,,14.52,0.48,,,,,,
+2026-12-10,Auto,-0.08,INDEX,Auto,Nifty Auto index,,28235.9,-0.08,,,,,,
+2026-12-10,Auto,-0.08,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3406.0,1.19,1.27,2.13,0,,,
+2026-12-10,Auto,-0.08,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13659.0,1.18,1.26,2.12,3,BEARISH,-1,Maruti Interior Products Adopts H1 FY27 Results; Sales Fall 26.3%
+2026-12-10,Auto,-0.08,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8252.0,0.28,0.36,1.22,0,,,
+2026-12-10,Auto,-0.08,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10225.0,-0.77,-0.69,0.17,0,,,
+2026-12-10,Auto,-0.08,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,258.0,-1.05,-0.97,-0.11,0,,,
+2026-12-10,BANK NIFTY,-0.66,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1424.0,0.4,1.06,1.34,0,,,
+2026-12-10,BANK NIFTY,-0.66,STOCK,SBIN,State Bank of India,Financial Services,1130.5,-0.18,0.48,0.76,1,NEUTRAL,0,"Bank holiday today: Are SBI, HDFC closed in Gangtok on Thursday, 10 December for Losoong festival? Check RBI calendar"
+2026-12-10,BANK NIFTY,-0.66,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1660.0,-0.32,0.34,0.62,2,NEUTRAL,0,"FD interest rates: ICICI Bank, Canara Bank, Punjab & Sind Bank raise rates after RBI's 50 bps..."
+2026-12-10,BANK NIFTY,-0.66,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,854.0,-1.44,-0.78,-0.5,0,,,
+2026-12-10,BANK NIFTY,-0.66,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,510.0,-1.68,-1.02,-0.74,0,,,
+2026-12-10,Energy,-0.57,INDEX,Energy,Nifty Energy index,,36734.0,-0.57,,,,,,
+2026-12-10,Energy,-0.57,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,221.4,-0.09,0.48,0.85,0,,,
+2026-12-10,Energy,-0.57,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,385.9,-0.85,-0.28,0.09,2,BULLISH,1,"Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan"
+2026-12-10,Energy,-0.57,STOCK,NTPC,NTPC Ltd.,Power,313.55,-1.34,-0.77,-0.4,1,NEUTRAL,0,"Best Hydro Power Stocks in India 2027: NHPC, SJVN, NTPC and More"
+2026-12-10,Energy,-0.57,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,263.9,-1.9,-1.33,-0.96,1,NEUTRAL,0,"Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis"
+2026-12-10,Energy,-0.57,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1278.8,-3.48,-2.91,-2.54,5,BEARISH,-6,"Reliance slips 3%, trades lower for third day; down 8% thus far in December"
+2026-12-10,FMCG,-0.46,INDEX,FMCG,Nifty FMCG index,,49034.35,-0.46,,,,,,
+2026-12-10,FMCG,-0.46,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,301.1,0.2,0.66,1.14,0,,,
+2026-12-10,FMCG,-0.46,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2220.0,-0.61,-0.15,0.33,0,,,
+2026-12-10,FMCG,-0.46,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1282.8,-1.09,-0.63,-0.15,0,,,
+2026-12-10,FMCG,-0.46,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1132.0,-1.18,-0.72,-0.24,0,,,
+2026-12-10,Fin Services,-0.88,INDEX,Fin Services,Nifty Fin Services index,,28524.75,-0.88,,,,,,
+2026-12-10,Fin Services,-0.88,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,580.75,0.66,1.54,1.6,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1835.5,0.25,1.13,1.19,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,212.65,-1.41,-0.53,-0.47,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1789.5,-1.54,-0.66,-0.6,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,900.0,-1.59,-0.71,-0.65,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1073.4,-1.6,-0.72,-0.66,0,,,
+2026-12-10,Fin Services,-0.88,STOCK,BSE,BSE Ltd.,Financial Services,4039.0,-1.83,-0.95,-0.89,0,,,
+2026-12-10,IT,-1.85,INDEX,IT,Nifty IT index,,34495.1,-1.85,,,,,,
+2026-12-10,IT,-1.85,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2670.1,-0.85,1.0,0.09,2,BEARISH,-2,"Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower"
+2026-12-10,IT,-1.85,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,947.8,-1.5,0.35,-0.56,0,,,
+2026-12-10,IT,-1.85,STOCK,INFY,Infosys Ltd.,Information Technology,1228.0,-1.98,-0.13,-1.04,4,MIXED,-1,"Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower"
+2026-12-10,IT,-1.85,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1556.5,-3.0,-1.15,-2.06,2,BEARISH,-2,"Wipro Share Price Falls Nearly 2% as Nifty IT Snaps Four-Day Rally With Infosys, HCLTech and TCS Trading Lower"
+2026-12-10,Infra,-1.33,INDEX,Infra,Nifty Infra index,,9311.75,-1.33,,,,,,
+2026-12-10,Infra,-1.33,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,419.3,1.85,3.18,2.79,0,,,
+2026-12-10,Infra,-1.33,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3171.1,1.02,2.35,1.96,1,NEUTRAL,0,Grasim Industries Share Price
+2026-12-10,Infra,-1.33,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12215.0,-0.16,1.17,0.78,1,NEUTRAL,0,UltraTech Cement faces GST demand order totalling Rs. 14.95 crore
+2026-12-10,Infra,-1.33,STOCK,LT,Larsen & Toubro Ltd.,Construction,4113.0,-0.59,0.74,0.35,0,,,
+2026-12-10,Infra,-1.33,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2000.0,-1.52,-0.19,-0.58,0,,,
+2026-12-10,Metal,-1.62,INDEX,Metal,Nifty Metal index,,11744.85,-1.62,,,,,,
+2026-12-10,Metal,-1.62,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2512.7,-0.05,1.57,0.89,0,,,
+2026-12-10,Metal,-1.62,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,162.16,-0.97,0.65,-0.03,0,,,
+2026-12-10,Metal,-1.62,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,910.4,-1.92,-0.3,-0.98,0,,,
+2026-12-10,Metal,-1.62,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1315.0,-3.21,-1.59,-2.27,3,NEUTRAL,0,"Nifty breaks 4-day winning streak as US Fed’s hawkish outlook & IT sell-off weigh, Reliance, JSW Steel top losers"
+2026-12-10,Pharma,-0.44,INDEX,Pharma,Nifty Pharma index,,30259.0,-0.44,,,,,,
+2026-12-10,Pharma,-0.44,STOCK,CIPLA,Cipla Ltd.,Healthcare,1492.0,0.34,0.78,1.28,0,,,
+2026-12-10,Pharma,-0.44,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9275.0,-0.91,-0.47,0.03,0,,,
+2026-12-10,Pharma,-0.44,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1918.0,-0.99,-0.55,-0.05,0,,,
+2026-12-10,Pharma,-0.44,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1064.0,-1.44,-1.0,-0.5,0,,,
+2026-12-10,Pharma,-0.44,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1417.0,-1.87,-1.43,-0.93,0,,,
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,406.65,1.07,2.01,2.01,4,BULLISH,3,"HAL, Eternal, Coforge, Nykaa: 20 stocks in NIFTY 500 hit 52-week high on December 10"
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4813.7,1.01,1.95,1.95,2,NEUTRAL,0,"Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More"
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5664.0,0.16,1.1,1.1,0,,,
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2572.7,-0.12,0.82,0.82,0,,,
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1882.8,-1.37,-0.43,-0.43,1,NEUTRAL,0,"Best Port Stocks in India 2027: Adani Ports, JSW Infra and Pipavav"
+2026-12-10,NIFTY 50 (no sector index),-0.94,STOCK,TRENT,Trent Ltd.,Consumer Services,3245.7,-1.5,-0.56,-0.56,1,NEUTRAL,0,"Best Stocks for SIP in India 2027: ICICI Bank, Titan, Trent and More"
+2026-12-11,NIFTY 50,0.79,INDEX,NIFTY 50,NIFTY 50,,25921.8,0.79,,,,,,
+2026-12-11,SENSEX,0.93,INDEX,SENSEX,SENSEX,,84623.56,0.93,,,,,,
+2026-12-11,BANK NIFTY,1.07,INDEX,BANK NIFTY,BANK NIFTY,,64552.9,1.07,,,,,,
+2026-12-11,INDIA VIX,2.24,INDEX,INDIA VIX,INDIA VIX,,14.85,2.24,,,,,,
+2026-12-11,Auto,1.64,INDEX,Auto,Nifty Auto index,,28700.35,1.64,,,,,,
+2026-12-11,Auto,1.64,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,266.65,3.35,1.71,2.56,3,BULLISH,3,"SENSEX ends 765 pts higher, NIFTY50 closes at 25,921 amid 5% pullback in crude oil prices; Tata Motors PV top gainer"
+2026-12-11,Auto,1.64,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10450.0,2.2,0.56,1.41,0,,,
+2026-12-11,Auto,1.64,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3480.0,2.17,0.53,1.38,1,BULLISH,2,"Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%"
+2026-12-11,Auto,1.64,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13750.0,0.67,-0.97,-0.12,0,,,
+2026-12-11,Auto,1.64,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8301.0,0.59,-1.05,-0.2,1,BULLISH,2,"Auto stocks outperform; Eicher Motors hits new high; TaMo PV, M&M gain 2%"
+2026-12-11,BANK NIFTY,1.07,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1467.5,3.05,1.98,2.26,1,NEUTRAL,0,"Top gainers and losers, Dec 11: Tata Motors PV, Axis Bank gain 3%, IndiGo up 2%, Dr. Reddy’s fall 3%"
+2026-12-11,BANK NIFTY,1.07,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,520.5,2.06,0.99,1.27,0,,,
+2026-12-11,BANK NIFTY,1.07,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,867.65,1.6,0.53,0.81,2,BULLISH,2,"Bank Nifty rallies 1% to trade above 64,500; Axis, HDFC Bank lead gains: What lies ahead?"
+2026-12-11,BANK NIFTY,1.07,STOCK,SBIN,State Bank of India,Financial Services,1141.0,0.93,-0.14,0.14,1,NEUTRAL,0,"Nifty may rally 16% to 30,000 in 2027, says ICICI Direct; SBI, HCL Tech among 9 stocks that could push the rally next year"
+2026-12-11,BANK NIFTY,1.07,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1674.0,0.84,-0.23,0.05,1,NEUTRAL,0,"Fed's 2027 policy communication overhaul may reshape market expectations, fuel volatility: ICICI Bank"
+2026-12-11,Energy,-0.09,INDEX,Energy,Nifty Energy index,,36702.1,-0.09,,,,,,
+2026-12-11,Energy,-0.09,STOCK,NTPC,NTPC Ltd.,Power,318.2,1.48,1.57,0.69,1,BULLISH,1,NTPC shares climb 2% to lead Nifty gainers
+2026-12-11,Energy,-0.09,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,389.55,0.95,1.04,0.16,2,BULLISH,1,"Coal India Bags 975-MW Solar Project with 2,540-MWh Battery Storage in Rajasthan"
+2026-12-11,Energy,-0.09,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,265.45,0.59,0.68,-0.2,0,,,
+2026-12-11,Energy,-0.09,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1284.7,0.46,0.55,-0.33,4,BEARISH,-5,"IT selloff, Reliance decline drag Nifty nearly 1% lower after Fed rate hike"
+2026-12-11,Energy,-0.09,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,219.29,-0.95,-0.86,-1.74,0,,,
+2026-12-11,FMCG,0.24,INDEX,FMCG,Nifty FMCG index,,49150.25,0.24,,,,,,
+2026-12-11,FMCG,0.24,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,305.5,1.46,1.22,0.67,0,,,
+2026-12-11,FMCG,0.24,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1146.1,1.25,1.01,0.46,0,,,
+2026-12-11,FMCG,0.24,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1287.7,0.38,0.14,-0.41,0,,,
+2026-12-11,FMCG,0.24,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2198.8,-0.95,-1.19,-1.74,0,,,
+2026-12-11,Fin Services,1.39,INDEX,Fin Services,Nifty Fin Services index,,28920.05,1.39,,,,,,
+2026-12-11,Fin Services,1.39,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1096.0,2.11,0.72,1.32,0,,,
+2026-12-11,Fin Services,1.39,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,591.85,1.91,0.52,1.12,0,,,
+2026-12-11,Fin Services,1.39,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1865.0,1.61,0.22,0.82,0,,,
+2026-12-11,Fin Services,1.39,STOCK,BSE,BSE Ltd.,Financial Services,4085.0,1.14,-0.25,0.35,0,,,
+2026-12-11,Fin Services,1.39,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,905.85,0.65,-0.74,-0.14,0,,,
+2026-12-11,Fin Services,1.39,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,213.1,0.21,-1.18,-0.58,0,,,
+2026-12-11,Fin Services,1.39,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1787.0,-0.14,-1.53,-0.93,0,,,
+2026-12-11,IT,-0.88,INDEX,IT,Nifty IT index,,34191.6,-0.88,,,,,,
+2026-12-11,IT,-0.88,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,955.5,0.81,1.69,0.02,1,NEUTRAL,0,Tech Mahindra Share Price - Live NSE: TECHM Stock Price & Chart
+2026-12-11,IT,-0.88,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2646.6,-0.88,0.0,-1.67,1,NEUTRAL,0,"Infosys, HCL Tech, TCS among top Nifty losers: IT stocks fall despite market rebound; H-1B rules, US Fed weigh"
+2026-12-11,IT,-0.88,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1536.1,-1.31,-0.43,-2.1,3,NEUTRAL,0,"Nifty may rally 16% to 30,000 in 2027, says ICICI Direct; SBI, HCL Tech among 9 stocks that could push the rally next year"
+2026-12-11,IT,-0.88,STOCK,INFY,Infosys Ltd.,Information Technology,1204.0,-1.95,-1.07,-2.74,3,NEUTRAL,0,"Top Nifty laggards of 2026: Infosys, HDFC Bank and 8 others that weighed on the index. See the full list"
+2026-12-11,Infra,0.68,INDEX,Infra,Nifty Infra index,,9374.95,0.68,,,,,,
+2026-12-11,Infra,0.68,STOCK,LT,Larsen & Toubro Ltd.,Construction,4163.5,1.23,0.55,0.44,0,,,
+2026-12-11,Infra,0.68,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2024.0,1.2,0.52,0.41,0,,,
+2026-12-11,Infra,0.68,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,421.0,0.41,-0.27,-0.38,2,NEUTRAL,0,"Defence stocks to buy: HAL, BEL, Mazagon Dock, Astra Microwave - Antique Broking lists 4 shares for up to 42% returns"
+2026-12-11,Infra,0.68,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12200.0,-0.12,-0.8,-0.91,1,NEUTRAL,0,UltraTech Cement stock faces 14.95-crore GST order in Karnataka
+2026-12-11,Infra,0.68,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3156.3,-0.47,-1.15,-1.26,0,,,
+2026-12-11,Metal,-0.87,INDEX,Metal,Nifty Metal index,,11642.25,-0.87,,,,,,
+2026-12-11,Metal,-0.87,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,161.3,-0.53,0.34,-1.32,0,,,
+2026-12-11,Metal,-0.87,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,905.45,-0.54,0.33,-1.33,2,NEUTRAL,0,stock of the day sell paytm hind zinc hindalco futures dec11
+2026-12-11,Metal,-0.87,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1307.2,-0.59,0.28,-1.38,1,NEUTRAL,0,JSW Steel Share Price - Live NSE: JSWSTEEL Stock Price & Chart
+2026-12-11,Metal,-0.87,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2475.4,-1.48,-0.61,-2.27,0,,,
+2026-12-11,Pharma,-0.11,INDEX,Pharma,Nifty Pharma index,,30224.45,-0.11,,,,,,
+2026-12-11,Pharma,-0.11,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1081.9,1.68,1.79,0.89,0,,,
+2026-12-11,Pharma,-0.11,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9360.0,0.92,1.03,0.13,0,,,
+2026-12-11,Pharma,-0.11,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1927.0,0.47,0.58,-0.32,0,,,
+2026-12-11,Pharma,-0.11,STOCK,CIPLA,Cipla Ltd.,Healthcare,1496.0,0.27,0.38,-0.52,0,,,
+2026-12-11,Pharma,-0.11,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1367.8,-3.47,-3.36,-4.26,1,NEUTRAL,0,"Top gainers and losers, Dec 11: Tata Motors PV, Axis Bank gain 3%, IndiGo up 2%, Dr. Reddy’s fall 3%"
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5820.0,2.75,1.96,1.96,3,BULLISH,3,"IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind this rally? Target, stop-loss"
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2616.6,1.71,0.92,0.92,0,,,
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,408.0,0.33,-0.46,-0.46,0,,,
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4811.8,-0.04,-0.83,-0.83,1,BEARISH,-1,"Titan, Kalyan Jewellers, PC Jeweller to Lalithaa: Jewellery stocks dip up to 5% as gold, silver rate crash; buy or wait?"
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1872.6,-0.54,-1.33,-1.33,0,,,
+2026-12-11,NIFTY 50 (no sector index),0.79,STOCK,TRENT,Trent Ltd.,Consumer Services,3225.0,-0.64,-1.43,-1.43,0,,,
+2026-12-14,NIFTY 50,0.04,INDEX,NIFTY 50,NIFTY 50,,25931.5,0.04,,,,,,
+2026-12-14,SENSEX,-0.0,INDEX,SENSEX,SENSEX,,84602.55,-0.0,,,,,,
+2026-12-14,BANK NIFTY,-0.25,INDEX,BANK NIFTY,BANK NIFTY,,64391.65,-0.25,,,,,,
+2026-12-14,INDIA VIX,0.79,INDEX,INDIA VIX,INDIA VIX,,14.97,0.79,,,,,,
+2026-12-14,Auto,-0.09,INDEX,Auto,Nifty Auto index,,28675.75,-0.09,,,,,,
+2026-12-14,Auto,-0.09,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10633.0,1.75,1.84,1.71,0,,,
+2026-12-14,Auto,-0.09,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3525.0,1.29,1.38,1.25,1,NEUTRAL,0,"M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes"
+2026-12-14,Auto,-0.09,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8328.0,0.33,0.42,0.29,1,BULLISH,1,Eicher Motors among 5 stocks hitting 52-week highs and rallying up to 9% in a month
+2026-12-14,Auto,-0.09,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13655.0,-0.69,-0.6,-0.73,3,BEARISH,-1,Maruti Suzuki shares fall over 3% as supplier fire threatens production
+2026-12-14,Auto,-0.09,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,262.8,-1.44,-1.35,-1.48,0,,,
+2026-12-14,BANK NIFTY,-0.25,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,875.0,0.85,1.1,0.81,0,,,
+2026-12-14,BANK NIFTY,-0.25,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,522.4,0.37,0.62,0.33,0,,,
+2026-12-14,BANK NIFTY,-0.25,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1678.4,0.26,0.51,0.22,1,BULLISH,1,"MSCI rebalancing: NSE, SAIL to enter MSCI India Index? 3 stocks eye upgrade; ICICI Life, Waaree may exit | Details here"
+2026-12-14,BANK NIFTY,-0.25,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1462.9,-0.31,-0.06,-0.35,1,BULLISH,1,"Axis Bank, ITC among 3 stocks with bullish chart set-up, says Hitesh Rathi"
+2026-12-14,BANK NIFTY,-0.25,STOCK,SBIN,State Bank of India,Financial Services,1127.1,-1.22,-0.97,-1.26,4,BEARISH,-2,"SBI, PNB, Bank of India: NIFTY PSU Bank falls 3% after SC revises pension norms; Morgan Stanley flags risks"
+2026-12-14,Energy,-0.12,INDEX,Energy,Nifty Energy index,,36657.0,-0.12,,,,,,
+2026-12-14,Energy,-0.12,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,268.25,1.05,1.17,1.01,0,,,
+2026-12-14,Energy,-0.12,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,220.0,0.32,0.44,0.28,0,,,
+2026-12-14,Energy,-0.12,STOCK,NTPC,NTPC Ltd.,Power,319.0,0.25,0.37,0.21,1,NEUTRAL,0,"Stocks to watch: Sun Pharma, BHEL, NTPC Green Energy, Maruti & Black Box"
+2026-12-14,Energy,-0.12,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1283.7,-0.08,0.04,-0.12,2,BEARISH,-1,"Citi upgrades India to ‘Overweight’, pegs 2027 Nifty target at 30,000 but drops Reliance Industries from t"
+2026-12-14,Energy,-0.12,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,387.75,-0.46,-0.34,-0.5,1,BULLISH,1,"Pace Digitek shares surge 6% on bagging order worth ₹1,074 crore from Coal India"
+2026-12-14,FMCG,-0.71,INDEX,FMCG,Nifty FMCG index,,48800.55,-0.71,,,,,,
+2026-12-14,FMCG,-0.71,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1287.3,-0.03,0.68,-0.07,0,,,
+2026-12-14,FMCG,-0.71,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1143.9,-0.19,0.52,-0.23,0,,,
+2026-12-14,FMCG,-0.71,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2184.8,-0.64,0.07,-0.68,0,,,
+2026-12-14,FMCG,-0.71,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,300.6,-1.6,-0.89,-1.64,6,BULLISH,3,Supreme Court Sets Final Hearing on Section 16(2)(c) ITC Dispute in Union of India vs. Sahil Enterprises
+2026-12-14,Fin Services,0.2,INDEX,Fin Services,Nifty Fin Services index,,28977.75,0.2,,,,,,
+2026-12-14,Fin Services,0.2,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,602.2,1.75,1.55,1.71,0,,,
+2026-12-14,Fin Services,0.2,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1890.9,1.39,1.19,1.35,1,NEUTRAL,0,"Stock Market Highlights: Sensex, Nifty End Flat; Sun Pharma, Bajaj Finserv Gain; Trent, ITC Top Drag"
+2026-12-14,Fin Services,0.2,STOCK,BSE,BSE Ltd.,Financial Services,4119.0,0.83,0.63,0.79,0,,,
+2026-12-14,Fin Services,0.2,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1103.5,0.68,0.48,0.64,1,NEUTRAL,0,"NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers"
+2026-12-14,Fin Services,0.2,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,212.49,-0.29,-0.49,-0.33,0,,,
+2026-12-14,Fin Services,0.2,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1774.0,-0.73,-0.93,-0.77,0,,,
+2026-12-14,Fin Services,0.2,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,898.0,-0.87,-1.07,-0.91,1,NEUTRAL,0,"NBFCs hike FD rates after RBI repo rate increase: Bajaj Finance, Shriram Finance offer up to 8.95%- Check latest offers"
+2026-12-14,IT,-0.74,INDEX,IT,Nifty IT index,,33937.5,-0.74,,,,,,
+2026-12-14,IT,-0.74,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,949.0,-0.68,0.06,-0.72,0,,,
+2026-12-14,IT,-0.74,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1521.0,-0.98,-0.24,-1.02,1,NEUTRAL,0,"Best stocks to buy for 2027: SBI, ITC Hotels, HCL Tech, Garden Reach, 5 more for up to 27% returns; check targets | List"
+2026-12-14,IT,-0.74,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2614.5,-1.21,-0.47,-1.25,1,NEUTRAL,0,"Sensex Today Ends 174 Points Lower | Nifty Below 25,900 | Trent & TCS Among Top Losers"
+2026-12-14,IT,-0.74,STOCK,INFY,Infosys Ltd.,Information Technology,1189.2,-1.23,-0.49,-1.27,0,,,
+2026-12-14,Infra,-0.08,INDEX,Infra,Nifty Infra index,,9367.75,-0.08,,,,,,
+2026-12-14,Infra,-0.08,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,424.4,0.81,0.89,0.77,0,,,
+2026-12-14,Infra,-0.08,STOCK,LT,Larsen & Toubro Ltd.,Construction,4175.5,0.29,0.37,0.25,0,,,
+2026-12-14,Infra,-0.08,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12220.0,0.16,0.24,0.12,0,,,
+2026-12-14,Infra,-0.08,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2016.3,-0.38,-0.3,-0.42,1,NEUTRAL,0,"Rs 8 lakh crore in 5 years! SBI, Bharti Airtel among biggest wealth creators. How many do you know?"
+2026-12-14,Infra,-0.08,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3122.9,-1.06,-0.98,-1.1,0,,,
+2026-12-14,Metal,0.3,INDEX,Metal,Nifty Metal index,,11676.6,0.3,,,,,,
+2026-12-14,Metal,0.3,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,924.7,2.13,1.83,2.09,0,,,
+2026-12-14,Metal,0.3,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1309.2,0.15,-0.15,0.11,0,,,
+2026-12-14,Metal,0.3,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,161.0,-0.19,-0.49,-0.23,0,,,
+2026-12-14,Metal,0.3,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2466.0,-0.38,-0.68,-0.42,0,,,
+2026-12-14,Pharma,1.32,INDEX,Pharma,Nifty Pharma index,,30623.25,1.32,,,,,,
+2026-12-14,Pharma,1.32,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,1991.0,3.32,2.0,3.28,6,BULLISH,11,"Sun Pharma stock rises 3%, top Nifty gainer after $11.75 billion Organon acquisition; Nomura eyes synergy gains"
+2026-12-14,Pharma,1.32,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1094.3,1.15,-0.17,1.11,0,,,
+2026-12-14,Pharma,1.32,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9440.0,0.85,-0.47,0.81,0,,,
+2026-12-14,Pharma,1.32,STOCK,CIPLA,Cipla Ltd.,Healthcare,1508.5,0.84,-0.48,0.8,1,BULLISH,1,"Sensex Today Trades High | Nifty Above 25,900 | Sun Pharma & Cipla Top Gainer"
+2026-12-14,Pharma,1.32,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1372.6,0.35,-0.97,0.31,0,,,
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2628.7,0.46,0.42,0.42,1,NEUTRAL,0,"BPCL, HPCL, ONGC to Asian Paints: Crude oil price below $90; impact on Indian stocks, sectors, outlook | What lies ahead"
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1862.5,-0.54,-0.58,-0.58,0,,,
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,405.3,-0.66,-0.7,-0.7,1,NEUTRAL,0,"​Beyond the IPO buzz: How Eternal, Swiggy and 5 other new-age stocks fared since listing"
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4769.2,-0.89,-0.93,-0.93,1,NEUTRAL,0,"Titan Company to raise Rs 2,500 crore through NCDs"
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5742.0,-1.34,-1.38,-1.38,3,MIXED,0,InterGlobe Aviation shares edge lower as Microsoft Azure outage triggers mass IndiGo flight cancellations
+2026-12-14,NIFTY 50 (no sector index),0.04,STOCK,TRENT,Trent Ltd.,Consumer Services,3164.0,-1.89,-1.93,-1.93,3,NEUTRAL,0,"Stock Market Highlights: Sensex ends choppy post CAS, Nifty below 25,900; Trent, ITC drop 2% each"
+2026-12-15,NIFTY 50,-0.12,INDEX,NIFTY 50,NIFTY 50,,25900.6,-0.12,,,,,,
+2026-12-15,SENSEX,-0.17,INDEX,SENSEX,SENSEX,,84459.91,-0.17,,,,,,
+2026-12-15,BANK NIFTY,-0.48,INDEX,BANK NIFTY,BANK NIFTY,,64081.75,-0.48,,,,,,
+2026-12-15,INDIA VIX,-4.84,INDEX,INDIA VIX,INDIA VIX,,14.24,-4.84,,,,,,
+2026-12-15,Auto,0.81,INDEX,Auto,Nifty Auto index,,28906.65,0.81,,,,,,
+2026-12-15,Auto,0.81,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8460.0,1.59,0.78,1.71,1,NEUTRAL,0,"Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs"
+2026-12-15,Auto,0.81,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10763.0,1.22,0.41,1.34,0,,,
+2026-12-15,Auto,0.81,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13653.0,-0.01,-0.82,0.11,0,,,
+2026-12-15,Auto,0.81,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3523.2,-0.05,-0.86,0.07,1,NEUTRAL,0,"M&M Share Price, M&M Stock Price, Mahindra and Mahindra Ltd. Stock Price, Share Price, Live BSE/NSE, Mahindra and Mahindra Ltd. Bids Offers. Buy/Sell Mahindra and Mahindra Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes"
+2026-12-15,Auto,0.81,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,261.6,-0.46,-1.27,-0.34,1,NEUTRAL,0,"Abakkus Flexi Cap Fund portfolio changes: Tata Motors, Dixon Technologies, Groww added; Urban Company exited in November"
+2026-12-15,BANK NIFTY,-0.48,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1462.3,-0.04,0.44,0.08,0,,,
+2026-12-15,BANK NIFTY,-0.48,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,874.2,-0.09,0.39,0.03,3,BEARISH,-1,"STOCK OF THE DAY 
+
+Buy Bharat Forge Futures:
+SL 1890 Tgt 1930, 1950, 1975
+
+Buy Samvardhan Motherson Futures:
+SL 165 Tgt 169, 171, 174
+
+Buy SRF Futures:
+SL 2605 Tgt 2660, 2685, 2710
+
+Buy Welspun Living (Cash):
+SL 282 Tgt 287, 290, 293
+
+Buy Gokaldas (Cash):
+SL 908 Tgt 940, 950, 965
+
+Buy HDFC Bank Futures:
+SL 865 Tgt 883, 890, 898
+FIIs favourite stock
+
+Buy Bajaj Finance Futures:
+SL 1090 Tgt 1114, 1125, 1135
+Another FIIs favourite stock
+
+Sell Muthoot Fin Futures:
+SL 2505 Tgt 2450, 2425, 2400
+Sharp fall in gold prices
+
+#StockOfTheDay #BharatForge #Motherson #SRF #WelspunLiving"
+2026-12-15,BANK NIFTY,-0.48,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1667.5,-0.65,-0.17,-0.53,2,BEARISH,-1,"Rabi crop risks cloud inflation outlook, food prices seen elevated until Q1 FY28: ICICI"
+2026-12-15,BANK NIFTY,-0.48,STOCK,SBIN,State Bank of India,Financial Services,1119.4,-0.68,-0.2,-0.56,1,NEUTRAL,0,SBI Share Price - Live NSE: SBIN Stock Price & Chart
+2026-12-15,BANK NIFTY,-0.48,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,516.2,-1.19,-0.71,-1.07,0,,,
+2026-12-15,Energy,-0.84,INDEX,Energy,Nifty Energy index,,36348.45,-0.84,,,,,,
+2026-12-15,Energy,-0.84,STOCK,NTPC,NTPC Ltd.,Power,319.0,0.0,0.84,0.12,0,,,
+2026-12-15,Energy,-0.84,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,384.95,-0.72,0.12,-0.6,0,,,
+2026-12-15,Energy,-0.84,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,218.0,-0.91,-0.07,-0.79,0,,,
+2026-12-15,Energy,-0.84,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1271.0,-0.99,-0.15,-0.87,0,,,
+2026-12-15,Energy,-0.84,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,263.5,-1.77,-0.93,-1.65,0,,,
+2026-12-15,FMCG,-0.46,INDEX,FMCG,Nifty FMCG index,,48576.3,-0.46,,,,,,
+2026-12-15,FMCG,-0.46,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1288.8,0.12,0.58,0.24,0,,,
+2026-12-15,FMCG,-0.46,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1144.4,0.04,0.5,0.16,0,,,
+2026-12-15,FMCG,-0.46,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2180.0,-0.22,0.24,-0.1,1,NEUTRAL,0,"HUL Share Price Today, HUL Stock Price Live NSE/BSE Updates"
+2026-12-15,FMCG,-0.46,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,299.1,-0.5,-0.04,-0.38,1,NEUTRAL,0,ITC Share Price
+2026-12-15,Fin Services,-0.41,INDEX,Fin Services,Nifty Fin Services index,,28859.9,-0.41,,,,,,
+2026-12-15,Fin Services,-0.41,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1813.0,2.2,2.61,2.32,1,NEUTRAL,0,"Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%"
+2026-12-15,Fin Services,-0.41,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,609.3,1.18,1.59,1.3,1,NEUTRAL,0,HDFC Life Insurance Share Price - Live NSE: HDFCLIFE Stock Price & Chart
+2026-12-15,Fin Services,-0.41,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1899.5,0.45,0.86,0.57,0,,,
+2026-12-15,Fin Services,-0.41,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,212.45,-0.02,0.39,0.1,0,,,
+2026-12-15,Fin Services,-0.41,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,897.0,-0.11,0.3,0.01,1,NEUTRAL,0,"Sensex Rejig: Shriram Finance To See Rs 1,900 Crore Buying, Trent Rs 1,000 Crore Selling. How To Trade?"
+2026-12-15,Fin Services,-0.41,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1094.7,-0.8,-0.39,-0.68,1,BEARISH,-1,"STOCK OF THE DAY 
+
+Buy Bharat Forge Futures:
+SL 1890 Tgt 1930, 1950, 1975
+
+Buy Samvardhan Motherson Futures:
+SL 165 Tgt 169, 171, 174
+
+Buy SRF Futures:
+SL 2605 Tgt 2660, 2685, 2710
+
+Buy Welspun Living (Cash):
+SL 282 Tgt 287, 290, 293
+
+Buy Gokaldas (Cash):
+SL 908 Tgt 940, 950, 965
+
+Buy HDFC Bank Futures:
+SL 865 Tgt 883, 890, 898
+FIIs favourite stock
+
+Buy Bajaj Finance Futures:
+SL 1090 Tgt 1114, 1125, 1135
+Another FIIs favourite stock
+
+Sell Muthoot Fin Futures:
+SL 2505 Tgt 2450, 2425, 2400
+Sharp fall in gold prices
+
+#StockOfTheDay #BharatForge #Motherson #SRF #WelspunLiving"
+2026-12-15,Fin Services,-0.41,STOCK,BSE,BSE Ltd.,Financial Services,4060.0,-1.43,-1.02,-1.31,0,,,
+2026-12-15,IT,-0.21,INDEX,IT,Nifty IT index,,33867.05,-0.21,,,,,,
+2026-12-15,IT,-0.21,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,958.35,0.99,1.2,1.11,2,BULLISH,1,"Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer"
+2026-12-15,IT,-0.21,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2630.0,0.59,0.8,0.71,1,NEUTRAL,0,"HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list"
+2026-12-15,IT,-0.21,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1528.8,0.51,0.72,0.63,0,,,
+2026-12-15,IT,-0.21,STOCK,INFY,Infosys Ltd.,Information Technology,1164.1,-2.11,-1.9,-1.99,3,NEUTRAL,0,"Stock Market Highlights: Sensex falls 143 pts to close at 84,459 post CAS, Nifty ends flat; Infosys drops 2%, SBI Life up 2%"
+2026-12-15,Infra,0.05,INDEX,Infra,Nifty Infra index,,9372.35,0.05,,,,,,
+2026-12-15,Infra,0.05,STOCK,LT,Larsen & Toubro Ltd.,Construction,4261.0,2.05,2.0,2.17,1,NEUTRAL,0,"SENSEX off day’s low, NIFTY trades flat; Yatra, Ixigo, UltraTech Cement, L&T among buzzing stocks"
+2026-12-15,Infra,0.05,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3144.7,0.7,0.65,0.82,0,,,
+2026-12-15,Infra,0.05,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,426.9,0.59,0.54,0.71,1,NEUTRAL,0,"Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"
+2026-12-15,Infra,0.05,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2021.2,0.24,0.19,0.36,0,,,
+2026-12-15,Infra,0.05,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12113.0,-0.88,-0.93,-0.76,3,NEUTRAL,0,"SENSEX off day’s low, NIFTY trades flat; Yatra, Ixigo, UltraTech Cement, L&T among buzzing stocks"
+2026-12-15,Metal,-0.31,INDEX,Metal,Nifty Metal index,,11640.1,-0.31,,,,,,
+2026-12-15,Metal,-0.31,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,923.95,-0.08,0.23,0.04,0,,,
+2026-12-15,Metal,-0.31,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1302.5,-0.51,-0.2,-0.39,1,NEUTRAL,0,"Tata Steel, SAIL, Jindal Steel, JSW Steel: Kotak's top stocks to buy from metal sector for 30% returns with target price"
+2026-12-15,Metal,-0.31,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,160.0,-0.62,-0.31,-0.5,3,NEUTRAL,0,SEBI and the Tata Steel-APL Apollo deal
+2026-12-15,Metal,-0.31,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2444.7,-0.86,-0.55,-0.74,0,,,
+2026-12-15,Pharma,1.22,INDEX,Pharma,Nifty Pharma index,,30997.65,1.22,,,,,,
+2026-12-15,Pharma,1.22,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,2042.6,2.59,1.37,2.71,1,BULLISH,3,"Sun Pharma shares rally 5% in 3 days, near record high; here's why"
+2026-12-15,Pharma,1.22,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9576.5,1.45,0.23,1.57,1,NEUTRAL,0,"Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs"
+2026-12-15,Pharma,1.22,STOCK,CIPLA,Cipla Ltd.,Healthcare,1523.0,0.96,-0.26,1.08,0,,,
+2026-12-15,Pharma,1.22,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1383.4,0.79,-0.43,0.91,0,,,
+2026-12-15,Pharma,1.22,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1096.4,0.19,-1.03,0.31,0,,,
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,TRENT,Trent Ltd.,Consumer Services,3204.2,1.27,1.39,1.39,2,NEUTRAL,0,"Sensex Rejig: Shriram Finance To See Rs 1,900 Crore Buying, Trent Rs 1,000 Crore Selling. How To Trade?"
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5793.0,0.89,1.01,1.01,0,,,
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,408.6,0.81,0.93,0.93,1,NEUTRAL,0,"Bharat Forge, Eternal among the latest stock holdings of Government of Singapore. Check the full list"
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4784.5,0.32,0.44,0.44,1,BULLISH,1,"Sensex Today Trades Higher | Nifty Above 26,000 | Tech Mahindra & Titan Top Gainer"
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2611.2,-0.67,-0.55,-0.55,0,,,
+2026-12-15,NIFTY 50 (no sector index),-0.12,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1837.9,-1.32,-1.2,-1.2,1,NEUTRAL,0,"Adani Ports, BEL among Motilal Oswal’s top 10 least attractive stocks. Do you own any?"

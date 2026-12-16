@@ -1,0 +1,114 @@
+PRE-MARKET REPORT -- Tuesday 15 Dec 2026
+Generated 08:55  |  overnight window since Mon 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): UP, gap of roughly +3 to +1404 pts  [GIFT direction right 15 of 22 days]
+- Day bias from the other cues: -0.5 (mixed; GIFT left out, rupee counts half)
+- Combined score +1 (8 sections, each -1 / 0 / +1)
+- Outlook: MILDLY POSITIVE -- cues lean up, but not all agree
+- Supporting: RUPEE vs DOLLAR, GIFT NIFTY, ECONOMIC DATA
+- Against: INDIAN ADRs (US session), WAR UPDATES & NEWS
+- Gap history: of 17 gap days, 7 reversed by the close and 10 carried on -- no edge either way yet, so follow the bot's direction after the open rather than the gap.
+
+======================================================================
+
+1. US MARKETS  ->  NEUTRAL for India
+  Reason: US closed lower (avg -1.11%); futures are up +1.53% now; but futures have turned against the close (one index +1.62%) -- the US session looks stale for India's open
+  S&P 500                      6,984.58   -1.15%
+  Nasdaq                      23,308.75   -1.18%
+  Dow Jones                   48,499.55   -1.01%
+  S&P futures (now)            7,099.50   +1.54%
+  Nasdaq futures (now)        26,407.00   +1.62%
+  Dow futures (now)           49,251.00   +1.43%
+  Asia this morning:
+    Nikkei                    58,300.68   -0.65%
+    Kospi                      4,950.26   -3.53%
+    Hang Seng                 22,036.45   -1.33%
+  Headlines:
+    - Wall Street indexes fall 1% as AI concerns persist  [Reuters +1 more, Tue 06:11]
+    - Dow Jones Falls 494 Points, Nasdaq Drops 1.18%  [HDFC Sky +1 more, Tue 08:32]
+    - Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks  [CNBC, Tue 05:11]
+
+2. CRUDE OIL  ->  NEUTRAL for India
+  Reason: Brent $85 (-0.32%) -- small move at a moderate level
+  Brent                           84.51 $   -0.32%
+  WTI                             77.40 $   -0.15%
+  Headlines:
+    - GIFT Nifty up over 125 pts, signals positive start for Sensex, Nifty; crude oil falls, Asian markets weak  [Moneycontrol.com, Tue 08:21]
+    - Oil remains steady at four-month low mark; Brent near $85  [CNBC TV18 +1 more, Tue 06:25]
+    - Trump: US seeks to supply crude oil to China  [Table.Briefings +3 more, Tue 02:45]
+
+3. BOND YIELDS  ->  NEUTRAL for India
+  Reason: US 10y at 4.86% (-2 bp) -- change too small to matter
+  US 10y yield                    4.86%     -2 bp
+  US 30y yield                    5.24%     -3 bp
+  US 5y yield                     4.70%     -3 bp
+  Headlines:
+    - India bonds gain as inflation print undershoots forecasts  [The Economic Times, Mon 18:21]
+    - Why Is Gold Falling Right Now While Treasury Yields Fall? - TalkMarkets  [Howl.Link +1 more, Tue 04:38]
+    - U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes  [WSJ +1 more, Tue 02:32]
+
+4. RUPEE vs DOLLAR  ->  BULLISH for India
+  Reason: USD-INR 92.17 (-0.23%) -- rupee strengthening, supportive for FII flows; dollar index +0.02%
+  USD-INR                         92.17   -0.23%
+  Dollar index                   105.94   +0.02%
+  Headlines:
+    - Rupee rises 32 paise to close at 92.19 against U.S. dollar  [The Hindu +17 more, Mon 16:34]
+    - India rupee hits two-week high as inflows blunt upbeat dollar  [Reuters +3 more, Mon 15:35]
+    - US-India trade deal to lift rupee; ballooning trade deficit, dollar pose risks  [TradingView +2 more, Tue 07:46]
+
+5. GIFT NIFTY  ->  BULLISH for India
+  Reason: GIFT Nifty +218 pts vs Nifty's close -> gap-up opening indicated
+  GIFT Nifty yesterday close      25,994.50
+  GIFT Nifty now                  26,149.00  +0.59%
+  Nifty 50 yesterday close        25,931.50
+  Points to Nifty close                +218  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - GIFT Nifty up over 125 pts, signals positive start for Sensex, Nifty; crude oil falls, Asian markets weak  [Moneycontrol.com, Tue 08:21]
+    - Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15  [NDTV Profit +1 more, Tue 06:55]
+    - Stock market outlook today, 15 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Tue 06:50]
+
+6. INDIAN ADRs (US session)  ->  BEARISH for India
+  Reason: ADRs averaged -0.96% in the US session; best Dr Reddy's ADR +2.1%, worst MakeMyTrip -5.0% -- hints at how IT and private banks may open
+  Infosys ADR                     12.67 $   -1.63%
+  Wipro ADR                        2.17 $   -0.91%
+  HDFC Bank ADR                   28.60 $   +0.03%
+  ICICI Bank ADR                  37.25 $   -0.35%
+  Dr Reddy's ADR                  15.02 $   +2.11%
+  MakeMyTrip                      57.20 $   -4.98%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 13 Middle East / Hormuz escalation headlines (vs 5 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Israel approves independent inquiry into Oct 7 Hamas-led attack  [chinadailyhk +6 more, Tue 07:46]
+    - Putin tells G20 Ukraine war is not an invasion as Burnham urges him to 'end killing now'  [BBC +2 more, Tue 06:27]
+    - Putin Criticizes Sanctions Against Russia, Denies Ukraine Invasion in Virtual G20 Remarks  [Time Magazine +1 more, Tue 05:21]
+    - Trump opens G20 summit, urges peace deals in Iran, Ukraine  [DW.com +1 more, Tue 01:37]
+    - Pakistan, Iran, China, Russia hold talks, agree to more frequent dialogue on Afghanistan  [Arab News PK +1 more, Mon 21:48]
+    - India Eases CCTV Memory Imports With New Security Checks  [Urban Acres, Mon 21:15]
+    - [VIDEO] Pakistan’s Z-10ME Attack Helicopters Sharpen India’s Border Defence Challenge  [Defence Security Asia, Mon 19:30]
+  India:
+    - India’s retail inflation jumps to 6.17% in November, undershooting forecasts  [CNBC +21 more, Mon 16:07]
+    - US-India Trade Pact Signed as Inflation Keeps RBI Under Pressure  [Bloomberg +1 more, Tue 08:05]
+    - INDIA BONDS-Indian bonds may gain as inflation undershoots, oil eases  [marketscreener.com +3 more, Tue 07:53]
+    - US-India trade deal to lift rupee; ballooning trade deficit, dollar pose risks  [Reuters, Tue 07:52]
+    - Stock Market Today: Gift Nifty, India-US Trade Deal To CPI Inflation; Five Key Factors That May Drive Sensex, Nifty 50 On Dec 15  [NDTV Profit +2 more, Tue 06:55]
+  Global:
+    - Watch Wall Street Doubles Down on Anthropic  [Bloomberg +6 more, Tue 00:09]
+    - Wall Street indexes fall 1% as AI concerns persist  [TradingView +7 more, Tue 03:44]
+    - Wall Street’s Grand Bitcoin Experiment Is Showing Its Cracks  [Bloomberg +1 more, Mon 20:59]
+    - Why US stocks are rising today? AI stocks, chipmakers lead Wall Street rebound  [The Economic Times +1 more, Mon 20:09]
+
+8. ECONOMIC DATA  ->  BULLISH for India
+  Reason: 5 headlines say data came in COOLER than expected -- eases rate fears, supportive for India
+  Released since yesterday (biggest first):
+    - INDIA BONDS-Indian bonds may gain as inflation undershoots, oil eases  [marketscreener.com +3 more, Tue 07:53]
+    - India's inflation stays above tolerance band, backing RBI’s steep rate hike  [Reuters +2 more, Mon 17:40]
+    - India’s wholesale inflation eases to 11.92% in November, fuel prices remain elevated  [https://www.newsage.in/ +2 more, Mon 19:05]
+    - India's inflation stays above tolerance band, backing RBI’s steep rate hike  [Reuters, Mon 17:40]
+  Due today / coming up:
+    - Euro edges lower against strengthening US Dollar ahead of looming ECB rate decision  [FXStreet +4 more, Tue 06:42]
+    - Bitcoin Price Prediction Ahead of Key Fed Speeches and BoJ Rate Decision This Week  [Cryptonews.net +1 more, Tue 01:52]
+    - PPI data and Fed speakers headline Tuesday’s U.S. economic calendar  [Investing.com +1 more, Tue 00:35]
+    - Gold muted as rate-hike bets weigh; US inflation report in focus  [ET Markets, Tue 07:30]

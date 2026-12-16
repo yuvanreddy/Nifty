@@ -1,0 +1,111 @@
+PRE-MARKET REPORT -- Wednesday 16 Dec 2026
+Generated 08:55  |  overnight window since Tue 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): FLAT  [GIFT direction right 16 of 23 days]
+- Day bias from the other cues: -2.5 (leans DOWN; GIFT left out, rupee counts half)
+- Combined score -2 (8 sections, each -1 / 0 / +1)
+- Outlook: MILDLY NEGATIVE -- cues lean down, but not all agree
+- Supporting: RUPEE vs DOLLAR
+- Against: INDIAN ADRs (US session), WAR UPDATES & NEWS, ECONOMIC DATA
+- Gap history: of 18 gap days, 8 reversed by the close and 10 carried on -- no edge either way yet, so follow the bot's direction after the open rather than the gap.
+
+======================================================================
+
+1. US MARKETS  ->  NEUTRAL for India
+  Reason: US closed lower (avg -1.26%); futures are up +1.38% now; but futures have turned against the close (one index +1.82%) -- the US session looks stale for India's open
+  S&P 500                      6,893.46   -1.30%
+  Nasdaq                      23,106.43   -0.87%
+  Dow Jones                   47,713.51   -1.62%
+  S&P futures (now)            6,992.00   +1.35%
+  Nasdaq futures (now)        26,217.50   +1.82%
+  Dow futures (now)           48,220.00   +0.97%
+  Asia this morning:
+    Nikkei                    57,484.78   -2.04%
+    Kospi                      5,033.95   -1.90%
+    Hang Seng                 21,887.31   -1.99%
+  Headlines:
+    - NASDAQ India Health Care TR Ind (^NQIN20T) historical data  [Yahoo Finance UK, Wed 05:40]
+    - Wall Street Is (Nearly) Unanimous: Anthropic Is a Buy. Should You Buy Too?  [Nasdaq +1 more, Wed 07:20]
+    - Watch Wall Street Cuts 2027 Forecasts as Market Selloff Deepens  [Bloomberg, Wed 05:20]
+
+2. CRUDE OIL  ->  NEUTRAL for India
+  Reason: Brent $83 (-0.79%) -- small move at a moderate level
+  Brent                           82.51 $   -0.79%
+  WTI                             76.66 $   +0.76%
+  Headlines:
+    - Indian shares likely to open subdued; lower crude oil prices to support  [Reuters +1 more, Wed 07:59]
+    - Oil Prices Today: Brent Crude Falls Below $84 Despite Middle East Shipping Attacks. Why Is Supply Glut Still Winning?  [NDTV Profit +1 more, Wed 06:29]
+    - India's current account deficit seen at 1.7% of GDP in FY27, may ease as oil prices fall: Reports  [ANI News, Wed 08:22]
+
+3. BOND YIELDS  ->  NEUTRAL for India
+  Reason: US 10y at 4.84% (-2 bp) -- change too small to matter
+  US 10y yield                    4.84%     -2 bp
+  US 30y yield                    5.24%     +0 bp
+  US 5y yield                     4.67%     -3 bp
+  Headlines:
+    - Stocks fall with energy shares, US Treasury yields dip  [Euronext Markets: Real-time Stock Market Data | live +8 more, Wed 05:28]
+    - INDIA BONDS-India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields  [bfsi.economictimes.indiatimes.com, Tue 18:48]
+    - US Bond market down: 10-year Treasury note that influences mortgage rates, 2-year yield that tracks US Fed  [The Economic Times, Wed 02:54]
+
+4. RUPEE vs DOLLAR  ->  BULLISH for India
+  Reason: USD-INR 91.98 (-0.22%) -- rupee strengthening, supportive for FII flows; dollar index +0.05%
+  USD-INR                         91.98   -0.22%
+  Dollar index                   105.97   +0.05%
+  Headlines:
+    - Rupee Strengthens Past 92 Against US Dollar After India-US Trade Deal. Can the Recovery Sustain?  [Kotak Neo +16 more, Tue 17:19]
+    - Rupee rises 17 paise to settle at 92 against U.S. dollar  [The Hindu +1 more, Tue 16:42]
+    - FPI outflows, rupee weakness put brakes on India’s billion-dollar club growth  [The Economic Times, Wed 08:03]
+
+5. GIFT NIFTY  ->  NEUTRAL for India
+  Reason: GIFT Nifty +6 pts vs Nifty's close -> roughly flat opening indicated
+  GIFT Nifty yesterday close      25,893.00
+  GIFT Nifty now                  25,907.00  +0.05%
+  Nifty 50 yesterday close        25,900.60
+  Points to Nifty close                  +6  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns...  [Moneycontrol.com, Wed 08:02]
+    - Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Wed 06:53]
+    - GIFT Nifty signals weak start as global sell-off weighs on investor sentiment  [Dailyhunt, Wed 08:21]
+
+6. INDIAN ADRs (US session)  ->  BEARISH for India
+  Reason: ADRs averaged -0.96% in the US session; best Dr Reddy's ADR +2.1%, worst MakeMyTrip -5.0% -- hints at how IT and private banks may open
+  Infosys ADR                     12.67 $   -1.63%
+  Wipro ADR                        2.17 $   -0.91%
+  HDFC Bank ADR                   28.60 $   +0.03%
+  ICICI Bank ADR                  37.25 $   -0.35%
+  Dr Reddy's ADR                  15.02 $   +2.11%
+  MakeMyTrip                      57.20 $   -4.98%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 9 Middle East / Hormuz escalation headlines (vs 0 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Iran taking concrete steps to break US blockade, top security official Rezaei says  [Arab News +3 more, Wed 01:50]
+    - Trump deepens Zelensky rift as Ukraine war hijacks G20 summit  [AFP.com +2 more, Wed 05:38]
+    - Iraq PM escalates crackdown on powerful Iran-backed militia  [Reuters +1 more, Wed 03:43]
+    - India-US interim trade agreement: New chapter for industry, but gains depend on fine print  [India Sentinels, Tue 23:56]
+    - America's Super Hercules To Be Made In India? Lockheed Martin’s Big C-130J Pitch To Win IAF’s Deal  [The Times of India, Tue 23:37]
+    - India-US Deal: How Modi Turned Trump’s 'Mood Swings' Into India’s Big ‘Leverage’; Delhi’s 5 Big Wins  [The Times of India, Tue 21:12]
+    - India-Europe Landmark Naval Deal After FTA: Delhi's Big Gains, China’s Ocean Footprint Under Siege?  [The Times of India, Tue 20:33]
+  India:
+    - India's SEBI eases executive pay disclosure rules for mutual funds, asset management firms  [Reuters +3 more, Tue 18:17]
+    - India 10-year bond yield at 3-week low on lower oil prices, steady Treasury yields  [The Economic Times +1 more, Tue 18:02]
+    - Why Did Sensex Fall Today? Inflation Fears Wipe Out India-US Trade Deal Rally As Nifty Slips Below 26,000  [International Business Times Australia +1 more, Wed 06:48]
+    - RBI asks banks to settle FCNR claims if depositor dies during lock-in  [Business Standard +1 more, Tue 20:51]
+    - Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services  [The Economic Times +1 more, Tue 20:21]
+  Global:
+    - Wall Street Highlights: S&P 500, Nasdaq Tumble On Rate Hike Fears; Oracle Up On Earnings  [NDTV Profit +1 more, Wed 06:25]
+    - Watch Wall Street Cuts 2027 Forecasts as Market Selloff Deepens  [Bloomberg +2 more, Wed 05:20]
+    - Oracle Just Proved Its AI Cloud Is Booming. Here's the Problem Wall Street Can't Ignore.  [The Motley Fool +3 more, Wed 04:36]
+    - Lagarde’s Early Exit Clouds the ECB’s Rate Outlook  [Bloomberg +1 more, Wed 08:30]
+
+8. ECONOMIC DATA  ->  BEARISH for India
+  Reason: 9 headlines say data came in HOTTER than expected -- rate-hike fears, higher yields, foreign money cautious on India
+  Released since yesterday (biggest first):
+    - Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI  [ANI News +1 more, Wed 08:48]
+    - Food inflation may keep CPI above 6%, prompt at least one more RBI rate hike: UBI  [ANI News +1 more, Wed 08:48]
+    - Wall Street is mixed after hotter-than-expected core PPI, Oracle's earnings-led gains  [TradingView +1 more, Tue 22:32]
+    - RBI may hold rates until April 2027 as inflation pressures begin to ease: SBI Research  [bfsi.economictimes.indiatimes.com, Wed 08:23]
+  Due today / coming up:
+    - nothing flagged in the news

@@ -1,0 +1,114 @@
+PRE-MARKET REPORT -- Monday 14 Dec 2026
+Generated 08:55  |  overnight window since Fri 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): UP, gap of roughly +4 to +1599 pts  [GIFT direction right 14 of 21 days]
+- Day bias from the other cues: +2.5 (leans UP; GIFT left out, rupee counts half)
+- Combined score +4 (8 sections, each -1 / 0 / +1)
+- Outlook: POSITIVE -- most overnight cues favour a higher opening
+- Supporting: US MARKETS, CRUDE OIL, BOND YIELDS, RUPEE vs DOLLAR, GIFT NIFTY, INDIAN ADRs (US session)
+- Against: WAR UPDATES & NEWS, ECONOMIC DATA
+- Gap history: of 16 gap days, 6 reversed by the close and 10 carried on -- no edge either way yet, so follow the bot's direction after the open rather than the gap.
+
+======================================================================
+
+1. US MARKETS  ->  BULLISH for India
+  Reason: US closed higher (avg +0.35%); futures are up +0.51% now
+  S&P 500                      7,066.17   +0.28%
+  Nasdaq                      23,587.96   +1.09%
+  Dow Jones                   48,993.88   -0.31%
+  S&P futures (now)            7,108.50   +0.56%
+  Nasdaq futures (now)        26,432.75   +0.42%
+  Dow futures (now)           49,296.00   +0.54%
+  Asia this morning:
+    Nikkei                    58,771.65   +2.10%
+    Kospi                      5,153.80   +1.77%
+    Hang Seng                 22,300.08   +0.33%
+  Headlines:
+    - Asian markets bounce after Wall Street rebound eases AI-led sell-off fears  [Business Standard +3 more, Mon 08:08]
+    - Why Wall Street expects the US dollar rally to continue into 2027  [BusinessLine, Mon 06:18]
+    - The Nasdaq Is in Correction. Is Now the Time to Rotate to Healthcare?  [Nasdaq +2 more, Sun 19:09]
+
+2. CRUDE OIL  ->  BULLISH for India
+  Reason: Brent -1.38% to $84 -- lower import bill; helps OMCs, paints, aviation, rupee
+  Brent                           83.60 $   -1.38%
+  WTI                             77.76 $   +0.73%
+  Headlines:
+    - Indian shares set for positive start; focus on crude oil prices, inflation data  [Reuters +2 more, Mon 08:49]
+    - From Rs 97 To Rs 92: How Foreign Inflows And Crude Oil’s Slide Rescued The Rupee  [NDTV Profit +1 more, Sun 18:18]
+    - India's Russian Crude Oil Imports Plunge 41% In Value  [NDTV Profit +2 more, Sun 11:30]
+
+3. BOND YIELDS  ->  BULLISH for India
+  Reason: US 10y at 4.88% (-5 bp) -- falling yields support foreign inflows into India
+  US 10y yield                    4.88%     -5 bp
+  US 30y yield                    5.27%     -3 bp
+  US 5y yield                     4.73%     -5 bp
+  Headlines:
+    - India's 10-year G-sec yield may ease to 7.1% by December-end, 6.75-7% by March 2027: SBI  [The Economic Times +1 more, Sun 11:31]
+    - $100 crude and rising US yields: Indian equities ease under global pressure  [DD News, Mon 00:22]
+    - US Treasury yields fall as oil drop eases inflation worries  [Investify +1 more, Mon 05:43]
+
+4. RUPEE vs DOLLAR  ->  BULLISH for India
+  Reason: USD-INR 92.42 (-0.35%) -- rupee strengthening, supportive for FII flows; dollar index +0.02%
+  USD-INR                         92.42   -0.35%
+  Dollar index                   105.54   +0.02%
+  Headlines:
+    - Oil to support rupee's underlying trend, dollar strength a headwind  [Reuters +1 more, Mon 08:47]
+    - Rupee's rocky ride: A look at RBI's currency measures over two years under governor Sanjay Malhotra  [The Times of India +6 more, Sun 18:25]
+    - From Rs 97 To Rs 92: How Foreign Inflows And Crude Oil’s Slide Rescued The Rupee  [NDTV Profit, Sun 18:18]
+
+5. GIFT NIFTY  ->  BULLISH for India
+  Reason: GIFT Nifty +248 pts vs Nifty's close -> gap-up opening indicated
+  GIFT Nifty yesterday close      26,085.00
+  GIFT Nifty now                  26,169.50  +0.32%
+  Nifty 50 yesterday close        25,921.80
+  Points to Nifty close                +248  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - GIFT Nifty rises, signals positive start for Sensex, Nifty; crude oil near four-month lows, Asian markets...  [Moneycontrol.com +1 more, Mon 08:10]
+    - Live: Gift Nifty Indicates positive opening | Brent Oil close to $85 | Opening Bell  [Moneycontrol.com, Mon 08:34]
+    - Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Mon 06:56]
+
+6. INDIAN ADRs (US session)  ->  BULLISH for India
+  Reason: ADRs averaged +2.42% in the US session; best MakeMyTrip +13.2%, worst Dr Reddy's ADR -2.5% -- hints at how IT and private banks may open
+  Infosys ADR                     12.88 $   -1.08%
+  Wipro ADR                        2.19 $   +0.92%
+  HDFC Bank ADR                   28.59 $   +3.06%
+  ICICI Bank ADR                  37.38 $   +0.95%
+  Dr Reddy's ADR                  14.71 $   -2.52%
+  MakeMyTrip                      60.20 $  +13.18%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 9 Middle East / Hormuz escalation headlines (vs 3 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Two confirmed attacks in Hormuz as US and Iran trade counter claims  [Seatrade Maritime News +2 more, Mon 08:01]
+    - Ukraine war latest: Russia's 'most powerful' missile Sarmat enters active service, Putin claims  [The Kyiv Independent +2 more, Sun 22:07]
+    - Israel’s Eisenkot to establish inquiry into October 7 attack failures  [Al Jazeera +2 more, Sun 20:00]
+    - New Israel FM vows to end ‘settler terrorism’, says Palestinian state unlikely in coming years  [The Hindu +1 more, Sun 18:52]
+    - Iran will never yield to US economic pressure, sanctions or blockade: Araghchi  [Rediff.com +1 more, Mon 08:40]
+    - Trump terms "trade, war and peace" as key topics of discussions during 21st G20 Summit  [ANI News +1 more, Mon 05:28]
+    - Trump confident Putin will 'stop' escalating Ukraine war  [Euronews +1 more, Sun 14:34]
+  India:
+    - Indian shares set for positive start; focus on crude oil prices, inflation data  [Reuters, Mon 08:49]
+    - ICICI Bank Share Price, ICICI Bank Stock Price, ICICI Bank Ltd. Stock Price, Share Price, Live BSE/NSE, ICICI Bank Ltd. Bids Offers. Buy/Sell ICICI Bank Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes  [Moneycontrol.com +1 more, Mon 07:36]
+    - India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle  [Livemint +2 more, Mon 07:25]
+    - GIFT Nifty Signals Positive Opening For Sensex, Nifty; Asian Markets Rally After Wall Street Rebound  [News18 +1 more, Mon 07:21]
+    - Stock market outlook today, 14 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Mon 06:56]
+  Global:
+    - Asian shares edge higher after Wall Street rebound  [Ticker News +12 more, Mon 08:18]
+    - Why Wall Street expects the US dollar rally to continue into 2027  [BusinessLine +2 more, Mon 06:18]
+    - Emerging-Market Rally Has Room to Run, Wall Street Banks Say  [Bloomberg.com +1 more, Sun 18:30]
+    - Wall Street banks see more gains ahead for emerging-market bonds  [bfsi.economictimes.indiatimes.com +1 more, Mon 08:28]
+
+8. ECONOMIC DATA  ->  BEARISH for India
+  Reason: 3 headlines say data came in HOTTER than expected -- rate-hike fears, higher yields, foreign money cautious on India
+  Released since yesterday (biggest first):
+    - Wall Street Sell-Off : Stock Market Drops Sharply Amid Sticky Inflation and Fed Rate Hike Concerns  [Crowdfund Insider, Mon 01:35]
+    - France's CPI slows to 2.8% in Nov; clothing & footwear down  [Fibre2Fashion, Mon 08:20]
+    - USD into FOMC: How Hawkish Will the Forecasts Go?  [FOREX.com, Sun 16:09]
+    - FOMC Preview: Will Warsh be Hawkish Enough for Traders Expecting Consecutive Hikes?  [FOREX.com, Sun 14:34]
+    - Stock Market Next Week: Inflation, Crude Oil and India-Canada Trade Deal to Shape Sensex and Nifty  [theopenpress.in +1 more, Sun 22:27]
+  Due today / coming up:
+    - Costlier Food Set to Keep India's Retail Inflation Above 6% in November  [Industry Odisha +2 more, Mon 05:30]
+    - Costlier Food Set to Keep India's Retail Inflation Above 6% in November  [Industry Odisha +1 more, Mon 05:30]
+    - India Set To Beat China In Growth Race: ADB GDP Forecast Puts Indian Economy Ahead Of China In 2027  [Livemint, Mon 02:08]
