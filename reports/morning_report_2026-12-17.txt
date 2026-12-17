@@ -1,0 +1,112 @@
+PRE-MARKET REPORT -- Thursday 17 Dec 2026
+Generated 08:55  |  overnight window since Wed 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): DOWN, gap of roughly -301 to -1 pts  [GIFT direction right 16 of 24 days]
+- Day bias from the other cues: -2.0 (leans DOWN; GIFT left out, rupee counts half)
+- Combined score -3 (8 sections, each -1 / 0 / +1)
+- Outlook: NEGATIVE -- most overnight cues point to a weak opening
+- Supporting: US MARKETS
+- Against: BOND YIELDS, GIFT NIFTY, INDIAN ADRs (US session), WAR UPDATES & NEWS
+- Gap history: of 19 gap days, 8 reversed by the close and 11 carried on -- no edge either way yet, so follow the bot's direction after the open rather than the gap.
+
+======================================================================
+
+1. US MARKETS  ->  BULLISH for India
+  Reason: US closed higher (avg +1.03%); futures are up +1.54% now
+  S&P 500                      6,974.08   +1.17%
+  Nasdaq                      23,448.50   +1.48%
+  Dow Jones                   47,916.42   +0.43%
+  S&P futures (now)            7,075.25   +1.48%
+  Nasdaq futures (now)        26,779.75   +2.02%
+  Dow futures (now)           48,472.00   +1.12%
+  Asia this morning:
+    Nikkei                    59,525.08   +2.57%
+    Kospi                      5,137.35   +1.94%
+    Hang Seng                 21,872.01   -0.39%
+  Headlines:
+    - Stocks rally ahead on cues from Wall Street, central banks loom  [Reuters, Thu 07:27]
+    - 2027 stock market outlook: Wall Street sees gains but cuts forecasts amid rising risks  [Beinsure +1 more, Thu 06:26]
+    - US stocks rally, powered by tech shares  [Reuters, Thu 05:44]
+
+2. CRUDE OIL  ->  NEUTRAL for India
+  Reason: Brent $86 (+0.02%) -- small move at a moderate level
+  Brent                           86.20 $   +0.02%
+  WTI                             79.82 $   +1.89%
+  Headlines:
+    - India's Crude Oil Imports Slump 16% to Three-Month Low  [Crude Oil Prices Today | OilPrice.com +7 more, Wed 21:00]
+    - GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets...  [Moneycontrol.com, Thu 07:37]
+    - Oil Prices Today: Brent Crude Holds Above $86 After 3% Rally As Tanker Attacks Raise Supply Concerns  [NDTV Profit +5 more, Thu 06:21]
+
+3. BOND YIELDS  ->  BEARISH for India
+  Reason: US 10y at 4.89% (+5 bp) -- rising yields pull foreign money from emerging markets like India
+  US 10y yield                    4.89%     +5 bp
+  US 30y yield                    5.30%     +6 bp
+  US 5y yield                     4.72%     +5 bp
+  Headlines:
+    - Revival in oil prices, Treasury yields could push Indian bonds to look for direction  [TradingView +1 more, Thu 07:34]
+    - U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed  [WSJ +1 more, Thu 02:56]
+    - US stocks inch higher with tech, longer-dated US Treasury yields up  [Yahoo Finance +2 more, Wed 23:16]
+
+4. RUPEE vs DOLLAR  ->  NEUTRAL for India
+  Reason: USD-INR 92.08 (+0.08%) -- rupee stable; dollar index -0.13%
+  USD-INR                         92.08   +0.08%
+  Dollar index                   106.49   -0.13%
+  Headlines:
+    - Rupee trips on dollar rally; extends gains against euro, pound  [Reuters +7 more, Wed 19:08]
+    - Rupee sheds 12 paise to settle at 92.11 against U.S. dollar  [The Hindu +5 more, Wed 16:25]
+    - Rupee set to retreat on Fed-driven dollar rally, higher oil  [Reuters +1 more, Thu 08:16]
+
+5. GIFT NIFTY  ->  BEARISH for India
+  Reason: GIFT Nifty -47 pts vs Nifty's close -> weak / gap-down opening indicated
+  GIFT Nifty yesterday close      25,687.00
+  GIFT Nifty now                  25,620.00  -0.26%
+  Nifty 50 yesterday close        25,666.70
+  Points to Nifty close                 -47  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets...  [Moneycontrol.com +1 more, Thu 07:37]
+    - Pre-Market Update: GIFT Nifty Signals Muted Start: India-EU FTA, PMI at 7-Month High and Global Tech Rally in Focus  [Dalal Street Investment Journal +1 more, Thu 07:49]
+    - Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Thu 06:50]
+
+6. INDIAN ADRs (US session)  ->  BEARISH for India
+  Reason: ADRs averaged -2.28% in the US session; best MakeMyTrip -0.3%, worst Infosys ADR -4.7% -- hints at how IT and private banks may open
+  Infosys ADR                     11.89 $   -4.73%
+  Wipro ADR                        2.05 $   -4.21%
+  HDFC Bank ADR                   28.48 $   -1.32%
+  ICICI Bank ADR                  36.43 $   -1.54%
+  Dr Reddy's ADR                  14.93 $   -1.58%
+  MakeMyTrip                      55.24 $   -0.29%
+
+7. WAR UPDATES & NEWS  ->  BEARISH for India
+  Reason: 12 Middle East / Hormuz escalation headlines (vs 1 calming) -- crude-supply risk for India; watch Brent and OMC stocks
+  War / geopolitics (most widely reported first):
+    - Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says  [BBC +4 more, Thu 06:30]
+    - Russia hits Ukraine with deadly attacks as biggest prisoner swap continues  [Al Jazeera +2 more, Wed 23:59]
+    - Canada spy chief says Iran probably behind attacks on synagogues and US consulate  [The Guardian +1 more, Thu 02:28]
+    - Macron rebukes Trump over his Ukraine remarks as Zelenskyy seeks missile defense help in Paris  [PBS +1 more, Wed 22:17]
+    - Israel PM condemns 'racist' attacks on Arabs at anti-government protest  [BBC +1 more, Wed 21:32]
+    - US Sentinel nuclear missile programme delayed by 5 years, cost tops $185 bn  [Business Standard, Thu 08:47]
+    - Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong  [Bloomberg.com, Wed 22:56]
+  India:
+    - Short-selling and collateral norms - How Sebi is rewriting market rules to attract foreign investors  [The Economic Times +3 more, Wed 21:57]
+    - Rupee set to retreat on Fed-driven dollar rally, higher oil  [Reuters, Thu 08:16]
+    - Sebi bars market intermediaries from sharing IPO grey market premiums  [The Economic Times +1 more, Thu 06:54]
+    - Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint, Thu 06:50]
+    - Crude oil hits 4-month low despite West Asia tensions: What falling prices mean for India’s economy, inflation and rupee  [Livemint, Thu 00:19]
+  Global:
+    - AI chip stocks lead biggest Wall Street rally in weeks  [Ticker News +4 more, Thu 07:43]
+    - Dollar holds near 21-month high as focus turns to ECB, BoE meetings  [Reuters +1 more, Thu 07:35]
+    - Stocks rally ahead on cues from Wall Street, central banks loom  [Reuters +2 more, Thu 07:27]
+    - Asian Markets Today: Kospi Jumps 2%, Nikkei Gains 1.5% As Wall Street Rebound Sparks Semiconductor Rally  [NDTV Profit +1 more, Thu 06:37]
+
+8. ECONOMIC DATA  ->  NEUTRAL for India
+  Reason: no clear surprise (1 hot / 0 cool headlines)
+  Released since yesterday (biggest first):
+    - Retail sales flat but core spending stronger than expected  [The Real Economy Blog +1 more, Wed 20:40]
+    - Eurozone posts $19.6B goods trade deficit in October  [Anadolu Ajansı +4 more, Wed 18:26]
+    - CPI(ML) asks RJD to clarify stand on cross-voting  [The Hindu +2 more, Wed 19:51]
+    - U.S. retail sales unchanged in November amid lower gasoline costs  [Investing.com +2 more, Wed 22:38]
+    - BoE Rate Decision: UK Inflation, Wages & Rate Outlook  [www.equiti.com +2 more, Wed 20:12]
+  Due today / coming up:
+    - S&P500 Forecast: SPX slips ahead of the FOMC rate decision & Nvidia filing deadline  [FOREX.com, Thu 03:17]

@@ -1,0 +1,191 @@
+MARKET DAY REPORT -- Thursday 17 Dec 2026
+Generated 17:00
+======================================================================
+
+WHAT MOVED THE MARKET TODAY
+- Nifty fell 0.03% to 25,660.25.
+- News: 459 headlines, 101 positive / 79 negative (net +40). Tone leans positive.
+- Most-covered themes: Global markets / Fed (72), Market wrap (66), Crude / commodities / rupee (66).
+- Brent (BZ=F, Yahoo) 86.33 (+0.17%) -- move too small to read anything into.
+- (Keyword summary. Add ANTHROPIC_API_KEY to .env for a written explanation of why the market moved.)
+
+======================================================================
+
+1. MARKET CLOSE
+  NIFTY 50                        25,660.25   -0.03%
+  SENSEX                          83,586.55   +0.06%
+  BANK NIFTY                      63,579.75   +0.52%
+  INDIA VIX                           14.16   -2.86%
+  Sectors (best to worst):
+    Pharma                        31,231.50   +1.37%
+    Energy                        36,451.70   +0.78%
+    PSU Bank                       9,284.55   +0.58%
+    FMCG                          48,883.05   +0.35%
+    Infra                          9,336.25   +0.23%
+    Fin Services                  28,552.80   -0.06%
+    Realty                           947.05   -0.28%
+    Auto                          28,436.25   -0.36%
+    Metal                         11,590.85   -0.48%
+    IT                            32,258.30   -2.10%
+
+2. NIFTY 50 MOVERS
+  Breadth: 19 up / 31 down of 50
+  Top gainers:
+    TRENT                          3,221.00   +2.08%
+    ITC                              304.40   +1.91%
+    MAXHEALTH                      1,127.00   +1.85%
+    DRREDDY                        1,395.10   +1.76%
+    ICICIBANK                      1,659.50   +1.60%
+  Top losers:
+    INFY                           1,095.20   -2.89%
+    TCS                            2,495.00   -2.62%
+    BSE                            3,953.00   -2.11%
+    HCLTECH                        1,433.50   -1.95%
+    SHRIRAMFIN                       871.60   -1.84%
+
+  Nifty 50 stocks in the news (16 of 50):  tone = headline wording, move = what the stock actually did
+    INFY          -2.89%  BEARISH  5 headline(s)
+        Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off
+    TCS           -2.62%  BEARISH  5 headline(s)
+        Why Are IT Stocks Falling? Infosys, TCS and LTM Slide as Nifty IT Loses Over 8% in Six Sessions
+    TRENT         +2.08%  BULLISH  4 headline(s)
+        Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%
+    SBIN          +0.82%  BULLISH  3 headline(s)
+        SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say
+    HDFCBANK      -0.17%  NEUTRAL  3 headline(s)
+        BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers
+    RELIANCE      +0.32%  BEARISH  2 headline(s)  <- moved against the news
+        Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?
+    AXISBANK      -0.72%  BEARISH  2 headline(s)
+        Axis Bank: Rupee to 100 by 2027, RBI Rate Hike in FY28
+    INDIGO        -1.55%  BEARISH  2 headline(s)
+        IndiGo Shares Fall 2% to Emerge as Top Nifty Loser Amid Rising Crude Oil Prices and Recent Flight Disruptions
+    ITC           +1.91%  NEUTRAL  2 headline(s)
+        BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers
+    NESTLEIND     -0.99%  NEUTRAL  2 headline(s)
+        Nestle India among 5 stocks showing RSI Trending Up
+    SHRIRAMFIN    -1.84%  NEUTRAL  2 headline(s)
+        Sensex rejig: Shriram Finance may see inflows worth Rs 1,900 crore after replacing Trent. What should inve
+    TMPV          -1.34%  NEUTRAL  2 headline(s)
+        Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's r
+    HCLTECH       -1.95%  BEARISH  1 headline(s)
+        Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off
+    LT            +0.00%  BEARISH  1 headline(s)
+        L&T Chairman Emeritus AM Naik Dies At 84; PM Modi Calls Him 'Stalwart Of Indian Industry'
+    TATASTEEL     -0.09%  NEUTRAL  1 headline(s)
+        Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's r
+    ... and 1 more (all in nifty50_daily_log.csv)
+
+3. GLOBAL & MACRO
+  S&P 500 (last US session)        6,974.08   +1.17%
+  Nasdaq                          23,448.50   +1.48%
+  Dow Jones                       47,916.42   +0.43%
+  Nikkei                          59,765.96   +2.99%
+  Hang Seng                       21,872.67   -0.38%
+  FTSE 100                        10,532.90   +0.35%
+  DAX                             25,077.20   +1.02%
+  Brent crude ($)                     86.33   +0.17%
+  Gold ($)                         3,693.10   +1.49%
+  USD-INR                             92.09   +0.09%
+  Dollar index                       106.26   -0.34%
+  US 10y yield                        4.89%     +5 bp
+
+4. FII / DII (cash market, provisional, Rs crore)
+  FII: net BUY 1,984 cr  (16-Dec-2026)
+  DII: net SELL 426 cr  (16-Dec-2026)
+  (these look like the previous session's figures -- today's usually come out in the evening)
+
+5. NEWS (459 stories from 11 feeds, since Wed 16 Dec 17:00)
+
+  IPOS / LISTINGS (19)
+        16:19  Atomberg IPO allotment status check online by PAN number on NSE, BSE,  MUFG Intime website; massive 132 times subscribed  [LiveMint Markets]
+  +     11:10  NSE extends rally to 8th straight day; hits new high, up 45% from IPO price  [Business Standard +1 more]
+    Wed 19:40  Sebi bars market entities from associating with IPO grey market platforms  [Business Standard Markets +6 more]
+    Wed 22:54  Sebi updates gold receipt norms; Svatantra Microfin IPO subscribed 37%  [Business Standard Markets +2 more]
+        14:39  Carlsberg India IPO: what’s actually brewing for investors  [LiveMint Markets]
+        13:40  Carlsberg India IPO Review: Should you apply or avoid? Price band, bidding open close dates, minimum investment and more  [LiveMint Markets]
+        12:58  Know why SEBI asked stock exchanges, intermediaries to stop sharing IPO grey market premiums  [The Statesman +1 more]
+        12:53  SEBI Cracks Down on IPO Grey Market Premium Publicity, Tells Intermediaries Not to Publish GMP Figures  [Moneylife +1 more]
+           ... and 11 more
+
+  RBI / SEBI / POLICY (60)
+        16:52  UPI alerts, RBI rules, credit card updates and ITR fees: 10 money changes to take effect in Jan 2027 - CNBC TV18  [LinkedIn +1 more]
+        15:50  RBI approves Ajay Kanwal's reappointment as Jana SFB chief for 3 years  [Business Standard +3 more]
+  -     14:21  Sebi issues warning to PNB's former CFO over trading norms violations  [Business Standard Markets +3 more]
+        11:50  SEBI, exchanges tighten noose on shell-like listed firms, lay down trading suspension norms  [Moneycontrol.com +3 more]
+        11:24  India's FY28 growth pegged at 7.2%; RBI may raise rates by up to 50 bps: Axis Bank  [The Economic Times]
+        05:50  RBI’s new bond route may reduce banks’ reliance on CDs, raise NBFC borrowing costs  [Livemint]
+  -     16:29  Axis Bank: Rupee to 100 by 2027, RBI Rate Hike in FY28  [Rediff MoneyWiz]
+        13:22  Govt buys back Rs 1.25 lakh cr of G-sec maturing in FY28 from RBI  [cfo.economictimes.indiatimes.com]
+           ... and 52 more
+
+  FII / DII FLOWS (6)
+  +     16:48  Sensex rejig: Shriram Finance may see inflows worth Rs 1,900 crore after replacing Trent. What should inve  [The Economic Times]
+  -     14:46  India's bank cash deficit hits near 2-year high on advance tax outflows  [Reuters +1 more]
+  -     15:25  Indian banks face worst cash crunch in 21 months on tax outflows  [The Economic Times]
+  + Wed 19:33  FII continue buying, Rs 1,984 crore inflow on Dec 16, DIIs sell Rs 426 cr  [The Financial Express]
+        02:40  FPIs infuse ₹16,743 crore into Indian equities in December so far  [News On AIR]
+  -     15:13  Banking system liquidity deficit hits 21-month high at Rs 2.85 lakh crore; GST outflows may push it...  [Moneycontrol.com]
+
+  RESULTS / EARNINGS (37)
+        08:26  India tech stocks’ lead over Asian peers faces Accenture earnings test  [ET Markets +2 more]
+        10:54  Citi sees Nifty at 30,000 if earnings growth, oil prices and global factors support markets  [CNBC TV18]
+        10:28  India markets outlook 2027: Citi expects 16% Nifty earnings growth, flags global risks  [CNBC TV18]
+  -     09:59  IT stocks fall for 6th straight day ahead of Accenture earnings, NIFTY IT down 5% in a week – what’s driving the selloff?  [Upstox]
+  +     16:04  US Stock Market Today: Nasdaq futures jump 2% as AI rally lifts sentiment; Nvidia gains 5%, Micron results in focus  [LiveMint Markets]
+  +     15:50  Premarket: Wall Street futures rise as chips extend rally; Micron results awaited  [The Globe and Mail]
+        11:53  Accenture Q1 results FY 2027 expectations: Why shares fell 3% ahead of earnings; revenue and things to watch  [LiveMint Markets]
+        10:47  SBI vs Bank of Maharashtra Share: Returns, P/E, ROE and Q2 Profit  [Univest +2 more]
+           ... and 29 more
+
+  GLOBAL MARKETS / FED (72)
+  -     07:37  GIFT Nifty falls 100 pts, signals weak start for Sensex, Nifty; crude oil extends gains, Asian markets...  [Moneycontrol.com +2 more]
+        16:01  India-US Deal May Increase Crude Oil and LNG Imports, Open Fuel Export Opportunities: S&P Global Energy  [KNN India +1 more]
+        14:08  Nifty 50 Live | NSE Nifty 50 Index Today - S&P CNX Nifty  [The Economic Times +1 more]
+        07:31  Gold holds steady as markets assess Fed rate outlook  [ET Markets +3 more]
+        06:50  Stock market outlook today, 17 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint]
+  +     05:44  US stocks rally, powered by tech shares  [Reuters +4 more]
+        07:00  US Fed policy shifts to affect rupee, bond market impact limited: BofA's Rahul Bajoria  [ETCFO.com]
+        04:44  Jim Cramer explains why Wall Street needs some bad news — but not too much of it  [CNBC +1 more]
+           ... and 64 more
+
+  INDIA ECONOMY / GOVT (6)
+  +     13:44  Nifty 35,000 target intact; Rohit srivastava sees budget rally, likes NBFCs, autos - CNBC TV18  [LinkedIn +1 more]
+        11:17  India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries  [ET Markets]
+    Wed 18:58  India swaps fiscal 2028-maturity bonds with central bank for longer-dated securities  [ET Markets]
+  -     12:20  Why is the Canadian Dollar rising despite soft CPI inflation data?  [FXStreet]
+  -     05:26  UK inflation disappoints; US retail sales slow and crude oil inventories decline  [www.equiti.com]
+  -     03:09  Gold Steadies as Traders Weigh Lower Oil and Sticky US Inflation  [Bloomberg.com]
+
+  CRUDE / COMMODITIES / RUPEE (66)
+  -     12:48  IndiGo Shares Fall 2% to Emerge as Top Nifty Loser Amid Rising Crude Oil Prices and Recent Flight Disruptions  [Kotak Neo +8 more]
+        11:15  Rupee falls 28 paise to 92.41 against US dollar in early trade  [ET Markets +4 more]
+  -     09:42  Sensex falls 600 pts, Nifty near 25,450: Rise in crude oil prices among key factors behind market decline  [TradingView +5 more]
+  - Wed 21:00  India's Crude Oil Imports Slump 16% to Three-Month Low  [Crude Oil Prices Today | OilPrice.com +5 more]
+        16:40  Rupee edges down, volatility expectations dampen  [ET Markets +2 more]
+  +     16:30  India-US Trade Deal Could Boost Gas Imports, but Not Crude Oil  [Industry Odisha +1 more]
+  +     11:09  India VIX Rises 1.03% to 14.71 as Sensex, Nifty Open Sharply Lower on Crude Oil Spike  [HDFC Sky +1 more]
+        08:17  Reliance, ONGC & Repsol ink pact for Venezuelan crude oil production  [The Economic Times]
+           ... and 58 more
+
+  MARKET WRAP (66)
+  +     15:47  Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?  [LiveMint Markets +1 more]
+  +     07:02  Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%  [ET Markets +1 more]
+  -     05:50  Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off  [The Economic Times]
+  +     15:09  Sensex, Nifty Stage Smart Recovery; Pharma, PSU Banks Shine, IT Drags | Market Wrap | Closing Bell  [Moneycontrol.com]
+  -     10:55  Stock Market Update 17 December 2026: Sensex Slumps Over 500 Pts; Nifty 50 Below 25,500 in Early Trading  [Kotak Neo +2 more]
+  -     09:46  Why is market falling today? Sensex drops over 500 points, Nifty below 25550. 4 key factors driving D-St losses  [The Economic Times]
+  -     09:39  BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers  [Business Today +1 more]
+  +     16:39  Sensex ends 49 points higher, Nifty slips below 25,700 amid rate concerns  [bfsi.economictimes.indiatimes.com]
+           ... and 58 more
+
+  STOCKS / SECTORS / OTHER (127)
+        09:30  Nestle India among 5 stocks showing RSI Trending Up  [ET Markets +1 more]
+        09:06  From HDFC Bank to Groww: Jefferies bets on these 10 stocks for 2027  [ET Markets +4 more]
+        03:23  JIO Finance Share Price - Live NSE: JIOFIN Stock Price & Chart  [Upstox +1 more]
+  +     13:02  Multibagger stock INOX India share price jumps 13%, hits 52-week high; will rally continue after 140% gains in 2026?  [LiveMint Markets]
+        10:09  Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years  [ET Markets +1 more]
+        09:27  Laurus Labs among 5 stocks close crossing below VWAP  [ET Markets +1 more]
+  +     08:41  Chip stocks rally | Oil gains on tanker attacks | Dollar Moves Higher | Opening Bell  [Moneycontrol.com]
+        08:35  Negative Breakout: These 6 stocks closed below their 200-DMAs  [ET Markets +1 more]
+           ... and 119 more

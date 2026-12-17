@@ -147,7 +147,9 @@ AUTO_SQUARE_OFF         = "15:15"    # close anything still open
 AUTO_OR_EXIT            = True       # exit if Nifty closes a 5-min candle back in the 09:15-09:30 range
 
 # Safety
-AUTO_DAILY_LOSS_LIMIT   = 6000.0     # close everything at -Rs 6,000 for the day
+AUTO_DAILY_LOSS_LIMIT   = 6000.0     # once CLOSED losses reach this, no new trades today;
+                                     # open trades keep their own -20% stops
+                                     # (only an open loss of 2x this closes everything)
 AUTO_SKIP_DATES         = []         # whole days off, e.g. ["2027-02-01"] (Budget), RBI days
                                      # Kill switch any time:  touch ~/Nifty/STOP_TRADING
 
@@ -155,3 +157,4 @@ AUTO_SKIP_DATES         = []         # whole days off, e.g. ["2027-02-01"] (Budg
 AUTO_ALL_MAX_TRADES     = 3
 AUTO_ALL_ENTRY_FROM     = "09:15"
 AUTO_ALL_ENTRY_UNTIL    = "15:00"
+AUTO_ALL_DAILY_LOSS_LIMIT = 18000.0  # 3 trades x 2 lots

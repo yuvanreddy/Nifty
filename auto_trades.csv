@@ -1,0 +1,2 @@
+date,time,mode,strategy,event,symbol,lot,qty,price,pnl_rs,detail
+2026-12-17,10:01:02,LOG,TREND,NO TRADE,,,,,,10:00 check: NO TREND

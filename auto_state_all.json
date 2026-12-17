@@ -1,0 +1,113 @@
+{
+  "date": "2026-12-17",
+  "phase": "DONE",
+  "side": null,
+  "positions": [
+    {
+      "symbol": "NIFTY26D2225500PE",
+      "entry": 148.45,
+      "lot_size": 65,
+      "alert": "09:16",
+      "checkpoint_done": false,
+      "lots": [
+        {
+          "n": 1,
+          "qty": 65,
+          "plan": "T1",
+          "sl_id": "PAPER1",
+          "trigger": 118.75,
+          "peak": 173.45,
+          "status": "CLOSED",
+          "exit": 134.6,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -900.2499999999997
+        },
+        {
+          "n": 2,
+          "qty": 65,
+          "plan": "TRAIL",
+          "sl_id": "PAPER2",
+          "trigger": 118.75,
+          "peak": 173.45,
+          "status": "CLOSED",
+          "exit": 134.6,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -900.2499999999997
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY26D2225800PE",
+      "entry": 322.95,
+      "lot_size": 65,
+      "alert": "09:30",
+      "checkpoint_done": false,
+      "lots": [
+        {
+          "n": 1,
+          "qty": 65,
+          "plan": "T1",
+          "sl_id": "PAPER3",
+          "trigger": 258.35,
+          "peak": 372.3,
+          "status": "CLOSED",
+          "exit": 313.2,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -633.75
+        },
+        {
+          "n": 2,
+          "qty": 65,
+          "plan": "TRAIL",
+          "sl_id": "PAPER4",
+          "trigger": 258.35,
+          "peak": 372.3,
+          "status": "CLOSED",
+          "exit": 313.2,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -633.75
+        }
+      ]
+    },
+    {
+      "symbol": "NIFTY26D2225550PE",
+      "entry": 191.6,
+      "lot_size": 65,
+      "alert": "10:01",
+      "checkpoint_done": false,
+      "lots": [
+        {
+          "n": 1,
+          "qty": 65,
+          "plan": "T1",
+          "sl_id": "PAPER5",
+          "trigger": 153.25,
+          "peak": 193.55,
+          "status": "CLOSED",
+          "exit": 158.5,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -2151.4999999999995
+        },
+        {
+          "n": 2,
+          "qty": 65,
+          "plan": "TRAIL",
+          "sl_id": "PAPER6",
+          "trigger": 153.25,
+          "peak": 193.55,
+          "status": "CLOSED",
+          "exit": 158.5,
+          "reason": "daily loss limit Rs 6,000",
+          "pnl": -2151.4999999999995
+        }
+      ]
+    }
+  ],
+  "realised": -7370.999999999998,
+  "seen": [
+    "09:16:15|NIFTY26D2225500PE",
+    "09:30:51|NIFTY26D2225800PE",
+    "10:01:05|NIFTY26D2225550PE"
+  ],
+  "or_checked": ""
+}

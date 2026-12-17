@@ -1493,3 +1493,65 @@ Sharp fall in gold prices
 2026-12-16,NIFTY 50 (no sector index),-1.02,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4734.0,-1.06,-0.04,-0.04,0,,,
 2026-12-16,NIFTY 50 (no sector index),-1.02,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2583.3,-1.07,-0.05,-0.05,0,,,
 2026-12-16,NIFTY 50 (no sector index),-1.02,STOCK,TRENT,Trent Ltd.,Consumer Services,3155.3,-1.53,-0.51,-0.51,0,,,
+2026-12-17,NIFTY 50,-0.03,INDEX,NIFTY 50,NIFTY 50,,25660.25,-0.03,,,,,,
+2026-12-17,SENSEX,0.06,INDEX,SENSEX,SENSEX,,83586.55,0.06,,,,,,
+2026-12-17,BANK NIFTY,0.52,INDEX,BANK NIFTY,BANK NIFTY,,63579.75,0.52,,,,,,
+2026-12-17,INDIA VIX,-2.86,INDEX,INDIA VIX,INDIA VIX,,14.16,-2.86,,,,,,
+2026-12-17,Auto,-0.36,INDEX,Auto,Nifty Auto index,,28436.25,-0.36,,,,,,
+2026-12-17,Auto,-0.36,STOCK,M&M,Mahindra & Mahindra Ltd.,Automobile and Auto Components,3492.4,0.09,0.45,0.12,0,,,
+2026-12-17,Auto,-0.36,STOCK,MARUTI,Maruti Suzuki India Ltd.,Automobile and Auto Components,13507.0,-0.68,-0.32,-0.65,0,,,
+2026-12-17,Auto,-0.36,STOCK,EICHERMOT,Eicher Motors Ltd.,Automobile and Auto Components,8356.0,-0.88,-0.52,-0.85,0,,,
+2026-12-17,Auto,-0.36,STOCK,TMPV,Tata Motors Passenger Vehicles Ltd.,Automobile and Auto Components,254.0,-1.34,-0.98,-1.31,2,NEUTRAL,0,Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?
+2026-12-17,Auto,-0.36,STOCK,BAJAJ-AUTO,Bajaj Auto Ltd.,Automobile and Auto Components,10311.0,-1.61,-1.25,-1.58,0,,,
+2026-12-17,BANK NIFTY,0.52,STOCK,ICICIBANK,ICICI Bank Ltd.,Financial Services,1659.5,1.6,1.08,1.63,0,,,
+2026-12-17,BANK NIFTY,0.52,STOCK,SBIN,State Bank of India,Financial Services,1082.8,0.82,0.3,0.85,3,BULLISH,1,"SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say"
+2026-12-17,BANK NIFTY,0.52,STOCK,KOTAKBANK,Kotak Mahindra Bank Ltd.,Financial Services,518.9,0.37,-0.15,0.4,0,,,
+2026-12-17,BANK NIFTY,0.52,STOCK,HDFCBANK,HDFC Bank Ltd.,Financial Services,877.5,-0.17,-0.69,-0.14,3,NEUTRAL,0,"BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers"
+2026-12-17,BANK NIFTY,0.52,STOCK,AXISBANK,Axis Bank Ltd.,Financial Services,1429.7,-0.72,-1.24,-0.69,2,BEARISH,-1,"Axis Bank: Rupee to 100 by 2027, RBI Rate Hike in FY28"
+2026-12-17,Energy,0.78,INDEX,Energy,Nifty Energy index,,36451.7,0.78,,,,,,
+2026-12-17,Energy,0.78,STOCK,COALINDIA,Coal India Ltd.,Oil Gas & Consumable Fuels,387.3,1.33,0.55,1.36,0,,,
+2026-12-17,Energy,0.78,STOCK,POWERGRID,Power Grid Corporation of India Ltd.,Power,267.05,1.1,0.32,1.13,0,,,
+2026-12-17,Energy,0.78,STOCK,ONGC,Oil & Natural Gas Corporation Ltd.,Oil Gas & Consumable Fuels,215.5,0.46,-0.32,0.49,0,,,
+2026-12-17,Energy,0.78,STOCK,RELIANCE,Reliance Industries Ltd.,Oil Gas & Consumable Fuels,1244.0,0.32,-0.46,0.35,2,BEARISH,-2,Reliance Industries stock falls 10% in a month; Will Venezuela oil deal revive investor interest? Buy?
+2026-12-17,Energy,0.78,STOCK,NTPC,NTPC Ltd.,Power,318.0,-0.19,-0.97,-0.16,0,,,
+2026-12-17,FMCG,0.35,INDEX,FMCG,Nifty FMCG index,,48883.05,0.35,,,,,,
+2026-12-17,FMCG,0.35,STOCK,ITC,ITC Ltd.,Fast Moving Consumer Goods,304.4,1.91,1.56,1.94,2,NEUTRAL,0,"BT Opening Bell: Sensex falls 300 pts, Nifty below 25,547; IndiGo, HDFC Bank, ITC top losers"
+2026-12-17,FMCG,0.35,STOCK,TATACONSUM,Tata Consumer Products Ltd.,Fast Moving Consumer Goods,1149.0,-0.34,-0.69,-0.31,0,,,
+2026-12-17,FMCG,0.35,STOCK,HINDUNILVR,Hindustan Unilever Ltd.,Fast Moving Consumer Goods,2167.0,-0.37,-0.72,-0.34,0,,,
+2026-12-17,FMCG,0.35,STOCK,NESTLEIND,Nestle India Ltd.,Fast Moving Consumer Goods,1302.0,-0.99,-1.34,-0.96,2,NEUTRAL,0,Nestle India among 5 stocks showing RSI Trending Up
+2026-12-17,Fin Services,-0.06,INDEX,Fin Services,Nifty Fin Services index,,28552.8,-0.06,,,,,,
+2026-12-17,Fin Services,-0.06,STOCK,SBILIFE,SBI Life Insurance Company Ltd.,Financial Services,1812.5,0.47,0.53,0.5,0,,,
+2026-12-17,Fin Services,-0.06,STOCK,JIOFIN,Jio Financial Services Ltd.,Financial Services,211.2,0.31,0.37,0.34,0,,,
+2026-12-17,Fin Services,-0.06,STOCK,BAJFINANCE,Bajaj Finance Ltd.,Financial Services,1072.6,-0.61,-0.55,-0.58,0,,,
+2026-12-17,Fin Services,-0.06,STOCK,BAJAJFINSV,Bajaj Finserv Ltd.,Financial Services,1855.0,-0.93,-0.87,-0.9,0,,,
+2026-12-17,Fin Services,-0.06,STOCK,HDFCLIFE,HDFC Life Insurance Company Ltd.,Financial Services,604.0,-1.41,-1.35,-1.38,0,,,
+2026-12-17,Fin Services,-0.06,STOCK,SHRIRAMFIN,Shriram Finance Ltd.,Financial Services,871.6,-1.84,-1.78,-1.81,2,NEUTRAL,0,"Sensex rejig: Shriram Finance may see inflows worth Rs 1,900 crore after replacing Trent. What should inve"
+2026-12-17,Fin Services,-0.06,STOCK,BSE,BSE Ltd.,Financial Services,3953.0,-2.11,-2.05,-2.08,0,,,
+2026-12-17,IT,-2.1,INDEX,IT,Nifty IT index,,32258.3,-2.1,,,,,,
+2026-12-17,IT,-2.1,STOCK,TECHM,Tech Mahindra Ltd.,Information Technology,931.5,-1.43,0.67,-1.4,0,,,
+2026-12-17,IT,-2.1,STOCK,HCLTECH,HCL Technologies Ltd.,Information Technology,1433.5,-1.95,0.15,-1.92,1,BEARISH,-3,"Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off"
+2026-12-17,IT,-2.1,STOCK,TCS,Tata Consultancy Services Ltd.,Information Technology,2495.0,-2.62,-0.52,-2.59,5,BEARISH,-1,"Why Are IT Stocks Falling? Infosys, TCS and LTM Slide as Nifty IT Loses Over 8% in Six Sessions"
+2026-12-17,IT,-2.1,STOCK,INFY,Infosys Ltd.,Information Technology,1095.2,-2.89,-0.79,-2.86,5,BEARISH,-4,"Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off"
+2026-12-17,Infra,0.23,INDEX,Infra,Nifty Infra index,,9336.25,0.23,,,,,,
+2026-12-17,Infra,0.23,STOCK,BHARTIARTL,Bharti Airtel Ltd.,Telecommunication,2038.0,0.85,0.62,0.88,0,,,
+2026-12-17,Infra,0.23,STOCK,ULTRACEMCO,UltraTech Cement Ltd.,Construction Materials,12050.0,0.5,0.27,0.53,0,,,
+2026-12-17,Infra,0.23,STOCK,LT,Larsen & Toubro Ltd.,Construction,4290.0,0.0,-0.23,0.03,1,BEARISH,-1,L&T Chairman Emeritus AM Naik Dies At 84; PM Modi Calls Him 'Stalwart Of Indian Industry'
+2026-12-17,Infra,0.23,STOCK,BEL,Bharat Electronics Ltd.,Capital Goods,423.0,-0.05,-0.28,-0.02,0,,,
+2026-12-17,Infra,0.23,STOCK,GRASIM,Grasim Industries Ltd.,Construction Materials,3107.8,-0.93,-1.16,-0.9,0,,,
+2026-12-17,Metal,-0.48,INDEX,Metal,Nifty Metal index,,11590.85,-0.48,,,,,,
+2026-12-17,Metal,-0.48,STOCK,JSWSTEEL,JSW Steel Ltd.,Metals & Mining,1312.4,-0.01,0.47,0.02,0,,,
+2026-12-17,Metal,-0.48,STOCK,TATASTEEL,Tata Steel Ltd.,Metals & Mining,162.11,-0.09,0.39,-0.06,1,NEUTRAL,0,Willing to pick a Tata Group stock? Tata Motors vs Tata Steel: Which stock to buy amid Indian stock market's rebound?
+2026-12-17,Metal,-0.48,STOCK,ADANIENT,Adani Enterprises Ltd.,Metals & Mining,2401.7,-0.92,-0.44,-0.89,0,,,
+2026-12-17,Metal,-0.48,STOCK,HINDALCO,Hindalco Industries Ltd.,Metals & Mining,914.15,-1.17,-0.69,-1.14,0,,,
+2026-12-17,Pharma,1.37,INDEX,Pharma,Nifty Pharma index,,31231.5,1.37,,,,,,
+2026-12-17,Pharma,1.37,STOCK,MAXHEALTH,Max Healthcare Institute Ltd.,Healthcare,1127.0,1.85,0.48,1.88,0,,,
+2026-12-17,Pharma,1.37,STOCK,DRREDDY,Dr. Reddy's Laboratories Ltd.,Healthcare,1395.1,1.76,0.39,1.79,0,,,
+2026-12-17,Pharma,1.37,STOCK,CIPLA,Cipla Ltd.,Healthcare,1520.5,0.8,-0.57,0.83,0,,,
+2026-12-17,Pharma,1.37,STOCK,APOLLOHOSP,Apollo Hospitals Enterprise Ltd.,Healthcare,9575.5,0.1,-1.27,0.13,0,,,
+2026-12-17,Pharma,1.37,STOCK,SUNPHARMA,Sun Pharmaceutical Industries Ltd.,Healthcare,2075.0,-0.45,-1.82,-0.42,0,,,
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,TRENT,Trent Ltd.,Consumer Services,3221.0,2.08,2.11,2.11,4,BULLISH,1,"Stock Market Highlights: Sensex ends 49 pts higher post CAS, Nifty near 25,650; Trent rises 2%, BSE drops 2%"
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,ETERNAL,Eternal Ltd.,Consumer Services,412.35,1.33,1.36,1.36,0,,,
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,ADANIPORTS,Adani Ports and Special Economic Zone Ltd.,Services,1832.2,-0.27,-0.24,-0.24,0,,,
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,TITAN,Titan Company Ltd.,Consumer Durables,4694.6,-0.83,-0.8,-0.8,1,NEUTRAL,0,Titan Company Share Price
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,ASIANPAINT,Asian Paints Ltd.,Consumer Durables,2559.4,-0.93,-0.9,-0.9,0,,,
+2026-12-17,NIFTY 50 (no sector index),-0.03,STOCK,INDIGO,InterGlobe Aviation Ltd.,Services,5710.0,-1.55,-1.52,-1.52,2,BEARISH,-1,IndiGo Shares Fall 2% to Emerge as Top Nifty Loser Amid Rising Crude Oil Prices and Recent Flight Disruptions

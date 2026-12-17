@@ -29,7 +29,8 @@ THE RULES (all in volume_config.py, defaults shown in CONFIG below)
   7. 11:00 checkpoint: a lot in profit gets its stop moved up to the entry price;
      a lot in loss is closed.
   8. 15:15: anything still open is closed.
-  9. Daily loss limit: if today's P&L reaches -Rs 6,000, close everything.
+  9. Daily loss limit: once CLOSED losses reach Rs 6,000, no new trades that day
+     (open trades keep their own stops; only an open loss of 2x the limit closes them).
  10. Kill switch: create a file named STOP_TRADING in this folder and the bot
      closes its positions and stops (touch STOP_TRADING).
      AUTO_SKIP_DATES skips whole days (RBI policy, Budget...).
@@ -94,6 +95,7 @@ STRATEGY             = C("AUTO_STRATEGY", "TREND")   # "TREND" or "ALL" (test)
 ALL_MAX_TRADES       = C("AUTO_ALL_MAX_TRADES", 3)
 ALL_ENTRY_FROM       = C("AUTO_ALL_ENTRY_FROM", "09:15")
 ALL_ENTRY_UNTIL      = C("AUTO_ALL_ENTRY_UNTIL", "15:00")
+ALL_DAILY_LOSS_LIMIT = C("AUTO_ALL_DAILY_LOSS_LIMIT", 18000.0)  # 3 trades x 2 lots: let each run its own exits
 
 TREND_LOG = FOLDER / "trend_log.csv"
 EVENT_LOG = FOLDER / "auto_trades.csv"       # renamed per strategy in main()
@@ -386,6 +388,18 @@ class Trader:
                     log("ERROR", pos["symbol"], lot["n"], detail=f"exit failed: {e}")
                     mail("EXIT FAILED -- check Kite now", f"{pos['symbol']} lot {lot['n']}: {e}")
 
+    def loss_limit(self):
+        return ALL_DAILY_LOSS_LIMIT if STRATEGY == "ALL" else DAILY_LOSS_LIMIT
+
+    def limit_hit(self):
+        if self.s["realised"] <= -self.loss_limit():
+            if not self.s.get("limit_logged"):
+                self.s["limit_logged"] = True
+                log("LIMIT", detail=f"closed losses Rs {-self.s['realised']:.0f} reached the daily "
+                                    f"limit -- no new trades today")
+            return True
+        return False
+
     # ---- the 10:00 trend signal (TREND strategy) -------------------
     def get_trend(self):
         while now().time() <= hm(TREND_WAIT_UNTIL):
@@ -449,7 +463,7 @@ class Trader:
             return
         need = self.b.ltp(sym) * qty * 1.05
         if self.b.funds() < need:
-            log("SKIP", sym, detail=f"not enough funds for Rs {need:,.0f}")
+            log("SKIP", sym, detail=f"not enough funds for Rs {need:.0f}")
             return
         filled, avg = self.b.buy(sym, qty)
         if filled <= 0:
@@ -459,7 +473,7 @@ class Trader:
         pos = {"symbol": sym, "entry": avg, "lot_size": lot_size, "alert": alert_time,
                "checkpoint_done": False, "lots": []}
         self.s["positions"].append(pos)
-        log("ENTRY", sym, "", filled, avg, detail=f"alert {alert_time}, {lots} lot(s)")
+        log("ENTRY", sym, "", filled, avg, detail=f"alert {alert_time}; {lots} lot(s)")
         for n in range(1, lots + 1):
             plan = "TRAIL" if (lots > 1 and n > 1) else "T1"
             trig = avg * (1 - SL_PCT / 100)
@@ -533,8 +547,11 @@ class Trader:
         if t >= hm(SQUARE_OFF):
             self.close_all(f"{SQUARE_OFF} square-off")
             return
-        if self.s["realised"] + self.unrealised(prices) <= -DAILY_LOSS_LIMIT:
-            self.close_all(f"daily loss limit Rs {DAILY_LOSS_LIMIT:,.0f}")
+        # Daily loss limit: closed (realised) losses stop NEW entries; open trades keep
+        # their own stops. Only a crash-style drop of 2x the limit closes open trades.
+        limit = self.loss_limit()
+        if self.s["realised"] + self.unrealised(prices) <= -2 * limit:
+            self.close_all(f"emergency: open loss beyond 2x the daily limit (Rs {2 * limit:.0f})")
             return
         if STRATEGY == "TREND":
             try:
@@ -596,7 +613,7 @@ class Trader:
                 log("TREND", detail=f"{trend['signal']} -- waiting for a "
                                     f"{'CE' if trend['signal'] == 'UP' else 'PE'} alert until {ENTRY_UNTIL}")
         elif self.s["phase"] == "START":
-            log("START", detail=f"test: every alert {ALL_ENTRY_FROM}-{ALL_ENTRY_UNTIL}, "
+            log("START", detail=f"test: every alert {ALL_ENTRY_FROM}-{ALL_ENTRY_UNTIL}; "
                                 f"up to {ALL_MAX_TRADES} trades")
         self.s["phase"] = "RUNNING"
         self.save()
@@ -604,7 +621,8 @@ class Trader:
         while True:
             t = now().time()
             accepting = (t <= hm(self.entry_until) and t < hm(SQUARE_OFF)
-                         and len(self.s["positions"]) < self.max_trades and not KILL_FILE.exists())
+                         and len(self.s["positions"]) < self.max_trades and not KILL_FILE.exists()
+                         and not self.limit_hit())
             if accepting:
                 try:
                     self.try_entry()
