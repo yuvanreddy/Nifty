@@ -1,0 +1,105 @@
+PRE-MARKET REPORT -- Friday 18 Dec 2026
+Generated 08:55  |  overnight window since Thu 15:30
+======================================================================
+FINAL VIEW FOR TODAY
+- Opening call (GIFT Nifty): UP, gap of roughly +1 to +399 pts  [GIFT direction right 17 of 25 days]
+- Day bias from the other cues: +2.5 (leans UP; GIFT left out, rupee counts half)
+- Combined score +3 (8 sections, each -1 / 0 / +1)
+- Outlook: POSITIVE -- most overnight cues favour a higher opening
+- Supporting: US MARKETS, CRUDE OIL, GIFT NIFTY, INDIAN ADRs (US session), ECONOMIC DATA
+- Against: BOND YIELDS, RUPEE vs DOLLAR
+- Gap history: of 20 gap days, 9 reversed by the close and 11 carried on -- no edge either way yet, so follow the bot's direction after the open rather than the gap.
+
+======================================================================
+
+1. US MARKETS  ->  BULLISH for India
+  Reason: US closed higher (avg +3.18%); futures are up +0.43% now
+  S&P 500                      7,196.60   +3.19%
+  Nasdaq                      24,420.18   +4.14%
+  Dow Jones                   48,973.79   +2.21%
+  S&P futures (now)            7,228.50   +0.45%
+  Nasdaq futures (now)        27,432.75   +0.17%
+  Dow futures (now)           49,296.00   +0.67%
+  Asia this morning:
+    Nikkei                    60,352.19   +0.98%
+    Kospi                      5,170.29   +0.32%
+    Hang Seng                 22,076.45   +0.93%
+  Headlines:
+    - GIFT Nifty inches up, signals mildly positive start for Sensex, Nifty; Nasdaq soars, crude oil remains...  [Moneycontrol.com, Fri 08:06]
+    - Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus  [Kotak Neo, Fri 08:12]
+    - Stocks surge, Nasdaq leaps more than 4% as tech powers rally  [Reuters, Fri 05:47]
+
+2. CRUDE OIL  ->  BULLISH for India
+  Reason: Brent -2.40% to $88 -- lower import bill; helps OMCs, paints, aviation, rupee
+  Brent                           87.51 $   -2.40%
+  WTI                             80.67 $   -1.03%
+  Headlines:
+    - GIFT Nifty inches up, signals mildly positive start for Sensex, Nifty; Nasdaq soars, crude oil remains...  [Moneycontrol.com, Fri 08:06]
+    - Indian shares likely to open higher; elevated crude prices to weigh  [bfsi.economictimes.indiatimes.com, Fri 08:39]
+    - Crude Oil Prices Rise in Middle East, 17 Dec 2026  [CMB News +4 more, Fri 04:53]
+
+3. BOND YIELDS  ->  BEARISH for India
+  Reason: US 10y at 4.97% (+8 bp) -- rising yields pull foreign money from emerging markets like India
+  US 10y yield                    4.97%     +8 bp
+  US 30y yield                    5.36%     +6 bp
+  US 5y yield                     4.80%     +8 bp
+
+4. RUPEE vs DOLLAR  ->  BEARISH for India
+  Reason: USD-INR 92.28 (+0.20%) -- rupee weakening, a sign of outflows / dollar demand; dollar index -0.10%
+  USD-INR                         92.28   +0.20%
+  Dollar index                   105.95   -0.10%
+  Headlines:
+    - Rupee falls 14 paise against US dollar  [The Shillong Times +17 more, Fri 07:11]
+    - Rupee may weaken to 100 per dollar by December 2027: Axis Bank report  [Business Standard +1 more, Thu 19:39]
+    - Axis Bank Sees Rupee At 100 In 2027. Here's How Much More You'll Pay For Studies, Trips And US Stocks  [NDTV Profit, Thu 17:27]
+
+5. GIFT NIFTY  ->  BULLISH for India
+  Reason: GIFT Nifty +62 pts vs Nifty's close -> gap-up opening indicated
+  GIFT Nifty yesterday close      25,808.00
+  GIFT Nifty now                  25,722.00  -0.33%
+  Nifty 50 yesterday close        25,660.25
+  Points to Nifty close                 +62  (GIFT usually trades at a small premium, so read a gap of +/-40 pts as roughly flat)
+  (source: Kite (NSE IX))
+  Headlines:
+    - Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint +1 more, Fri 06:36]
+    - Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus  [Kotak Neo +2 more, Fri 08:12]
+    - GIFT Nifty inches up, signals mildly positive start for Sensex, Nifty; Nasdaq soars, crude oil remains...  [Moneycontrol.com, Fri 08:06]
+
+6. INDIAN ADRs (US session)  ->  BULLISH for India
+  Reason: ADRs averaged +1.26% in the US session; best MakeMyTrip +2.1%, worst Infosys ADR +0.3% -- hints at how IT and private banks may open
+  Infosys ADR                     11.93 $   +0.34%
+  Wipro ADR                        2.07 $   +0.98%
+  HDFC Bank ADR                   28.70 $   +0.77%
+  ICICI Bank ADR                  37.09 $   +1.81%
+  Dr Reddy's ADR                  15.16 $   +1.54%
+  MakeMyTrip                      56.41 $   +2.12%
+
+7. WAR UPDATES & NEWS  ->  NEUTRAL for India
+  Reason: no clear escalation or de-escalation (13 tense / 10 calming headlines)
+  War / geopolitics (most widely reported first):
+    - Oil Surges as Iran Intensifies Attacks  [Rigzone +4 more, Fri 03:43]
+    - Iran attacks most tankers in single day since start of war  [Al Jazeera +1 more, Fri 01:18]
+    - Ukraine: President Zelenskyy says he wants peace and that US President is Trump taking 'Russia's side'  [DW.com +1 more, Fri 01:07]
+    - Britain's Miliband to visit Berlin for Iran talks  [Reuters, Fri 06:36]
+    - Oil prices settle up 4% as Middle East tanker attacks fan supply concerns  [Reuters, Fri 01:31]
+    - Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm  [Reuters, Thu 22:55]
+    - Envoys call on Israel to withdraw from Syria, UN-maintained buffer zone after deadly strike  [Reuters, Thu 22:30]
+  India:
+    - Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint +1 more, Fri 06:36]
+    - Oil surge, AI trade rally cloud rupee outlook  [Reuters, Fri 07:46]
+    - Stock Market Today: Gift Nifty, Chip Stocks Rally To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On December 18  [NDTV Profit, Fri 07:06]
+    - GST tweaks, anti-doping act among 6 bills listed for Parliament winter session | India News  [Hindustan Times +6 more, Fri 06:55]
+    - TMPV Share Price, TMPV Stock Price, Tata Motors Passenger Vehicles Ltd. Stock Price, Share Price, Live BSE/NSE, Tata Motors Passenger Vehicles Ltd. Bids Offers. Buy/Sell Tata Motors Passenger Vehicles Ltd. news & tips, & F&O Quotes, NSE/BSE Forecas  [Moneycontrol.com +1 more, Fri 02:19]
+  Global:
+    - nothing notable
+
+8. ECONOMIC DATA  ->  BULLISH for India
+  Reason: 3 headlines say data came in COOLER than expected -- eases rate fears, supportive for India
+  Released since yesterday (biggest first):
+    - Jobless Claims Decreased More Than Expected  [TradingView +2 more, Thu 20:41]
+    - Global food prices ease, still Indian households face inflation  [The New Indian Express, Fri 07:38]
+    - Wholesale inflation eases to 11.92% in November from 12.29% in October  [DD India, Thu 17:50]
+    - Bank of England (BoE) interest rate decision: Bank Rate held at 4%  [Beinsure +11 more, Thu 23:13]
+    - U.S. Jobless Claims Drop  [WSJ +7 more, Thu 19:47]
+  Due today / coming up:
+    - nothing flagged in the news

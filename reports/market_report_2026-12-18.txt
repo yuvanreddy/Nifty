@@ -1,0 +1,197 @@
+MARKET DAY REPORT -- Friday 18 Dec 2026
+Generated 17:00
+======================================================================
+
+WHAT MOVED THE MARKET TODAY
+- Nifty gained 0.27% to 25,728.55.
+- News: 512 headlines, 115 positive / 88 negative (net +77). Tone leans positive.
+- Most-covered themes: Global markets / Fed (76), Crude / commodities / rupee (65), RBI / SEBI / policy (59).
+- Brent (BZ=F, Yahoo) 86.9 (-3.08%) -- crude falling, a tailwind for Indian equities.
+- (Keyword summary. Add ANTHROPIC_API_KEY to .env for a written explanation of why the market moved.)
+
+======================================================================
+
+1. MARKET CLOSE
+  NIFTY 50                        25,728.55   +0.27%
+  SENSEX                          83,912.12   +0.39%
+  BANK NIFTY                      63,909.60   +0.52%
+  INDIA VIX                           13.39   -5.42%
+  Sectors (best to worst):
+    PSU Bank                       9,575.10   +3.13%
+    Pharma                        31,693.90   +1.48%
+    IT                            32,692.70   +1.35%
+    Fin Services                  28,707.20   +0.54%
+    FMCG                          49,103.90   +0.45%
+    Metal                         11,638.20   +0.41%
+    Energy                        36,566.40   +0.31%
+    Auto                          28,396.55   -0.14%
+    Infra                          9,322.80   -0.14%
+    Realty                           929.70   -1.83%
+
+2. NIFTY 50 MOVERS
+  Breadth: 32 up / 18 down of 50
+  Top gainers:
+    BSE                            4,317.10   +9.21%
+    SUNPHARMA                      2,170.80   +4.62%
+    CIPLA                          1,589.50   +4.54%
+    TECHM                            960.80   +3.15%
+    SBIN                           1,112.00   +2.70%
+  Top losers:
+    INDIGO                         5,582.00   -2.24%
+    BHARTIARTL                     2,002.40   -1.75%
+    AXISBANK                       1,405.40   -1.70%
+    ICICIBANK                      1,636.30   -1.40%
+    HDFCLIFE                         596.70   -1.21%
+
+  Nifty 50 stocks in the news (18 of 50):  tone = headline wording, move = what the stock actually did
+    INDIGO        -2.24%  BEARISH  6 headline(s)
+        Sensex, Nifty slip after higher open; IndiGo falls 3.26%
+    SBIN          +2.70%  BULLISH  5 headline(s)
+        PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers
+    SUNPHARMA     +4.62%  BULLISH  4 headline(s)
+        12% Return In Seven Days: Sun Pharma Hits Record High, Set For $13 Million Inflows From Sensex Rejig
+    AXISBANK      -1.70%  BEARISH  3 headline(s)
+        India’s FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank
+    INFY          +0.34%  BULLISH  2 headline(s)
+        Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pre
+    TCS           +1.80%  BULLISH  2 headline(s)
+        Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pre
+    ADANIENT      -0.66%  BULLISH  2 headline(s)  <- moved against the news
+        Adani Green, Adani Energy, Adani Enterprises shares: Group stocks soar up to 3.6% despite weakness on D-Street
+    HCLTECH       +0.88%  NEUTRAL  2 headline(s)
+        Sensex Today Trades Lower | Nifty Below 25,600 | Asian Paints & HCL Tech Top Losers
+    TECHM         +3.15%  BULLISH  1 headline(s)
+        Accenture Q1 results impact: Nifty IT snaps 6-day losing streak, rises 1%; Tech Mahindra, Persistent Systems, 
+    CIPLA         +4.54%  BULLISH  1 headline(s)
+        Market wrap, Dec 18: NIFTY50 snaps 3-day losing streak, SENSEX ends higher; BSE, Cipla lead pack of gainers
+    EICHERMOT     +0.66%  BULLISH  1 headline(s)
+        Eicher Motors Q2FY27: Revenue up 20% to ₹7,422 crore, PAT rises 15%
+    HINDUNILVR    +0.49%  BULLISH  1 headline(s)
+        Sun Pharma surges 5%, hits new high; market cap crosses ₹5 trn, beats HUL
+    ASIANPAINT    -0.89%  NEUTRAL  1 headline(s)
+        Sensex Today Trades Lower | Nifty Below 25,600 | Asian Paints & HCL Tech Top Losers
+    BHARTIARTL    -1.75%  NEUTRAL  1 headline(s)
+        Bharti Airtel stock: Q2 revenue growth stays modest
+    ITC           +0.20%  NEUTRAL  1 headline(s)
+        ITC among 4 stocks closed above VWAP. Do you own any?
+    ... and 3 more (all in nifty50_daily_log.csv)
+
+3. GLOBAL & MACRO
+  S&P 500 (last US session)        7,196.60   +3.19%
+  Nasdaq                          24,420.18   +4.14%
+  Dow Jones                       48,973.79   +2.21%
+  Nikkei                          60,482.35   +1.20%
+  Hang Seng                       22,006.64   +0.61%
+  FTSE 100                        10,635.47   +0.37%
+  DAX                             25,332.00   +0.62%
+  Brent crude ($)                     86.90   -3.08%
+  Gold ($)                         3,668.30   -1.78%
+  USD-INR                             92.31   +0.23%
+  Dollar index                       106.11   +0.05%
+  US 10y yield                        4.97%     +8 bp
+
+4. FII / DII (cash market, provisional, Rs crore)
+  FII: net BUY 1,473 cr  (17-Dec-2026)
+  DII: net BUY 1,350 cr  (17-Dec-2026)
+  (these look like the previous session's figures -- today's usually come out in the evening)
+
+5. NEWS (512 stories from 12 feeds, since Thu 17 Dec 17:00)
+
+  IPOS / LISTINGS (19)
+        07:50  SEBI's GMP clampdown: Will retail IPO participation take a hit?  [Business Standard Markets +3 more]
+        11:44  Fee squeeze leaves bankers with little to cheer amid India's IPO boom  [Business Standard Markets +1 more]
+        10:05  SEBI board to consider exchange CEO tenure limits, FPI disclosure relief, SME IPO reforms  [Moneycontrol.com +2 more]
+        16:09  Upcoming PSU IPOs in 2027: SECL, NLC India, IIFCL - Tentative timeline, issue size, dividend policy, and other details  [LiveMint Markets]
+        09:30  SEBI cracks down on grey market: What is the IPO grey market and why does it matter? | Explained  [The Hindu]
+  +     16:50  Urban Company shares jump 8% to record high, remain above listing price; what's behind rally? Stock up 54% in 2026  [LiveMint Markets]
+        14:23  Pernod Ricard India to file confidential IPO papers with Sebi, eyes up to $1 billion issue  [Telegraph India]
+  +     11:28  Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?  [ET Markets +1 more]
+           ... and 11 more
+
+  RBI / SEBI / POLICY (59)
+        14:39  India's non-bank lenders face costlier debt as RBI plan opens door to $9 billion bank bonds in FY28  [bfsi.economictimes.indiatimes.com +2 more]
+        08:12  Pre-Market 18 December 2026: GIFT Nifty Signals Positive Opening as Wall Street Rallies; RBI Minutes in Focus  [Kotak Neo +4 more]
+        06:48  RBI Governor meets MSMEs, banks to assess credit access  [The Economic Times +7 more]
+    Thu 21:26  RBI interacts with MSME entrepreneurs and senior officials of banks in Shillong  [BusinessLine +3 more]
+    Thu 21:03  Aavishkaar India Micro Venture Capital Fund settles Sebi case; pays Rs 10.87 lakh  [ET Markets +3 more]
+        14:50  Rs 10 Plastic Note Viral Video Is Fake: RBI Clarifies No Polymer Banknotes Have Been Issued  [NDTV Profit +1 more]
+  -     14:27  RBI board discusses economy, inflation and KYC, AML framework review  [BusinessLine +1 more]
+        14:00  RBI Central Board approves three themes for independent review of regulations  [Moneycontrol.com +1 more]
+           ... and 51 more
+
+  FII / DII FLOWS (13)
+  +     13:01  12% Return In Seven Days: Sun Pharma Hits Record High, Set For $13 Million Inflows From Sensex Rejig  [NDTV Profit]
+  -     16:39  Rupee slips to one-week low on dollar rally, debt outflows  [ET Markets]
+        11:12  India to propose raising FII limit in PSBs to 49% through Bill in Winter Session  [CNBC TV18 +1 more]
+  + Thu 20:21  Shriram Finance to Replace Trent in Sensex, May Attract ₹1,900 Crore in Index-Linked Inflows for Investors  [Kotak Neo]
+  +     16:51  Stock markets edge higher on buying in PSU banks & healthcare stocks, FII inflows  [The Hans India +1 more]
+  +     16:21  Indian Markets Rise: Sensex, Nifty Up on PSU Banks, FIIs  [Rediff Money +1 more]
+  +     14:23  PSU Banks FII investment increase - Here's how much inflow the lenders could see  [CNBC TV18]
+        14:22  Sensex rebalancing today - Check potential inflows and outflows for these stocks - CNBC TV18  [LinkedIn +1 more]
+           ... and 5 more
+
+  RESULTS / EARNINGS (47)
+  +     11:42  Accenture Q1 results impact: Nifty IT snaps 6-day losing streak, rises 1%; Tech Mahindra, Persistent Systems, Coforge lead gains; what brokerages say  [TradingView +1 more]
+  +     12:21  Infosys Share Price, TCS Share Price Rise as Nifty IT Gains After Accenture Results; HAL Share Price Under Pressure  [Kotak Neo]
+        14:15  BASF India NSE:BASF Q2 FY27 Identical Results Clarification  [Kalkine India +1 more]
+        10:14  Accenture Q1 results impact: How Infosys, TCS, HCL Tech and other IT stocks reacted; here's what investors need to know  [LiveMint Markets]
+        09:46  What do steady Accenture earnings mean for Indian IT? Brokerages answer  [Business Standard Markets]
+        08:38  Sanofi India to Lose Clexane Rights, Affecting 5.8% of Revenue  [Multibagg AI +1 more]
+  -     11:07  [2026 Market Chronicle] February: Global Markets | Nvidia Plunges Nearly 9% Despite Record Revenue… AI Rattles Wall Street  [www.theconnectmoney.com +1 more]
+        10:04  India Inc earnings growth seen slowing to 7-8% as tailwinds fade in 2027: Nuvama  [cfo.economictimes.indiatimes.com]
+           ... and 39 more
+
+  GLOBAL MARKETS / FED (76)
+        09:18  Sensex, Nifty fall despite overnight Wall Street rally; IndiGo down 3%  [India Today]
+        08:06  GIFT Nifty inches up, signals mildly positive start for Sensex, Nifty; Nasdaq soars, crude oil remains...  [Moneycontrol.com +1 more]
+        06:36  Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues  [Livemint]
+  -     14:54  Trump is 'disappointed' in Fed Chairman Warsh 'so far'  [Yahoo Finance +3 more]
+  -     11:42  Jefferies warns of global market risks in 2027 as Fed takes hawkish stance on inflation  [BusinessLine +1 more]
+  -     07:35  Gold poised for second weekly fall as Fed rate concerns loom  [ET Markets +2 more]
+        05:30  Fed Rate Decision Puts Rupee, Bond Yields and Indian Markets on Edge  [Industry Odisha]
+        05:23  US Federal Reserve Board Announces Affirmation Of Current Countercyclical Capital Buffer  [Legal 500 +4 more]
+           ... and 68 more
+
+  INDIA ECONOMY / GOVT (48)
+  -     11:20  AI cycle, lower crude prices could support global growth; India GDP seen near 7% in FY28  [CNBC TV18]
+  -     04:31  India’s FY28 growth seen at 7.2%; inflation, global rate risks may prompt another 50 bps hike: Axis Bank  [Magzter +3 more]
+        14:39  Brickwork Ratings raises India's FY27 GDP growth forecast to 7.5 pc  [bfsi.economictimes.indiatimes.com +3 more]
+  -     13:37  Budget 2027: Rising credit, sticky inflation to test India's growth momentum  [The Economic Times +1 more]
+        09:02  India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries  [bfsi.economictimes.indiatimes.com +1 more]
+        16:18  Tourism to contribute 10pc of India’s GDP by 2047: Shekhawat  [ThePrint +1 more]
+  +     07:46  8th Pay Commission: A win-win for India – Can salary hikes boost economic growth without derailing fiscal consolidation?  [Livemint]
+        15:37  Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally  [Reuters]
+           ... and 40 more
+
+  CRUDE / COMMODITIES / RUPEE (65)
+        12:11  India's economic growth to moderate in FY28 but rupee may strengthen as oil prices ease: Economists  [CNBC TV18]
+        10:44  Stock Markets Today: Sensex, Nifty in red as crude nears $90/barrel  [Rediff.com +3 more]
+  -     10:38  IndiGo share price falls over 4% as crude oil tops $89 amid Gautam Adani-Rahul Gangwal airline talks | What's next?  [Livemint +1 more]
+        10:38  Gold price today  ₹55,000 below record high; can MCX gold rate in India reclaim  ₹1.50 lakh or fall down to  ₹1 lakh?  [LiveMint Markets]
+  +     10:01  Rupee rises 12 paise to 92.15 against US dollar in early trade  [ET Markets +1 more]
+  +     07:31  GIFT NIFTY futures signal positive open for Indian stocks on Dec 18 despite sharp rebound in crude oil prices  [Upstox +4 more]
+  +     15:18  Crude Oil Price Today in India: MCX Crude Gains Nearly 1% as Brent Rises Above $95 per Barrel  [Kotak Neo +1 more]
+  -     13:01  Brent Crude Oil Price Falls Below $91 Today; 5 Factors Keeping Global Oil Prices Under Pressure  [Kotak Neo +2 more]
+           ... and 57 more
+
+  MARKET WRAP (51)
+        13:08  Sensex, Nifty recover early losses; BSE up 7.69%  [BusinessLine +1 more]
+        11:02  Sensex slips over 350 pts in early trade; Nifty below 25,600  [bfsi.economictimes.indiatimes.com +5 more]
+  -     09:43  Sensex, Nifty slip after higher open; IndiGo falls 3.26%  [BusinessLine +1 more]
+  +     16:21  Closing Bell: Nifty 50 Gains 68 Points, Sensex Rises 68 Points; PSU Bank Stocks Rally 3.13%  [Dalal Street Investment Journal]
+  +     15:53  Sensex, Nifty end higher as PSU banks rally; IT stocks snap six-day losing streak - CNBC TV18  [LinkedIn +6 more]
+        14:11  HDFC Nifty Metal ETF Share Price Today,, HDFCNIMEG Share Price NSE, BSE  [Business Today +1 more]
+  +     11:56  PSU bank stocks rally up to 3.5% on proposed FDI limit hike to 49%; SBI among top Nifty gainers  [Moneycontrol.com +2 more]
+        11:02  Sensex at 100,000; Nifty at 30,000 in 2027? Possible, says ICICI Direct  [Business Standard +5 more]
+           ... and 43 more
+
+  STOCKS / SECTORS / OTHER (134)
+  +     14:22  NSE vs BSE: Which exchange stock to buy after sharp rally, brokerage upgrades and fee changes? Experts decode, target  [LiveMint Markets]
+        14:20  BSE overhauls transaction and MPS charges from January 2027. All you need to know  [ET Markets +1 more]
+  +     13:08  BSE stock surges after hiking transaction fee on options  [LiveMint Markets +2 more]
+  -     16:37  Indian crypto exchanges remain positive even as Bitcoin falls 50% this year  [Business Standard Markets]
+        15:57  India aims to raise Rs 1.5 lakh crore through state firms' stake sales, dividends in FY27  [The Economic Times]
+        14:44  Kanohar Electricals Share Price, Stock Price Today - NSE/BSE Live  [NDTV Profit]
+  +     10:05  Options repricing boost: BSE shares zoom 6%, MOFSL ups TP; NSE at new high  [Business Standard Markets]
+  +     07:58  Stocks to watch: OYO, Tata Motors PV, IT sector, BSE & Adani Enterprises  [Business Standard Markets]
+           ... and 126 more
